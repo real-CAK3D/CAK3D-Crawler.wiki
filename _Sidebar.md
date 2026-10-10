@@ -5,6 +5,7 @@
 - [[Crawling Texts]]
 - [[Egg Sacs]]
 - [[Web View]]
+- [[Crawl Stats]]
 - [[Research and Citations]]
 
 **Make it yours**
