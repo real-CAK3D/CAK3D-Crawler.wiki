@@ -26,3 +26,4 @@ Welcome to the CAK3D-Crawler wiki!
 
 - [[How It Works]]: how keywords are picked, how topics are grouped, how the spider moves and spins.
 - [[FAQ and Troubleshooting]]
+- [[Roadmap]]: ideas for what comes next.
