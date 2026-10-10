@@ -11,6 +11,8 @@ Everything is in **Settings**, grouped in tabs. Changes save on the device autom
 | Color | Theme default, or one of seven colors |
 | Size | 0.6× to 1.8× |
 | Name | Shown in the status line and log |
+| How many spiders | Just one, or **one more for each topic** (up to 6): each extra spider hunts only its topic and spins it in that topic’s color, while the main spider wraps the sacs |
+| Seasonal look | None, match today’s date, spring flower crown, summer sunglasses, autumn leaf, Halloween witch hat, winter hat |
 
 ## Moves
 
@@ -37,6 +39,6 @@ Everything is in **Settings**, grouped in tabs. Changes save on the device autom
 
 - **Theme** button in the top bar (or `T`): light, dark, or follow your device.
 - **Page theme** in Settings: Paper, Night, Sepia, Blueprint, Forest, Spooky, Neon, High contrast.
-- **Weather:** floating dust, fireflies, rain, snow, falling leaves.
+- **Weather:** match the season, floating dust, fireflies, rain, thunderstorm, snow, falling leaves, cherry blossoms, fog, starry night. *Match the season* picks snow in winter, blossoms in spring, fireflies in summer, leaves in autumn and fog at Halloween.
 
 Animations and weather respect your device's *reduce motion* setting.

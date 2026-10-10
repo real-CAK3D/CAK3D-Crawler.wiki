@@ -8,6 +8,8 @@ Welcome to the CAK3D-Crawler wiki!
 | **Android app** | Download the APK from [the latest release](https://github.com/real-CAK3D/CAK3D-Crawler/releases/latest) |
 | **Source code** | [github.com/real-CAK3D/CAK3D-Crawler](https://github.com/real-CAK3D/CAK3D-Crawler) |
 
+**New in 1.1:** PDF and EPUB books with page numbers, several sources in one crawl, web search and link following, seven languages, APA/MLA/Chicago citations, notes, search and contents, read aloud, shareable web pages, extra spiders, seasons and weather, and a spider that learns your interests. See [[Roadmap]].
+
 ## Start here
 
 1. [[Getting Started]]: open it on the web, install it on Android, load your first text.

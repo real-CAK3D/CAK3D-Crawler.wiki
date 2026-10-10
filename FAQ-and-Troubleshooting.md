@@ -38,3 +38,19 @@ You chose an exit in Settings → Moves. It comes back when there's more to craw
 ### Is my text uploaded anywhere?
 
 No. Crawling, topics and the graph all run on your device. Text only leaves it when you load a page by link or send passages to the AI you chose.
+
+### My PDF loads but there's no text
+
+It's probably made of scanned pages (pictures of text). The crawler needs a PDF whose text you can select. Run it through OCR first (many PDF apps and Google Drive can do this), then open the new copy.
+
+### Keywords look like common words (*de*, *la*, *und*)
+
+The language guess was wrong. In **Source**, set **Language** to the text's language and load it again.
+
+### Read aloud doesn't make a sound
+
+Check your device's volume and that it has a text-to-speech voice installed for that language. You can choose a voice in Settings → Research.
+
+### Web search found nothing
+
+Web search needs the web or Android version and an internet connection. If DuckDuckGo results are missing, the reader service may be busy; the Wikipedia results still work, and you can try again shortly.

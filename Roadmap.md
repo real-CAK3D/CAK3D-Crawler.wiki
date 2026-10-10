@@ -1,27 +1,31 @@
-Ideas for what to build next, roughly in order of how much they'd help. Want one? [Open an issue](https://github.com/real-CAK3D/CAK3D-Crawler/issues) or send a pull request.
+## Done in v1.1
 
-## Reading more kinds of books
+Everything from the first roadmap is in:
 
-- **PDF and EPUB import.** Open a PDF or e-book directly instead of copying its text. Page numbers would show in citations ("p. 112").
-- **Several sources in one crawl.** Load a few chapters, articles or pages together; citations would say which source each passage came from, and the web would show where sources agree.
-- **Languages other than English.** Common-word lists for other languages so keyword picking works for them too.
+- PDF and EPUB import, with page numbers in citations
+- Several sources in one crawl, with **Where sources agree**
+- Languages: English, Spanish, French, German, Italian, Portuguese and Dutch
+- Citation styles: APA, MLA and Chicago, plus a bibliography
+- Notes on keywords and passages
+- Search inside the text, a chapter list, and go-to-page
+- Read aloud
+- Share a crawl as one self-contained web page
+- Several spiders at once, one per topic
+- Seasonal looks and more weather
+- A spider that learns your interests
+- Plus: **search the web** and **follow links** like a real web crawler
 
-## Research
+## Ideas for next
 
-- **Citation styles.** Copy any source as APA, MLA or Chicago, ready for a bibliography.
-- **Notes on keywords and passages.** Write your own notes on a keyword or a sentence; they'd show in the web view and exports.
-- **Search inside the text**, plus a chapter list to jump around long books.
-- **Read aloud.** Have answers, summaries and passages read out using the device's voice.
-- **Share a crawl.** Export a single self-contained HTML file of a finished web (graph, sacs, notes and sources) that anyone can open.
+Want one? [Open an issue](https://github.com/real-CAK3D/CAK3D-Crawler/issues) or send a pull request.
 
-## The spider
-
-- **Several spiders at once**, one per topic, each spinning its own colored web.
-- **Seasonal looks** and more weather.
-- **Spider that learns your interests:** keywords you open or pick often get crawled first next time.
-
-## Project
-
+- **Scanned PDFs:** read text from scanned pages with on-device OCR.
+- **More languages**, including ones written without spaces (Chinese, Japanese) and right-to-left scripts.
+- **Crawl a whole site:** follow links more than one level deep, with a page limit and a map of the site.
+- **Highlights from e-readers:** import Kindle and Kobo highlights as notes.
+- **Zotero and BibTeX export** of sources and notes.
+- **Study sessions:** spaced repetition for the flashcards.
+- **Collaborative crawls:** share a crawl so others can add notes and sacs.
 - **Google Play release** (needs a one-time Play developer account).
-- **Automated tests** that open the app in a browser on every push and check that crawling, sacs and citations still work.
-- **Accessibility review**, especially a fully keyboard and screen-reader friendly version of the graph.
+- **Automated tests** that open the app in a browser on every push.
+- **Accessibility review**, especially a fully keyboard and screen-reader friendly graph.
