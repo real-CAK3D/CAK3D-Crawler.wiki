@@ -1,31 +1,28 @@
+## Done in v1.2
+
+- **Scanned PDFs and photos of pages**, read on your device with OCR, keeping page numbers
+- **Crawl a whole site:** up to three levels deep, with a page limit and a site map
+- **Zotero (RIS) and BibTeX** export of sources and notes
+- **Study sessions:** spaced repetition for the flashcards
+- **Work together:** share a crawl so others can add notes and sacs
+- **Automated tests** that open the app in a browser on every push, with accessibility checks
+- **Accessibility:** a fully keyboard and screen-reader friendly graph, a list view, and a text version of the timeline
+- **Bridges between sacs**, new spider kinds, looks and colors, and flies to hunt
+- **Paid packs** through Google Play, and a privacy policy
+
 ## Done in v1.1
 
-Everything from the first roadmap is in:
+PDF and EPUB books with page numbers, several sources in one crawl, web search and link following, seven languages, APA/MLA/Chicago citations, notes, search and contents, read aloud, shareable web pages, extra spiders, seasons and weather, and a spider that learns your interests.
 
-- PDF and EPUB import, with page numbers in citations
-- Several sources in one crawl, with **Where sources agree**
-- Languages: English, Spanish, French, German, Italian, Portuguese and Dutch
-- Citation styles: APA, MLA and Chicago, plus a bibliography
-- Notes on keywords and passages
-- Search inside the text, a chapter list, and go-to-page
-- Read aloud
-- Share a crawl as one self-contained web page
-- Several spiders at once, one per topic
-- Seasonal looks and more weather
-- A spider that learns your interests
-- Plus: **search the web** and **follow links** like a real web crawler
+## Next
 
-## Ideas for next
+- **Google Play release:** the store listing, the in-app products for the packs, and closed testing.
+- **Making the repository private** at launch.
 
-Want one? [Open an issue](https://github.com/real-CAK3D/CAK3D-Crawler/issues) or send a pull request.
+Have an idea or found a problem? [Open an issue](https://github.com/real-CAK3D/CAK3D-Crawler/issues).
 
-- **Scanned PDFs:** read text from scanned pages with on-device OCR.
-- **More languages**, including ones written without spaces (Chinese, Japanese) and right-to-left scripts.
-- **Crawl a whole site:** follow links more than one level deep, with a page limit and a map of the site.
-- **Highlights from e-readers:** import Kindle and Kobo highlights as notes.
-- **Zotero and BibTeX export** of sources and notes.
-- **Study sessions:** spaced repetition for the flashcards.
-- **Collaborative crawls:** share a crawl so others can add notes and sacs.
-- **Google Play release** (needs a one-time Play developer account).
-- **Automated tests** that open the app in a browser on every push.
-- **Accessibility review**, especially a fully keyboard and screen-reader friendly graph.
+## Parked ideas
+
+Not planned yet, just written down so they don't get lost.
+
+- **Prompt triage mode:** crawl a list of prompts and route each by confidence (idea from a TikTok, not planned yet).

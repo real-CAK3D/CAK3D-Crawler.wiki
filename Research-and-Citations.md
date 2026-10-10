@@ -23,6 +23,19 @@ Choose **APA (7th)**, **MLA (9th)** or **Chicago (author-date)** in **Settings �
 - **Find → Sources** shows each source's reference with **Copy reference**, and **Copy bibliography** copies them all.
 - Every export ends with a bibliography in your style.
 
+## Zotero and BibTeX
+
+Send your sources to a reference manager with **Zotero (RIS)** or **BibTeX**. Both buttons are in the [[Web View]] export bar and in **Find → Sources**.
+
+Each source becomes one entry with its title, author, year, link and the date you opened it, plus:
+
+- its top **keywords** from the crawl,
+- your **notes** on its passages and keywords.
+
+To import: in Zotero choose **File → Import** and pick the `.ris` file. For BibTeX, add the `.bib` file to your LaTeX project or open it in your reference manager.
+
+Inside claude.ai the app can't save these files, so it copies them instead. In Zotero choose **File → Import from Clipboard**.
+
 References use what the app knows: the title, plus the author and year you enter in Source (filled in automatically from PDF and EPUB files when they include them), the site name and address for web pages, and the date you opened them. If you typed a full citation into *Where it's from*, it's used exactly as written.
 
 ## Your notes
@@ -65,6 +78,22 @@ Open an egg sac and choose **Summarize**. The AI reads the sac's keyword tree an
 - Inside claude.ai, the library is private to your account and follows you between devices.
 - In the web and Android versions, it's saved on that device.
 
+## Work together
+
+Open **Library** and look under **Work together**. First fill in **Your name on notes you send**, so others can see who wrote what.
+
+**Inside claude.ai** (live):
+
+1. Press **Share this crawl**. You get a code.
+2. Send the code to the people you want to work with. They paste it into **Got a code? Paste it here** and press **Join**.
+3. Everyone can now add notes and sacs. They show up for everyone as they happen, with the name of the person who added them.
+
+**Web and Android** (by file):
+
+1. Press **Export crawl file** and send the file to the other person.
+2. They open it with **Import or merge a crawl file**, add their notes and sacs, and export their own crawl file.
+3. You import theirs with **Import or merge a crawl file**. Their notes and sacs are merged into your crawl, with their name on them.
+
 ## Exporting and sharing
 
 | Export | Contains |
@@ -73,6 +102,9 @@ Open an egg sac and choose **Summarize**. The AI reads the sac's keyword tree an
 | Outline .md | Topics with keywords and cited quotes, notes, sacs with summaries and sources, questions with answers and sources, passage notes, bibliography |
 | Keywords .csv | keyword, topic, sentences, crawled, related keywords, example sentence |
 | Flashcards .csv | front (keyword and topic), back (sentence); imports into Anki |
+| Zotero (RIS) | every source with its keywords and your notes, for Zotero, Mendeley, EndNote and others |
+| BibTeX | the same, as `.bib` entries for LaTeX and reference managers |
 | Sac .md | one sac's tree, summary and sources |
+| Crawl file | the whole crawl, for [working together](#work-together) |
 
 On Android, exports open the share sheet so you can save to Files or Drive or send them to another app.

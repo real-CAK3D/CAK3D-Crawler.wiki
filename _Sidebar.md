@@ -10,9 +10,10 @@
 **Make it yours**
 - [[Use Your Own AI]]
 - [[Customizing]]
-- [[Self-Hosting and Forking]]
+- [[Accessibility]]
 
 **Reference**
 - [[How It Works]]
 - [[FAQ and Troubleshooting]]
+- [[Development]]
 - [[Roadmap]]

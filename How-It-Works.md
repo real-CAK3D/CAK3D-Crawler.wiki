@@ -1,3 +1,12 @@
+## Reading scans (OCR)
+
+PDFs are read page by page. When a page has a text layer, its text is used directly. When it doesn't (a scanned page), the page is drawn as an image and read with **Tesseract**, an open-source OCR engine that runs inside the app, on your device. Photos of pages go straight to Tesseract.
+
+- OCR uses the language chosen in Source → **Language** (English when it's set to detect automatically). Each language's recognition data is downloaded the first time it's needed, then kept.
+- OCR output keeps the line breaks of the page, so the crawler joins lines back into paragraphs and mends words hyphenated across lines.
+- Each scanned page is tagged with its page number, the same as a normal PDF page, so citations still point to the right page.
+- Images never leave your device.
+
 ## Picking keywords
 
 For your own text (and pages loaded by link):
@@ -23,19 +32,51 @@ A keyword is relevant to your focus if it contains a focus word or shares senten
 
 For a question, each sentence scores 2 points per question word it contains, plus a little for every keyword in it, minus a little for very long sentences. The top 8 become the numbered sources. For a sac summary, sentences are ranked by how many of the sac's keywords they mention.
 
+## Bridges between sacs
+
+Every keyword knows its **neighbors**: the keywords it shares sentences with (the same links used for topics and the graph). Two sacs are related when they hold the same keyword, or when a keyword in one sac is a neighbor of a keyword in the other. Each such pair is scored (a shared keyword counts most, then the strongest neighbor links), and the best pairs make the bridge.
+
+The passages under **Connected sacs** are sentences where both keywords of a pair appear together, so you see the two topics meeting in the text.
+
+## Crawling a site
+
+The first page is level 0. Its links are ranked by relevance, and the best ones become level 1; their links become level 2, and so on, up to **Levels deep** (1 to 3). Pages are fetched until **Pages to add** (up to 30) is reached. With **Stay on the same website**, links to other sites are skipped. The site map draws each level as a ring around the first page, with a line from each page to the page that linked to it.
+
+## Study sessions (spaced repetition)
+
+Flashcard study uses a version of **SM-2**, the scheduling method behind many flashcard apps. Each card remembers how many times in a row you've known it, the gap until its next review, and an *ease* (starting at 2.5).
+
+| Grade | What happens |
+| --- | --- |
+| Again | The streak resets and the card comes back in 10 minutes |
+| Hard | Shorter gap (1 day, then 3 days, then the last gap × ease × 0.75); ease drops a little |
+| Good | Normal gap (1 day, then 6 days, then the last gap × ease) |
+| Easy | Longer gap (4 days, then 8 days, then the last gap × ease × 1.3); ease goes up a little |
+
+Ease never drops below 1.3. A session shows cards that are due first (most overdue first), then new cards. Progress is saved on your device with the text.
+
 ## The spider
 
 - Eight legs, each with two segments. The knees are solved with **inverse kinematics** from hip and foot positions.
 - Legs step in an **alternating gait**: four legs plant while the other four step. A foot that lands on a keyword grabs it (the yellow flash).
-- Movement steers toward the next target with a limited turning speed. The jumping spider hops instead, and the wolf spider is faster.
+- Movement steers toward the next target with a limited turning speed. The jumping spider hops instead, the wolf spider and huntsman are faster, the cellar spider is slow on very long legs, and the trapdoor spider waits, then pounces.
 - Threads are curved silk lines (slight sag, optional breeze) between anchor points glued to the words, so they stay on the words when the page reflows.
+
+## Paid packs and locks
+
+Every paid option belongs to one pack, listed in one place in the app. An option is locked when you don't own its pack (or the *Everything* pack). Locked options show 🔒, owned ones ✦. If a saved setting points to a locked option, it falls back to the free choice (for example the classic look or the cobweb weaver).
+
+In the Android app, purchases go through Google Play and are checked with your Google account, so they come back after a reinstall or on another device. While the app is in development, every pack is unlocked.
 
 ## Where things are saved
 
 | What | Where |
 | --- | --- |
 | Settings, last text, AI settings | Browser storage on this device |
+| Flashcard study progress | Browser storage on this device |
 | Library (web and Android) | Browser storage on this device |
 | Library (claude.ai) | Your private storage in claude.ai |
+| Shared crawls (claude.ai) | Shared storage in claude.ai, visible to the people you give the code to |
+| Purchased packs (Android) | Your Google account, through Google Play |
 
-Nothing is sent anywhere unless you load a web page by link (Wikipedia or the reader service) or use an AI (only the provider you choose).
+Nothing is sent anywhere unless you load a web page by link (Wikipedia or the reader service), use an AI (only the provider you choose), share a crawl, or buy a pack. The first scan in a language downloads that language's OCR data, but your images stay on your device. See the [privacy policy](https://real-cak3d.github.io/CAK3D-Crawler/privacy.html).

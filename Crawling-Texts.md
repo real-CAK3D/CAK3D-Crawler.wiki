@@ -6,21 +6,40 @@ Open **Source** and choose what to crawl.
 | --- | --- | --- |
 | Sample | Sample: Spider article | A short article about spiders. Its keywords link to Wikipedia. |
 | Your text | My own text | Paste text, or open a file (below). Up to about 600,000 characters per source (a long novel). |
-| Books and documents | My own text → *Or open a file* | **PDF**, **EPUB**, `.txt` and `.md`. PDFs keep their **page numbers** for citations; EPUBs keep their chapters. Title, author and year are filled in from the file when it has them. |
-| A web page | A web page | Wikipedia loads directly. Other sites are read through the free [r.jina.ai](https://jina.ai/reader) reader service. |
+| Books and documents | My own text → *Or open a file* | **PDF** (scanned ones too), **EPUB**, `.txt` and `.md`. PDFs keep their **page numbers** for citations; EPUBs keep their chapters. Title, author and year are filled in from the file when it has them. |
+| Photos of pages | My own text → *Or open a file* | `.png`, `.jpg` or `.webp`. The text is read on your device with OCR (below). |
+| A web page | A web page | Wikipedia loads directly. Other sites are read through the free [r.jina.ai](https://jina.ai/reader) reader service. The spider can also follow its links (below). |
 | Search the web | Search the web | Type a search, tick the results you want, and each one is crawled as a source. Results come from Wikipedia and DuckDuckGo. |
 
 Web pages and web search work in the web and Android versions. Inside claude.ai the page can't reach other websites; paste the text instead.
 
-> A PDF made of scanned pages has no text to read. Use one whose text you can select, or run it through OCR first.
+### Scanned PDFs and photos of pages
 
-### Follow links like a real crawler
+Some PDFs are just pictures of pages, with no text you can select. The crawler notices and reads those pages with **OCR** (text recognition, using Tesseract) right on your device. Photos of pages (`.png`, `.jpg`, `.webp`) are read the same way. Your images are never uploaded.
 
-With **A web page**, slide **Also crawl the pages it links to** (0 to 8). The spider reads the page, ranks its links by how relevant they look (same site first, words that matter on the page, no menus or sign-in links), and crawls those pages too. For Wikipedia it picks the linked articles mentioned most often in the page.
+- Pages read from scans **keep their page numbers**, so citations still say *p. 12*.
+- A PDF can mix both kinds of page: pages with real text are read directly, scanned ones with OCR. When it's done, Source tells you how many pages were read from scans.
+- The first time you read a scan in a language, the app downloads that language's recognition data. After that it's saved.
+- Set **Language** before opening the file if the scan isn't in English, so OCR reads it in the right language.
+- OCR takes a few seconds per page and works best on clear, straight, well-lit pages.
+
+### Crawl a whole site
+
+With **A web page**, open **Crawl further: follow its links**:
+
+- **Pages to add** (0 to 30): how many linked pages to crawl on top of the first one. 0 crawls just the page.
+- **Levels deep** (1 to 3): level 1 is the pages this page links to, level 2 adds the pages those link to, and so on, until the page limit is reached.
+- **Stay on the same website:** only follow links to the same site.
+
+The spider ranks links by how relevant they look (words that matter on the page, no menus or sign-in links) and crawls the best ones first. For Wikipedia it picks the linked articles mentioned most often in the page. Each page becomes its own source.
+
+While pages load, **Stop and crawl what's loaded** stops fetching and crawls the pages you already have.
+
+When it's done, the [[Web View]] has a **Site map** tab showing how the pages connect.
 
 ### Several sources in one crawl
 
-Fill in a source and press **Add as another source**, then add more: any mix of pasted text, files, web pages and search results. **Load and crawl** crawls them all together.
+Fill in a source and press **Add as another source**, then add more: any mix of pasted text, files, scans, web pages and search results. **Load and crawl** crawls them all together.
 
 - Every citation says which source a passage came from.
 - The [[Web View]] shows **Where sources agree**: keywords that come up in more than one source. Keyword chips show how many sources mention them.
@@ -40,7 +59,7 @@ Press **Find** (or `/`).
 
 - **Search:** every matching sentence, with where it is (source, chapter, page) and a highlight on the page itself. Accents don't matter: `arana` finds `araña`. Each result can be shown in the text, cited or noted.
 - **Contents:** every chapter and heading, with page numbers for PDFs. **Go to page** jumps straight to a page. (Shortcut: `C`.)
-- **Sources:** each source with its reference in your citation style, and **Copy bibliography**.
+- **Sources:** each source with its reference in your citation style, **Copy bibliography**, and export to **Zotero (RIS)** or **BibTeX** (see [[Research and Citations]]).
 
 ## Research focus
 
@@ -78,5 +97,7 @@ Long texts: when the next keyword is far away, the spider zips down a silk line 
 | R | Restart the crawl |
 | ? | Tips and shortcuts |
 | Esc | Close whatever is open, and stop reading aloud |
+
+The graph and flashcards have their own keys; see [[Web View]] and [[Accessibility]].
 
 Next: [[Egg Sacs]]

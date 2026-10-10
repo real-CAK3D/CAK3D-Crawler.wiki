@@ -17,6 +17,7 @@ Click (or tap) a sac on the page, or pick it under **Egg sacs** in the web view.
 - **Name:** click it to rename the sac.
 - **Summary:** with an AI connected, *Summarize* writes a short summary with key points, citing numbered sources. Without one, you see the key passages. See [[Research and Citations]].
 - **Sources:** every passage used, where it is in the text, *Show in text*, and a link to the original.
+- **Connected sacs:** other sacs that spiderlings have built a bridge to (see below), with the keywords that link them and the passages where the two topics meet.
 - **Keyword tree:** the sac's **major keywords** (the most frequent and most connected), with the keywords that **branch off** each one. Next to each keyword, *→* shows related keywords from the rest of the text.
 
 ## Changing sacs
@@ -30,8 +31,21 @@ Click (or tap) a sac on the page, or pick it under **Egg sacs** in the web view.
 
 Settings → Sacs & babies:
 
-- **Spiderlings do:** a mix of everything, go mark related keywords, scatter, or float away on silk (ballooning).
+- **Spiderlings do:** a bit of everything, go mark related keywords, scatter across the page, float away on silk (ballooning), or build bridges to related sacs.
 - **Mark related keywords:** spiderlings run to keywords connected to their sac and outline them. The spider crawls those next.
+- If you have flies turned on ([[Customizing]]), spiderlings that run into one gang up and wrap it for the spider.
 - Looks, color, size, count, and the hatch effect (burst, confetti, gentle) are all adjustable.
+
+### Bridges between sacs
+
+Choose **Build bridges to related sacs** (it's also part of *A bit of everything*). Spiderlings then run a dashed silk line from their sac to any other sac that shares ideas with it: the same keyword, or keywords that often appear in the same sentences. The crawl log says which keywords made the link (*BRIDGE*).
+
+Open either sac and look under **Connected sacs**:
+
+- the other sac (click it to open it),
+- the keyword pairs that link the two, like *silk ↔ web*,
+- the passages where the two topics meet, with citations, *Show in text* and the usual source buttons.
+
+It's a quick way to see how two parts of a text, or two sources, connect.
 
 Next: [[Web View]]
