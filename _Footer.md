@@ -1,0 +1,1 @@
+[Use the app](https://real-cak3d.github.io/CAK3D-Crawler/) · [Download for Android](https://github.com/real-CAK3D/CAK3D-Crawler/releases/latest) · [Report a problem](https://github.com/real-CAK3D/CAK3D-Crawler/issues) · MIT License
