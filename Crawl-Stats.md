@@ -1,21 +1,20 @@
 The **Stats** button (or the **S** key) opens a panel along the bottom of the screen that shows, live, how the spider is deciding what it finds.
 
-## How the spider decides
+## What are you crawling for?
 
-Every keyword the spider catches becomes a few typed questions. Each answer gets a confidence, and the lowest answer decides how sure it is overall, a score called **p** between 0 and 1.
+Pick a purpose in the panel's **Crawling for** menu, or in Settings → Research. It changes the questions the spider asks about each keyword, which keywords it goes for first, and what the **Found for you** card collects.
 
-**Discovery crawl** (no focus): the spider has to work out what the keywords and topics are, so it asks:
+| Purpose | It asks | It goes for first | Found for you |
+| --- | --- | --- | --- |
+| **Keyword finder** (default) | a real keyword? | (crawls in reading order) | Top keywords |
+| **Research** | backed by passages? cited source? | well-mentioned keywords from cited sources | Best evidence: the passages that tie the most keywords together, with citations |
+| **Study** | explained in the text? | terms the text defines | To study: each term with the sentence that explains it, and a button to study them as flashcards |
+| **My interests** | one of your interests? | keywords you've shown interest in, and their neighbors | Matches your interests |
+| **Info grabber** | has a fact? | keywords with numbers, dates and measurements nearby | Grabbed info: each fact with its citation, and **Copy everything grabbed** |
 
-- **a real keyword?** Is it mentioned about as often as a typical keyword in this text?
-- **fits its topic?** How many of the words it appears with belong to the same topic?
-- **clear-cut topic?** Does one topic clearly win, or is it a close call between two?
-- **sources agree?** With several sources, does it turn up in more than one?
+Every purpose also asks **fits its topic?** and **clear-cut topic?**. With a **Focus**, every purpose also asks **relevant to focus?**, and the spider only hunts keywords near your focus.
 
-**Focused crawl** (you typed a Focus): it hunts differently, only going for keywords near your focus, and asks:
-
-- **relevant to focus?** Does it match your focus or appear in sentences that do?
-- **backed by passages?** Is it mentioned enough to trust?
-- plus **fits its topic?**, **clear-cut topic?** and **sources agree?**
+Each question gets an answer (yes, no or maybe) and a confidence in that answer. A certain *no* is as sure as a certain *yes*. Only answers the rules can't settle pull the score down. The lowest confidence decides how sure the spider is overall, a score called **p** between 0 and 1. The decision stream shows the question that decided it, with its answer.
 
 Then each keyword is routed:
 

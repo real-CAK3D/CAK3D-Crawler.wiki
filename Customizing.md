@@ -25,7 +25,7 @@ With **Flies to hunt** above 0, flies buzz around the page.
 
 ### Corner web
 
-With **Builds a web in a corner of the page when it sits still** on (it is by default), a spider that has sat still for about 6 seconds walks to the nearest top corner of the page and spins a real orb web: the frame, then the spokes, then the sticky spiral from the outside in. It waits in the middle. Flies that blunder in get stuck and buzz; the spider runs out, wraps them and leaves them hanging in the web. As soon as there's something to crawl again, it leaves the web and gets back to work. The web stays until the next crawl starts.
+With **Builds a web in a corner of the page when it sits still** on (it is by default), a spider that has sat still for about 6 seconds goes to the nearest top corner of the screen, just under the toolbar, and spins a real orb web: the frame, then the spokes, then the sticky spiral from the outside in. It waits in the middle. The web stays pinned to that corner while you scroll, and it's smaller on phones so it doesn't cover the text. Flies that blunder in get stuck and buzz; the spider runs out, wraps them and leaves them hanging in the web. As soon as there's something to crawl again, it leaves the web and gets back to work. The web stays until the next crawl starts.
 
 These are just for fun. The flies that mark **prey** for your research focus are a separate setting in Settings → Research ([[Crawling Texts]]).
 
