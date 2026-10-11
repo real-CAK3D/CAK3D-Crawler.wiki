@@ -6,6 +6,7 @@
 - [[Egg Sacs]]
 - [[Web View]]
 - [[Crawl Stats]]
+- [[Study Guide]]
 - [[Research and Citations]]
 
 **Make it yours**

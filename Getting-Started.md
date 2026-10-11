@@ -33,7 +33,9 @@ The crawler picks out the main keywords, sorts them into topics, and the spider 
 
 ## The screen
 
-- **Top bar:** your focus topic, live counts, and buttons for Pause, Follow, Web view, Ask, Library, Source, Theme, Settings and **?** (tips, shortcuts and the privacy policy).
+- **Top bar:** your focus topic, live counts, and buttons for Pause, Follow, Web view, Ask, [[Study Guide]], Find, Library, Source, Theme, [[Crawl Stats]], Settings and **?** (tips, shortcuts and the privacy policy).
+  - **▲ Hide** tucks the bar away for more reading room. The small **▼ Toolbar** tab in the top corner brings it back, and **H** toggles it. It remembers your choice.
+  - On a phone the buttons are one row you can swipe sideways, and the bar slides out of the way while you scroll down and comes back when you scroll up.
 - **The page:** keywords are underlined in their topic's color. Crawled ones are highlighted.
 - **Crawl log** (wide screens): everything the spider does, newest first.
 - **Minimap** (right edge on wide screens): the whole text with crawled keywords, sacs and the spider. Click it to jump.
