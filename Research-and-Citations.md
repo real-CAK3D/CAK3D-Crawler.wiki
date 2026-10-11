@@ -76,7 +76,7 @@ Open an egg sac and choose **Summarize**. The AI reads the sac's keyword tree an
 **Library** (or `L`) saves the current crawl: all its sources and where they're from, crawled keywords, sacs with their summaries, highlights, notes, questions, and a comparison text if you loaded one. **Open** brings it all back; the spider carries on from where it was.
 
 - Inside claude.ai, the library is private to your account and follows you between devices.
-- In the web and Android versions, it's saved on that device.
+- In the web and Android versions, it's saved on that device. To use it on another device, send a weave code or a backup (below).
 
 ## Work together
 
@@ -87,6 +87,16 @@ Open **Library** and look under **Work together**. First fill in **Your name on 
 1. Press **Share this crawl**. You get a code.
 2. Send the code to the people you want to work with. They paste it into **Got a code? Paste it here** and press **Join**.
 3. Everyone can now add notes and sacs. They show up for everyone as they happen, with the name of the person who added them.
+
+**Web and Android: weave codes.** A weave code holds the whole crawl, with its notes, sacs and study progress, as text you can send any way you like.
+
+1. In **Library**, press **Make a weave code**, then **Share it** or **Copy it**.
+2. On the other device, or for the other person, paste it into **Open a weave code**.
+3. If that crawl is already open there, their notes and sacs are merged in, with their name on them. Otherwise it opens as a new crawl. Save it to the library to keep it.
+
+Very long books make long codes, and some messaging apps cut long messages short, so use a crawl file for those.
+
+**Moving to a new device:** **Back up everything** saves your whole library, settings, study progress and learned interests (not your AI keys) to one file. On the new device, **Restore a backup** brings it all back. Purchases come back from Google Play on their own.
 
 **Web and Android** (by file):
 

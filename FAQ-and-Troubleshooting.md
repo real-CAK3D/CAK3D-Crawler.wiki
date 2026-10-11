@@ -15,6 +15,14 @@ No AI is connected. In the web or Android version, add one in Settings → Resea
 - **Windows:** if your Wi-Fi is set to *Public*, other devices can't reach your computer. The setup offers to switch it to *Private*.
 - **The website** can only reach Ollama on the same computer. To use your computer's model from your phone, use the Android app.
 
+### What does “topics” in the toolbar count?
+
+How many topics the keywords you're crawling fall into. (It used to show “gripped”, which counted every step the spider's legs took onto a keyword, so it kept climbing even when nothing was being crawled.)
+
+### Can I use my crawls on another phone or computer?
+
+Yes. Crawls are saved on each device, and there's no sign-in. Send a crawl to another device with a **weave code** or a crawl file, or move everything at once with **Back up everything** and **Restore a backup** (see [[Research and Citations]]).
+
 ### Can I connect my ChatGPT Plus or Claude Pro subscription?
 
 No. OpenAI, Anthropic and Google don't let other apps use those subscriptions. Create an **API key** on their website instead (see [[Use Your Own AI]]). Gemini and Groq have free tiers, and a model on your own computer through Ollama is free.

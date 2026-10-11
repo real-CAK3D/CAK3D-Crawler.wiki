@@ -37,6 +37,10 @@ While pages load, **Stop and crawl what's loaded** stops fetching and crawls the
 
 When it's done, the [[Web View]] has a **Site map** tab showing how the pages connect.
 
+### More pages on the same subject
+
+**More pages** in the toolbar (or in the spider's menu) searches the web for more on what you're crawling. It uses your focus, or the title and its strongest keywords, and you can change the search words. Tick the results you want. With **Add these pages to what's crawled now** on, they join the current crawl as extra sources, so their keywords, topics and citations mix with what you already have. Turn it off to start a new crawl with just those pages.
+
 ### Several sources in one crawl
 
 Fill in a source and press **Add as another source**, then add more: any mix of pasted text, files, scans, web pages and search results. **Load and crawl** crawls them all together.
@@ -76,6 +80,8 @@ Keywords you open, pick for a sac, write notes on, search for or ask about count
 ## Steering the spider
 
 - **Click any text** to send the spider there.
+- **Click the spider** to see what it's doing. From its menu you can give it a break, feed it a fly, or open the [[Study Guide]], the [[Crawl Stats]] or **More pages**.
+- **Double-click a paragraph** to select it, then choose **Study guide for this selection**.
 - **Click a keyword** for its card: crawl it now, open it in the [[Web View]], pick it for a sac, or add a note.
 - **Select a few words** and choose **Add as a keyword** to add your own. They go in the *My highlights* topic and get crawled next.
 - **Follow** keeps the page scrolling with the spider. Scrolling yourself turns it off.
