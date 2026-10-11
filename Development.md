@@ -116,3 +116,13 @@ The same file also runs as a Claude artifact. There it uses the viewer's Claude 
 | `proxy/` | Optional Cloudflare Worker that holds an AI key for a deployment |
 | `vercel.json` | Vercel build settings |
 | `.github/workflows/` | `test.yml`, `web.yml` (GitHub Pages) and `android.yml` (APK and app bundle) |
+
+## The store's products
+
+Every paid item, preset and bundle is listed in one place: the `#storeCatalog` JSON block in `src/cak3d-crawler.html`. Change prices or add items there. Then run:
+
+```bash
+npm run play-products
+```
+
+That writes `play-products.csv` for the Play Console (**Monetize → Products → In-app products → Import**). Product ids in the app and in Play always match. Prices are in US dollars, and Play fills in other countries' prices. Check the import against the template the Play Console offers, because Google changes that format from time to time.

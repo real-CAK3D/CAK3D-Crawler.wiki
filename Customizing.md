@@ -78,23 +78,34 @@ In **Sacs & babies**:
 
 Animations and weather respect your device's *reduce motion* setting.
 
-## Paid packs
+## The store
 
-Options marked **✦** belong to a paid pack. When a pack is still locked, its options show **🔒** instead. Press **✦ Unlock more** in Settings to see the packs:
+Press **✦ Unlock more** in Settings. Paid options show **🔒** and their price until you own them, then **✦**. Choosing a 🔒 option keeps your old choice and opens the store at that item.
 
-| Pack | What's in it |
+**Free:** the cobweb weaver, the classic silhouette, the theme's default color, one spider, no seasonal look, no flies, *Just rests* when it's bored, slow and normal speed, clear weather, floating dust, rain and falling leaves. Also free: the Auto, Paper, Night and **High contrast** themes, every entrance and exit, catch and hatching effects, spiderling looks and colors, dew, knots, breeze, footprints and sounds, the Classic and Study mode presets, and every research and study feature.
+
+| Item | Price |
 | --- | --- |
-| Spider kinds | Huntsman, trapdoor, cellar spider and widow |
-| Spider looks | Realistic, web-slinger hero, crystal, skeleton, hairy tarantula, peacock, robot, ghost, neon and pixel art |
-| Colors | Hero red and blue, onyx and red, metallic gold, rainbow and pearl |
-| Seasons and weather | Seasonal outfits, plus all the weather |
-| Page themes | Sepia, blueprint, forest, spooky and neon |
-| Spiderling styles | Mini copies of the parent, glowing fireflies and rainbow spiderlings |
-| Everything | Every pack above, and every pack added later |
+| Each spider kind: orb weaver, jumping, wolf, huntsman, trapdoor, cellar, widow | $0.99 |
+| Each look: cartoon, neon, robot, hairy tarantula, peacock, ghost, pixel art, crystal | $0.99 |
+| Each premium look: realistic, skeleton, web-slinger hero (red and blue), (yellow and blue), (red and black), caped flyer (blue and red, with a waving cape) | $1.99 |
+| Each color (12) | $0.99 |
+| A spider for each topic | $0.99 |
+| Flies: up to 6 | $0.99 |
+| Faster speeds: fast and very fast | $0.99 |
+| Each seasonal look (5). *Match today's date* comes free with all five | $0.99 |
+| Each weather: fireflies, thunderstorm, snow, cherry blossoms, fog, starry night, match the season | $0.99 |
+| Each bored mode: corner web, screen-edge walks, both | $0.99 |
+| Each page theme: sepia, blueprint, forest, spooky, neon | $0.99 |
+| Each preset: Spooky night, Cyber, Cozy reading, Forest, Blueprint, Party, Pixel. It also unlocks every item it uses | $1.99 |
 
-- **Buying:** packs are bought through Google Play in the Android app. They belong to your Google account, so they unlock on every Android device signed in with it. **Restore purchases** in the store checks Google Play again.
-- **On the website:** paid options show 🔒, and the store points you to the Android app.
-- **Always free:** the four original spider kinds, the classic and cartoon looks, the seven basic colors, Paper, Night and **High contrast** themes, tiny-spider spiderlings, flies, and every research feature.
-- **Right now:** while the app is in development, everything is unlocked. The store says so, and paid options show ✦ without a lock.
+| Bundle | Price | What's in it |
+| --- | --- | --- |
+| Starter | $4.99 | Every spider kind, every color, a spider for each topic, flies, faster speeds |
+| Collector | $9.99 | Starter, plus the $0.99 looks, seasonal looks, weather, bored modes and page themes |
+| Deluxe | $14.99 | Collector, plus the premium looks |
+| Everything | $19.99 | Every item and preset, and everything added later |
 
-Choosing a 🔒 option keeps your old choice and opens the store at the pack that has it. Presets and *Surprise me* only use options you have; locked ones fall back to a free choice.
+- **Buying:** through Google Play in the Android app. Purchases belong to your Google account and unlock on every Android device signed in with it. **Restore purchases** checks Google Play again.
+- **On the website:** paid options show their price, and the store points to the Android app.
+- **Right now:** while the app is in development, everything is unlocked and paid options show ✦.
