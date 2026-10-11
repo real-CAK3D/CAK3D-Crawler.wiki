@@ -1,40 +1,61 @@
-The crawling, topics, graph, sacs and citations all run on your device with no AI at all. An AI is only used to **write** cited summaries and answers. You can plug in whichever one you like.
+The crawling, topics, graph, sacs and citations all run on your device with no AI at all. An AI is only used to **write** cited summaries, answers and study guides. Connect one with your own API key, or use a free model on your own computer.
 
-Open **Settings → Research → AI for summaries and answers** (web and Android versions).
+Open **Settings → Research → Your AI**.
 
-| Provider | Model | Server address | API key |
-| --- | --- | --- | --- |
-| **Claude (Anthropic API)** | blank = `claude-opus-5-5` | blank, or your proxy | from [console.anthropic.com](https://console.anthropic.com) |
-| **OpenAI** | e.g. `gpt-4o-mini` | `https://api.openai.com/v1` | from platform.openai.com |
-| **OpenRouter** (hundreds of models) | e.g. `anthropic/claude-opus-5.5` | `https://openrouter.ai/api/v1` | from openrouter.ai |
-| **Groq** | a Groq model name | `https://api.groq.com/openai/v1` | from console.groq.com |
-| **Ollama** (free, runs on your computer) | e.g. `llama3.1` | `http://localhost:11434/v1` | none |
-| **LM Studio** (free, runs on your computer) | the loaded model's name | `http://localhost:1234/v1` | none |
-| **Anything else** that speaks the OpenAI chat completions format (vLLM, Together, LocalAI…) | its model name | its `/v1` address | if it needs one |
+> Subscriptions like ChatGPT Plus, Claude Pro or Gemini Advanced can't be connected to other apps; their makers don't allow it. Every service below gives you an **API key** from your account on their website instead. Most charge per use, and several have a free tier.
 
-The **Quick fill** buttons fill in the common ones. Press **Test it** to check the connection, then **Save**.
+## With an API key
 
-### Privacy and cost
+1. Pick the service under **Your AI**.
+2. Tap the **Get a key** link, sign in there, create a key and copy it.
+3. Paste it into **API key**.
+4. Tap **Load models**. It lists the models your key can use. Pick one.
+5. **Save**, then **Test it**.
 
-- Settings and keys are saved **only on that device** (browser storage).
-- Requests go **straight from your device** to the server you chose. Nothing passes through this project.
-- Usage is billed to **your** key by **your** provider.
-- What gets sent: the question or sac keywords, plus up to about 24 short passages from your text.
+| Service | Where to get a key | Notes |
+| --- | --- | --- |
+| **Claude** (Anthropic) | console.anthropic.com | Uses Claude Opus 5.5 unless you pick another |
+| **OpenAI** | platform.openai.com | GPT models |
+| **Gemini** (Google) | aistudio.google.com | Has a free tier |
+| **OpenRouter** | openrouter.ai | One key for Claude, GPT, Gemini, Llama and hundreds more |
+| **Groq** | console.groq.com | Very fast; has a free tier |
+| **Mistral** | console.mistral.ai | |
+| **DeepSeek** | platform.deepseek.com | |
+| **Grok** (xAI) | console.x.ai | |
+| **Together AI** | api.together.xyz | Many open models |
+| **Another OpenAI-compatible server** | – | Type its `/v1` address, and a key if it needs one |
 
-## Running a model on your own computer
+## Free and private: a model on your own computer
 
-**Ollama**
+**Ollama on this device** works when the app runs on the same computer as Ollama: the website on your PC, for example.
 
-1. Install from [ollama.com](https://ollama.com) and run `ollama pull llama3.1`.
-2. Allow the app to talk to it by setting the environment variable `OLLAMA_ORIGINS=*`, then restart Ollama.
-   - Windows: `setx OLLAMA_ORIGINS "*"`, then quit and reopen Ollama.
-   - macOS: `launchctl setenv OLLAMA_ORIGINS "*"`, then restart Ollama.
-   - Linux (systemd): add `Environment="OLLAMA_ORIGINS=*"` to the service and restart it.
-3. In the app: Quick fill → **Ollama (local)** → Test it → Save.
+**Ollama on my computer** lets you use your computer's model from your **phone or tablet** over your home Wi-Fi:
 
-**LM Studio:** load a model, open the Developer tab, start the server with **CORS** enabled, then Quick fill → **LM Studio (local)** and type the model's name.
+1. On your computer, install [Ollama](https://ollama.com/download) and download a model, for example `ollama pull qwen3`.
+2. On the same computer, open **real-cak3d.github.io/CAK3D-Crawler/connect** and run the setup for your system:
+   - **Windows:** download and open the setup file. Allow it to make changes. If your Wi-Fi is set to Public, it offers to mark it Private.
+   - **Mac / Linux:** paste the one-line command it shows into Terminal.
 
-> Using a computer's local AI **from your phone**: replace `localhost` with the computer's address on your Wi-Fi (for example `http://192.168.1.20:11434/v1`), and have Ollama listen on all addresses (`OLLAMA_HOST=0.0.0.0`). Note that browsers block `http://` servers from `https://` pages; the Android app doesn't have that limit.
+   The setup makes Ollama answer devices on your home network and lets it through the firewall on private networks only. It restarts Ollama and shows your computer's address, like `192.168.1.20`. Run it again with `undo` to reverse everything.
+3. In the app on your phone: **Your AI → Ollama on my computer**. Type the address, or tap **Find my computer**. It works out which network you're on and looks for Ollama there.
+4. **Load models**, pick one, **Save**, **Test it**.
+
+Recent Ollama apps also have an **Expose Ollama to the network** switch in their settings. On Windows you still need the firewall step, which the setup does.
+
+**LM Studio on my computer:** in LM Studio's **Developer** tab, load a model, start the server, and turn on **Serve on Local Network** and **Enable CORS**. Then choose **LM Studio on my computer** in the app.
+
+Things to know:
+
+- Your phone and computer must be on the same Wi-Fi, and the computer must be on with Ollama running.
+- A local model answers more slowly than an online AI, especially on a computer without a graphics card.
+- This works in the **Android app**. The **website** can only reach Ollama on the same computer (`localhost`), because browsers don't let secure web pages talk to other devices on your network.
+
+## Privacy and cost
+
+- Your choice and key are saved **only on that device**.
+- Requests go **straight from your device** to the AI you chose, or to your own computer. Nothing passes through CAK3D.
+- Usage is billed to **your** account by **your** provider. Local models are free.
+- What gets sent: your question or the sac's keywords, plus the key passages from your text (up to about 24 for answers, and a few per chapter for study guides).
 
 ## For the CAK3D team: a default AI for the official deployment
 

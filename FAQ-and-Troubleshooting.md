@@ -6,13 +6,18 @@ Inside **claude.ai**, pages can't reach other websites, so paste the text instea
 
 ### Summaries and answers just show passages
 
-No AI is connected. In the web or Android version, add one in Settings → Research → *AI for summaries and answers* ([[Use Your Own AI]]). Inside claude.ai, allow the page to use Claude when it asks.
+No AI is connected. In the web or Android version, add one in Settings → Research → *Your AI* ([[Use Your Own AI]]). Inside claude.ai, allow the page to use Claude when it asks.
 
 ### “Couldn't reach the AI”
 
-- Check the **server address** ends in `/v1` for OpenAI-compatible servers, and the **model** name is exactly what the provider uses.
-- **Ollama / LM Studio:** the server must allow requests from the app (`OLLAMA_ORIGINS=*` for Ollama, CORS on in LM Studio).
-- An `https://` site can't call an `http://` server on another machine. Use the Android app, or put the server behind https.
+- **API key services:** tap **Load models** and pick a model from the list, so the name is exactly right. Check your internet connection.
+- **Ollama or LM Studio on your computer:** check that your phone and computer are on the same Wi-Fi, that the computer is on with Ollama running, and that you ran the setup from the website's **/connect** page. If **Find my computer** can't find it, type the address the setup showed.
+- **Windows:** if your Wi-Fi is set to *Public*, other devices can't reach your computer. The setup offers to switch it to *Private*.
+- **The website** can only reach Ollama on the same computer. To use your computer's model from your phone, use the Android app.
+
+### Can I connect my ChatGPT Plus or Claude Pro subscription?
+
+No. OpenAI, Anthropic and Google don't let other apps use those subscriptions. Create an **API key** on their website instead (see [[Use Your Own AI]]). Gemini and Groq have free tiers, and a model on your own computer through Ollama is free.
 
 ### “The AI service rejected the key”
 

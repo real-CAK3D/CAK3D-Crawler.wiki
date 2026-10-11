@@ -68,7 +68,7 @@ Open an egg sac and choose **Summarize**. The AI reads the sac's keyword tree an
 ## Which AI?
 
 - **Inside claude.ai:** your Claude account (it asks permission the first time).
-- **Web and Android:** whatever you set in Settings → Research → *AI for summaries and answers*. See [[Use Your Own AI]].
+- **Web and Android:** whatever you set in Settings → Research → *Your AI*. See [[Use Your Own AI]].
 - **No AI:** everything still works; summaries and answers show the matching passages.
 
 ## Library
