@@ -1,6 +1,6 @@
 Everything is in **Settings**, grouped in tabs. Changes save on the device automatically.
 
-**Quick style** applies a preset: Classic, Spooky night, Cyber, Cozy reading, Forest, Blueprint, Party, Pixel, or Study mode. **Surprise me** shuffles the look. **✦ Unlock more** opens the store (see [Paid packs](#paid-packs) below).
+**Quick style** applies a preset: Classic, Spooky night, Cyber, Cozy reading, Forest, Blueprint, Party, Pixel, or Study mode. **Surprise me** shuffles the look. **✦ Store** opens the store page (see [The store](#the-store) below).
 
 ## Spider
 
@@ -80,7 +80,15 @@ Animations and weather respect your device's *reduce motion* setting.
 
 ## The store
 
-Press **✦ Unlock more** in Settings. Paid options show **🔒** and their price until you own them, then **✦**. Choosing a 🔒 option keeps your old choice and opens the store at that item.
+Open the **✦ Store** tab in Settings (or press **✦ Store** at the top of Settings). The store is a full page:
+
+- **Tabs** along the top: Featured, Bundles, Presets, and one for each kind of item (spider kinds, looks, premium looks, colors and so on).
+- **Featured** shows the Everything bundle first, then rows of bundles, presets, premium looks and popular items.
+- **Each card** shows a picture of what the item gives and its price, or **Owned ✓** once you have it.
+- **Tap a card** to open its details: a large moving preview, what it includes, how much a bundle saves, and the **Buy** button.
+- **← Back** (or Escape) returns you to Settings.
+
+Paid options in Settings show **🔒** and their price until you own them, then **✦**. Choosing a 🔒 option keeps your old choice and opens the store at that item.
 
 **Free:** the cobweb weaver, the classic silhouette, the theme's default color, one spider, no seasonal look, no flies, *Just rests* when it's bored, slow and normal speed, clear weather, floating dust, rain and falling leaves. Also free: the Auto, Paper, Night and **High contrast** themes, every entrance and exit, catch and hatching effects, spiderling looks and colors, dew, knots, breeze, footprints and sounds, the Classic and Study mode presets, and every research and study feature.
 
