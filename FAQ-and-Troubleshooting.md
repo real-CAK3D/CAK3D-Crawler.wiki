@@ -37,7 +37,7 @@ Source → *A web page* → **Crawl further: follow its links** goes up to **30 
 
 ### Why do some options have ✦ or 🔒?
 
-They're part of a paid pack: extra spider kinds, looks, colors, seasons and weather, page themes and spiderling styles. **✦** means you have it, **🔒** means it's still locked. Press **✦ Unlock more** in Settings to see the packs. Everything you need for research is free, and so is the High contrast theme. Right now, while the app is in development, every pack is unlocked. See [[Customizing]].
+They're part of a paid pack: extra spider kinds, looks, colors, seasons and weather, page themes and spiderling styles. **✦** means you have it, **🔒** means it's still locked. Open the **✦ Store** tab in Settings to see them. Everything you need for research is free, and so is the High contrast theme. Right now, while the app is in development, every pack is unlocked. See [[Customizing]].
 
 ### Can I buy packs on the website?
 
@@ -45,7 +45,7 @@ No. Packs are sold through Google Play in the Android app. On the website, paid 
 
 ### Are my purchases shared across devices?
 
-Yes, on Android: purchases belong to your Google account, so they unlock on every Android device signed in with it, and come back after a reinstall. If they don't show up, open **✦ Unlock more** and press **Restore purchases**. They don't carry over to the website.
+Yes, on Android: purchases belong to your Google account, so they unlock on every Android device signed in with it, and come back after a reinstall. If they don't show up, open the **✦ Store** and press **Restore purchases**. They don't carry over to the website.
 
 ### Android says it can't install the app
 
