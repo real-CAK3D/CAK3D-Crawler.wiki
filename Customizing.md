@@ -12,7 +12,7 @@ Everything is in **Settings**, grouped in tabs. Changes save on the device autom
 | Size | 0.6× to 1.8× |
 | Name | Shown in the status line and log |
 | How many spiders | Just one, or **one more for each topic** (up to 6): each extra spider hunts only its topic and spins it in that topic’s color, while the main spider wraps the sacs |
-| Seasonal look | None, match today’s date ✦, spring flower crown ✦, summer sunglasses ✦, autumn leaf ✦, Halloween witch hat ✦, winter hat ✦ |
+| Seasonal look | None, match today’s date ✦, spring flower crown ✦, summer sunglasses ✦, autumn leaf ✦, Halloween witch hat ✦, winter hat ✦, Valentine's heart antennae ✦, St. Patrick's shamrock hat ✦, Easter bunny ears ✦, Thanksgiving pilgrim hat ✦, Christmas reindeer antlers ✦. "Match today's date" wears the holiday look in the weeks before each holiday (Easter is worked out for each year). |
 | Flies to hunt | 0 to 5 |
 
 ### Flies
@@ -101,7 +101,7 @@ Paid options in Settings show **🔒** and their price until you own them, then 
 | A spider for each topic | $0.99 |
 | Flies: up to 6 | $0.99 |
 | Faster speeds: fast and very fast | $0.99 |
-| Each seasonal look (5). *Match today's date* comes free with all five | $0.99 |
+| Each seasonal or holiday look (10). *Match today's date* comes free with all ten | $0.99 |
 | Each weather: fireflies, thunderstorm, snow, cherry blossoms, fog, starry night, match the season | $0.99 |
 | Each bored mode: corner web, screen-edge walks, both | $0.99 |
 | Each page theme: sepia, blueprint, forest, spooky, neon | $0.99 |
