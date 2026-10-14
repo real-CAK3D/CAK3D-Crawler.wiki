@@ -1,3 +1,15 @@
+### How do I turn on sounds or music?
+
+Open **Settings → Effects → Sound**. Choose sound effects, crawling sounds, a background sound and music, and set the volume. Sound starts after you tap the screen once.
+
+### Do bundles include items added later?
+
+Yes. A bundle covers whole sections of the store, so anything added to those sections later is included. **Everything** includes every future item.
+
+### Why is the spider walking along the edge of my screen?
+
+When it's bored it may go for a walk around the screen. You see it from the side, feet on the edge. Choose what it does when it's bored in **Settings → Spider → When it's bored**. *Just rests* keeps it still.
+
 ### Do testers need a login?
 
 No. There are no accounts. Install the app or open the website and start reading. On Android, store purchases are tied to your Google account through Google Play, not to a login in the app.

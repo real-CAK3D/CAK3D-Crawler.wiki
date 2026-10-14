@@ -12,7 +12,7 @@ At the top of Settings:
 | Setting | Options |
 | --- | --- |
 | Kind (how it moves) | Cobweb weaver (steady walker) · Orb weaver (wheel webs) ✦ · Jumping spider (hops; feet grab words on landing) ✦ · Wolf spider (fast runner) ✦ · Huntsman (long legs, very fast) ✦ · Trapdoor spider (waits, then pounces) ✦ · Cellar spider (tiny body, very long legs) ✦ · Widow (glossy, with a red hourglass) ✦ |
-| Look | Classic silhouette · Cartoon with googly eyes ✦ · Neon outline ✦ · Robot with LED eyes ✦ · Hairy tarantula ✦ · Peacock spider (fans out on a catch) ✦ · Ghost ✦ · Pixel art ✦ · Crystal ✦ · Realistic ✦ · Skeleton ✦ · Web-slinger hero (red and blue, yellow and blue, or red and black) ✦ · Caped flyer (blue and red, with a waving cape) ✦ |
+| Look | Classic silhouette · Cartoon with googly eyes ✦ · Neon outline ✦ · Robot with LED eyes ✦ · Hairy tarantula ✦ · Peacock spider (fans out on a catch) ✦ · Ghost ✦ · Pixel art ✦ · Crystal ✦ · Realistic ✦ · Skeleton ✦ · Web-slinger hero (red and blue, yellow and blue, or red and black) ✦ · Caped flyer (blue and red, with a waving cape) ✦ · Lobster (snapping claws and a tail fan) ✦ |
 | Color | Theme default, or Blue, Rust, Green, Purple, Gold, Teal, Pink, Hero red and blue, Onyx and red, Metallic gold, Rainbow, Pearl ✦ |
 | Size | 0.6× to 1.8× |
 | Name | Shown in the status line and log |
@@ -20,6 +20,9 @@ At the top of Settings:
 | Hat or seasonal look | None · Match today's date ✦ · Seasonal: spring flower crown, summer sunglasses, autumn leaf, Halloween witch hat, winter hat ✦ · Holidays: Valentine's heart antennae, St. Patrick's shamrock hat, Easter bunny ears, Thanksgiving pilgrim hat, Christmas reindeer antlers ✦ · Hats: top hat, cowboy hat, gold crown, party hat, graduation cap, chef's hat, pirate hat, propeller cap (it spins as the spider crawls) ✦ |
 | Flies to hunt | 0 to 6 ✦ |
 | When it's bored | See below |
+| Bugs to catch | Flies, or mosquitoes, moths, ladybugs, bees, butterflies or fireflies ✦, or a mix of the ones you have |
+| How it catches them | Chases them, or pounces, lassos them with silk, or waits still and lunges ✦ |
+| Its corner web | Orb web, or a funnel web, sheet web, tangle web or zigzag orb ✦ |
 | When the crawl is done, the web… | See below |
 
 **Match today's date** wears the holiday look in the weeks before each holiday (Easter is worked out for each year), and the season's look the rest of the year.
@@ -71,6 +74,10 @@ These are just for fun. The flies that mark **prey** for your research focus are
 
 ## Effects
 
+**When it catches a keyword:** a ripple, sparkles, the word floating up, the letters flying into the spider, the word wrapped in silk, or the word reeled in on a thread.
+
+**Sound:** sound effects, tiny footsteps as it crawls, a background sound (rain, night crickets, wind, a quiet library, a crackling fire) and music (Music box, Lo-fi study, Spooky crawl, Sea shanty), with a volume slider. All of it is made by the app itself, so there are no sound files to download. Sound starts after your first tap and pauses when the app is in the background.
+
 - When it catches a keyword: ripple, sparkles, the word floats up, all of them, or nothing.
 - A "!" when it spots its next keyword.
 - Fading footprints.
@@ -115,7 +122,7 @@ There are 93 products in all:
 | Item | Price |
 | --- | --- |
 | Each spider kind (7): orb weaver, jumping, wolf, huntsman, trapdoor, cellar, widow | $0.99 |
-| Each look (8): cartoon, neon outline, robot, hairy tarantula, peacock spider, ghost, pixel art, crystal | $0.99 |
+| Each look (9): cartoon, neon outline, robot, hairy tarantula, peacock spider, ghost, pixel art, crystal, lobster | $0.99 |
 | Each premium look (6): realistic, skeleton, web-slinger hero (red and blue), web-slinger hero (yellow and blue), web-slinger hero (red and black), caped flyer (blue and red) | $1.99 |
 | Each color (12): blue, rust, green, purple, gold, teal, pink, hero red and blue, onyx and red, metallic gold, rainbow, pearl | $0.99 |
 | A spider for each topic | $0.99 |
@@ -125,16 +132,22 @@ There are 93 products in all:
 | Each hat (8): top hat, cowboy hat, gold crown, party hat, graduation cap, chef's hat, pirate hat, propeller cap | $0.99 |
 | Each weather (7): fireflies, thunderstorm, snow, cherry blossoms, fog, starry night, weather that matches the season | $0.99 |
 | Each bored behavior (8): spins a corner web, walks the screen edges, web and walks taking turns, dances, takes naps, cleans its legs, bounces on a thread, a bit of everything | $0.99 |
-| Each page theme (9): sepia, blueprint, forest, spooky, neon, ocean, candy, terminal, sunset | $0.99 |
-| Each preset (10): Spooky night, Cyber, Cozy reading, Forest, Blueprint, Party, Pixel, Deep sea, Hacker terminal, Candy land. It also unlocks every item it uses | $1.99 |
+| Each page theme (10): sepia, blueprint, forest, spooky, neon, ocean, candy, terminal, sunset, lobster shack | $0.99 |
+| Each hunting style (3): pounces, silk lasso, ambush | $0.99 |
+| Each web style (4): funnel, sheet, tangle, zigzag orb | $0.99 |
+| Each bug to catch (6): mosquitoes, moths, ladybugs, bees, butterflies, fireflies | $0.99 |
+| Each preset (11): Spooky night, Cyber, Cozy reading, Forest, Blueprint, Party, Pixel, Deep sea, Hacker terminal, Candy land, Lobster shack. It also unlocks every item it uses | $1.99 |
 
 | Bundle | Price | What's in it |
 | --- | --- | --- |
 | Starter | $4.99 | Every spider kind, every color, a spider for each topic, flies, faster speeds |
 | Hat pack | $4.99 | All eight hats |
-| Collector | $9.99 | Starter, plus the $0.99 looks, seasonal looks, hats, weather, bored behaviors and page themes |
+| Bug pack | $2.99 | All six bugs to catch |
+| Collector | $9.99 | Starter, plus the $0.99 looks, seasonal looks, hats, weather, bored behaviors, page themes, hunting styles, web styles and bugs |
 | Deluxe | $14.99 | Collector, plus the premium looks |
 | Everything | $19.99 | Every item and preset, and everything added later |
+
+Every bundle also includes anything added to its sections later. Buy the Hat pack today and next year's new hats are yours too.
 
 - **Buying:** through Google Play in the Android app. Purchases belong to your Google account and unlock on every Android device signed in with it. **Restore purchases** checks Google Play again.
 - **On the website:** paid options show their price, and the store points to the Android app.
