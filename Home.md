@@ -8,13 +8,17 @@ Welcome to the Arachnotes wiki!
 | **Android app** | Coming to Google Play (package `com.arachnotes.web`). Test builds are on [the latest release](https://github.com/real-CAK3D/CAK3D-Crawler/releases/latest) |
 | **Privacy policy** | [privacy.html](https://real-cak3d.github.io/CAK3D-Crawler/privacy.html) (also linked from **?** → About in the app) |
 
-**New in 1.9:**
+**New in 1.13:**
 
-- **A new name:** the app is now called Arachnotes.
-- **A simpler toolbar** that fits on one row on a phone: **Spider**, **Web**, **Ask**, **Pages**, **Settings**, **?** and **Hide**. See [[Getting Started]].
-- **Help (?)** explains every part of the screen, shows a legend of the topic colors, and lists the shortcuts. **Point at anything** lets you tap any part of the screen to see what it is.
-- **Help & support** in Settings: your support ID, **Report an issue**, and **Check for updates**.
-- **New in the store:** eight hats and a hat pack, new bored behaviors, four page themes and three presets ([[Customizing]]).
+- **A real spider web** in the [[Web View]]: the main topic at the hub, a sector for each topic, a keyword in each cell. Tap a keyword to spin a new web around it.
+- **New web view tabs:** **Nest** (the old graph, more spread out, and you can drag keywords where you want them), **Graph** (bar charts of topics and keywords) and **Media**.
+- **Pictures and videos** from crawled web pages are kept, sorted into topics and keywords, and cited ([Pictures and videos](Web-View#pictures-and-videos)).
+- **The [[Code Reader]]:** Pages → Read code (or **K**). Open code, a project or a GitHub link and see every function, class and variable as a web, with what each one does and where it's used.
+- **Settings is a full page** with two rows of tabs. Help & support is the **?** at its top right ([[Customizing]]).
+- **Every window is a full page** with a **← Back** button: Help, Ask, Library, Open text, Study guide and Egg sac.
+- **Silk touches:** pages drop in on a thread, taps ripple like a web, and messages hang down on a thread.
+- **Tap a bug to squash it.** If the spider is close, it notices and grumbles.
+- **Tap the page** and the spider walks over, circles the spot, then goes back to what it was doing.
 
 See [[Roadmap]] for what's next.
 
@@ -23,8 +27,9 @@ See [[Roadmap]] for what's next.
 1. [[Getting Started]]: open it on the web, install it on Android, load your first text, find your way around the screen.
 2. [[Crawling Texts]]: sources, scans and OCR, crawling a site, the research focus, steering the spider, keyboard shortcuts.
 3. [[Egg Sacs]]: how webs get packed into sacs, the keyword tree, bridges between sacs, merging, splitting, hand-picking.
-4. [[Web View]]: the keyword graph and list view, the timeline, comparing two texts, the site map, flashcards and study sessions.
+4. [[Web View]]: the spider web, the nest and list view, charts, pictures and videos, the timeline, comparing two texts, the site map, flashcards and study sessions.
 5. [[Research and Citations]]: asking questions, cited summaries, the library, working together, exporting to Zotero and BibTeX.
+6. [[Code Reader]]: open code, a project or a GitHub link and see what every part does.
 
 ## Make it yours
 

@@ -8,6 +8,7 @@
 - [[Crawl Stats]]
 - [[Study Guide]]
 - [[Research and Citations]]
+- [[Code Reader]]
 
 **Make it yours**
 - [[Use Your Own AI]]

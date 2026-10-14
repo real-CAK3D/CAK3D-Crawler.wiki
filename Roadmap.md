@@ -1,3 +1,22 @@
+## Done in v1.10 to v1.13
+
+- **A real spider web** in the web view: the main topic at the hub, a sector per topic, a keyword in each cell. Tap a keyword to spin a new web around it.
+- **Nest** (the old graph), more spread out: tap to zoom in, drag keywords anywhere and they stay put. A new **Graph** tab with bar charts.
+- **Pictures and videos** from crawled pages, sorted into keywords and topics and cited, in a new **Media** tab, keyword notes, egg sacs, the study guide and saved notes.
+- **The code reader:** maps and explains code in JavaScript, Python, Java, C#, Go and many more languages, from pasted code, files, a `.zip` or a GitHub link.
+- **Settings as a full page** with two rows of tabs; Help & support moved to the **?** at its top right.
+- **Every window as a full page** with a Back button, and silk touches: pages drop in on a thread, taps ripple, messages hang down on a thread.
+- **Tap a bug to squash it,** and **tap the page** to have the spider come and look.
+- **Shortcuts:** **K** opens the code reader, and **Esc** also closes the live stats.
+- **Fixes:**
+  - one error in a frame can no longer freeze the animation,
+  - several cases where the spider got stuck (feeding a fly while busy, helpers catching the last keywords, an interrupted bounce, hunts and pounces ending mid-hop),
+  - dragging and panning the Nest on touch screens,
+  - background sounds no longer pile up while the app is hidden,
+  - the toolbar count no longer shows more crawled than found,
+  - pressing Enter in a Settings or Library field no longer closes the page without saving.
+- **Tests** that walk through every screen at phone and desktop size, in light and dark, plus tests for the code reader and for pictures and videos.
+
 ## Done in v1.9
 
 - **A new name:** CAK3D Crawler is now **Arachnotes**, by CAK3D_Creations (Android package `com.arachnotes.web`)

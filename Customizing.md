@@ -1,4 +1,17 @@
-Everything is in **Settings** (the cobweb cog in the toolbar), grouped in tabs: Spider, Moves, Web, Effects, Sacs & babies, Theme, Research, and Help & support. Changes save on the device automatically.
+Everything is in **Settings** (the cobweb cog in the toolbar). Settings opens as a full page. **← Back** (or Esc) closes it. Changes save on the device automatically.
+
+The tabs are in two rows. The top row picks a section, and the row under it picks a page in that section:
+
+| Section | Pages |
+| --- | --- |
+| **Spider** | Look, Moves, Sacs & babies |
+| **Web & effects** | Web, Effects & sound |
+| **Theme** | |
+| **Research** | |
+
+**Help & support** is the **?** in a little web at the top right of Settings. It has your support ID, **Report an issue** and **Check for updates** (see [[FAQ and Troubleshooting]]).
+
+Pressing **Enter** in a text field doesn't close Settings. It saves or sends what that field is for, like a name or a key.
 
 At the top of Settings:
 
@@ -8,6 +21,8 @@ At the top of Settings:
 - **✦ Store** opens the store page (see [The store](#the-store) below).
 
 ## Spider
+
+In **Settings → Spider → Look**:
 
 | Setting | Options |
 | --- | --- |
@@ -37,7 +52,7 @@ With **Flies to hunt** above 0, flies buzz around the page.
 
 ### When it's bored, and when it's done
 
-**When it's bored** (Settings → Spider) sets what the spider does when it has nothing to crawl:
+**When it's bored** (Settings → Spider → Look) sets what the spider does when it has nothing to crawl:
 
 - **Just rests** (the default)
 - **Spins a corner web and crawls the screen edges, taking turns** ✦
@@ -59,12 +74,16 @@ These are just for fun. The flies that mark **prey** for your research focus are
 
 ## Moves
 
+In **Settings → Spider → Moves**:
+
 - **Speed:** slow, normal, fast ✦ or very fast ✦.
 - **Comes in:** from the left or right, drops on a thread, climbs up from below, floats down on silk, hatches out of an egg, fades in, or a surprise each time.
 - **When the crawl is done, the spider…:** stays put, wanders around its web, falls asleep (z z z), walks off left or right, climbs a thread up and away, floats away on silk, or burrows into the page. If it leaves, it comes back when there's more to crawl.
 - **Replay entrance** to try one.
 
 ## Web
+
+In **Settings → Web & effects → Web**:
 
 - **Layout** (which words connect): match the spider, tangle (nearby words), wheel (spokes to a center), trail (one to the next), star (everything to the first), by topic (only same-topic words), by meaning (words that appear together), nearest.
 - **Extra links per word:** 1 to 5.
@@ -74,9 +93,11 @@ These are just for fun. The flies that mark **prey** for your research focus are
 
 ## Effects
 
+In **Settings → Web & effects → Effects & sound**:
+
 **When it catches a keyword:** a ripple, sparkles, the word floating up, the letters flying into the spider, the word wrapped in silk, or the word reeled in on a thread.
 
-**Sound:** sound effects, tiny footsteps as it crawls, a background sound (rain, night crickets, wind, a quiet library, a crackling fire) and music (Music box, Lo-fi study, Spooky crawl, Sea shanty), with a volume slider. All of it is made by the app itself, so there are no sound files to download. Sound starts after your first tap and pauses when the app is in the background.
+**Sound:** sound effects, tiny footsteps as it crawls, a background sound (rain, night crickets, wind, a quiet library, a crackling fire) and music (Music box, Lo-fi study, Spooky crawl, Sea shanty), with a volume slider. All of it is made by the app itself, so there are no sound files to download. Sound starts after your first tap and pauses when the app is in the background. Background sounds don't pile up while the app is hidden.
 
 - When it catches a keyword: ripple, sparkles, the word floats up, all of them, or nothing.
 - A "!" when it spots its next keyword.
@@ -85,7 +106,7 @@ These are just for fun. The flies that mark **prey** for your research focus are
 
 ## Sacs and spiderlings
 
-In **Sacs & babies**:
+In **Settings → Spider → Sacs & babies**:
 
 - **Spiderlings look like:** tiny spiders, mini copies of the parent, or glowing fireflies.
 - **Spiderlings do:** a bit of everything, go mark related keywords, scatter across the page, float away on silk, or **build bridges to related sacs**. See [[Egg Sacs]].

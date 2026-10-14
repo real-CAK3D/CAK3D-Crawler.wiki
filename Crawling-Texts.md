@@ -101,12 +101,13 @@ Long texts: when the next keyword is far away, the spider zips down a silk line 
 | C | Contents: chapters, pages and sources |
 | G | Make a study guide (select a paragraph or more first for a guide to just that part) |
 | L | Open the library |
-| S | Show or hide the live stats |
+| K | Open the [[Code Reader]] |
+| S | Show or hide the live stats (Esc also closes them) |
 | T | Switch between light, dark and your device's theme |
 | H | Hide or show the toolbar |
 | ? | Open Help |
 | Esc | Close whatever is open, and stop reading aloud |
 
-The same list is in **? → Shortcuts** in the app. The graph and flashcards have their own keys; see [[Web View]] and [[Accessibility]].
+The same list is in **? → Shortcuts** in the app. The web, the nest and the flashcards have their own keys; see [[Web View]] and [[Accessibility]].
 
 Next: [[Egg Sacs]]

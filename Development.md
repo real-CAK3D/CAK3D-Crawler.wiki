@@ -18,7 +18,7 @@ Edit `src/arachnotes.html`, run `npm run build` again, and refresh. (`npm run ic
 
 `npm run build` minifies and obfuscates the app's code. For a readable build while debugging, run `PLAIN_BUILD=1 npm run build`.
 
-The build bundles everything the app loads at run time into `www/vendor/` (the Anthropic SDK, the PDF and EPUB readers, and Tesseract for OCR), and writes `config.js`. `config.js` holds the default AI and store settings from the environment variables below, `support` (the Supabase URL and publishable key for issue reports and fixes), and `version` (from `package.json`).
+The build bundles everything the app loads at run time into `www/vendor/` (the Anthropic SDK, the PDF and EPUB readers, Tesseract for OCR, and JSZip for the code reader), and writes `config.js`. `config.js` holds the default AI and store settings from the environment variables below, `support` (the Supabase URL and publishable key for issue reports and fixes), and `version` (from `package.json`).
 
 ## Tests
 
@@ -33,10 +33,35 @@ npm test
 Some of what they check:
 
 - `offline.spec`: with no internet and no AI, the spider reads a text, finds its keywords and topics, links them, and answers questions with passages.
+- `walk.spec`: walks through every screen at phone and desktop size, in light and dark, and fails on page or console errors, sideways scrolling, or buttons pushed off screen.
+- `code.spec`: the code reader opens with the example code and explains it, the map drills in, pasted code in several languages, several files and a `.zip` (skipping `node_modules`), a GitHub project, and a phone-sized screen.
+- `media.spec`: pictures and videos from an ordinary page are kept, sorted into topics and cited; Wikipedia pictures come with their author and license; they show up in the study guide and saved notes; and the Media tab explains itself when there are none.
 - `toolbar.spec`: every toolbar button fits on one row on a phone with no sideways scrolling, the toolbar can be hidden and shown, Help explains whatever you point at, and Settings shows a support ID and a way to report an issue.
 - `guide.spec`, `stats.spec`, `store.spec`, `import.spec` and others cover the study guide, live stats, store, file imports and more.
 
 They run on desktop Chrome, plus a phone-sized smoke test (Pixel 7). On a failure, Playwright keeps a trace you can open with `npx playwright show-trace`.
+
+## Inside the app
+
+A few parts that are shared or easy to miss in `src/arachnotes.html`:
+
+### The silk renderer
+
+`silkPaint(canvas, state, model, now)` draws the orb web used by both the web view's **Web** tab and the code reader's **Map**. The model is a center label and a list of groups (each with a name, a color and a list of items). `silkLayout` places one sector per group and one cell per item, and `silkHit` turns a tap into a cell index (or `-2` for the hub). It draws the spin-in, the sway, dew and anchor threads. To add another web picture, build groups and call `silkPaint`; don't copy the drawing code.
+
+### Pictures and videos
+
+When a web page loads, `mediaFromHtml` (ordinary pages) and `mediaFromMd` (text from the reader service) collect pictures and videos into the source's `media` list: figures with captions, alt text, `<video>`, and YouTube and Vimeo embeds. Icons, logos, tracking pixels and SVG decorations are skipped. For Wikipedia, `wikiMedia` asks the Wikimedia API for each file's author, date and license.
+
+After the crawl finds its keywords, `sortMedia` scores each item against the keywords in its caption (counts most), alt text and nearby text, and gives it up to five keywords and the topic they vote for. `mediaRef` writes its citation in APA, MLA or Chicago. `mediaCard` draws the card used in the Media tab, keyword notes, egg sacs and the study guide. Pictures are loaded from their original site with `referrerpolicy="no-referrer"`; nothing is copied.
+
+### The code reader engine
+
+`CodeParse` is a small on-device engine with no dependencies. `CodeParse.analyze(files)` picks a language from each file's extension (or its `#!` line), tokenizes it (strings, comments and each language's comment style), and finds every function, method, class or type, variable, constant, property and import. It then records every use of each one as a read, a change or a call, and which function it happens inside. That gives each part its `calls`, `calledBy`, `reads`, `writes`, `members` and `uses`, plus event handlers and doc comments for the plain-words explanation.
+
+Languages: JavaScript/TypeScript (including Vue and Svelte files), Python, Ruby, shell, Java, Kotlin, Scala, Groovy, Dart, C/C++, C#, Go, Rust, Swift, PHP, Lua, and `<script>` blocks inside HTML.
+
+`codeLoad` runs the engine and saves the last project in local storage (`cak3d-code`) when it's under about 1.5 MB. Files come from paste, file picks, a `.zip` (read with JSZip, bundled into `www/vendor/`), or GitHub (the trees API, then `raw.githubusercontent.com`; up to 150 files, six at a time). The limits are in `CODE_LIMIT` and the skipped folders in `CODE_SKIP`.
 
 ## Deploys and releases
 
@@ -109,7 +134,7 @@ Use the **same upload key for every release**: Android only installs updates sig
 
 ## Support and fixes
 
-Each install makes a random support ID like `AN-7K3Q-9XWD-2M4P`. It isn't linked to the person, and a backup or crawl file never copies it. Users see it in **Settings → Help & support** and in **? → About**.
+Each install makes a random support ID like `AN-7K3Q-9XWD-2M4P`. It isn't linked to the person, and a backup or crawl file never copies it. Users see it in Help & support (the **?** at the top right of Settings) and in **? → About**.
 
 **Report an issue** sends the user's message, an optional email, the support ID, the app version and, if they tick the box, their app settings (no texts, notes or API keys) to the Supabase database. Reports can't be read from the app. Reports older than 12 months are deleted automatically.
 

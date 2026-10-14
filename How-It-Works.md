@@ -34,7 +34,7 @@ For a question, each sentence scores 2 points per question word it contains, plu
 
 ## Bridges between sacs
 
-Every keyword knows its **neighbors**: the keywords it shares sentences with (the same links used for topics and the graph). Two sacs are related when they hold the same keyword, or when a keyword in one sac is a neighbor of a keyword in the other. Each such pair is scored (a shared keyword counts most, then the strongest neighbor links), and the best pairs make the bridge.
+Every keyword knows its **neighbors**: the keywords it shares sentences with (the same links used for topics, the web and the nest). Two sacs are related when they hold the same keyword, or when a keyword in one sac is a neighbor of a keyword in the other. Each such pair is scored (a shared keyword counts most, then the strongest neighbor links), and the best pairs make the bridge.
 
 The passages under **Connected sacs** are sentences where both keywords of a pair appear together, so you see the two topics meeting in the text.
 
@@ -70,7 +70,7 @@ In the Android app, purchases go through Google Play and are checked with your G
 
 ## Support ID and fixes
 
-The first time the app runs, it makes a random support ID like `AN-7K3Q-9XWD-2M4P`. It isn't linked to your name or Google account, and backups and crawl files never copy it. When the app starts, it sends only this ID to the support server to ask whether a fix is waiting for it: a message, a settings reset, a changed setting, or a store item granted or taken back. That way a problem can be fixed for one install without an app update. **Report an issue** in Settings → Help & support sends your message, the ID and the app version, plus your email and settings only if you add them. Reports are deleted after 12 months.
+The first time the app runs, it makes a random support ID like `AN-7K3Q-9XWD-2M4P`. It isn't linked to your name or Google account, and backups and crawl files never copy it. When the app starts, it sends only this ID to the support server to ask whether a fix is waiting for it: a message, a settings reset, a changed setting, or a store item granted or taken back. That way a problem can be fixed for one install without an app update. **Report an issue** (the **?** at the top right of Settings) sends your message, the ID and the app version, plus your email and settings only if you add them. Reports are deleted after 12 months.
 
 ## Where things are saved
 

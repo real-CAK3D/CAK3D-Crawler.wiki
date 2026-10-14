@@ -1,33 +1,65 @@
 Press **Web** in the toolbar (or `W`) to see everything the spider collected.
 
-The tabs along the top are **Graph**, **Timeline**, **Compare**, **Flashcards**, and **Site map** when you've crawled a site. Arrow keys move between tabs.
+The tabs along the top are **Web**, **Nest**, **Graph**, **Media**, **Timeline**, **Compare**, **Flashcards**, and **Site map** when you've crawled a site. Arrow keys move between tabs.
 
 The chips under them filter by topic and show crawled/total counts. **Include keywords not crawled yet** shows the whole text's keywords.
 
-## Graph
+## Web
 
-Keywords as dots, grouped by topic. Lines connect keywords that appear in the same sentences.
+The keywords drawn as a real orb web. The text's main topic sits at the hub. Each topic gets its own sector of the web, and each keyword sits in a cell between the spokes and the spiral, with the most-used ones nearest the middle.
 
-- **Click a dot** to see its connections and the sentences where it appears (the notes panel on the right).
-- **Drag the background** to pan, **scroll** or use **+ / −** to zoom, **Fit** to reset.
-- **Drag a dot** to move it.
+- **Tap a keyword** to see its notes (the panel on the right) and spin a new web around it: that keyword moves to the hub, with the keywords it connects to around it.
+- **The trail** at the top shows the keywords you've opened. Tap one to go back to it. Tapping the hub also goes back a step.
+- The web spins itself in when it opens, sways a little, and has dew on its threads and anchor threads out to the edges.
+
+**Keyboard:** click the web or Tab to it. **Arrow keys** move between keywords, **Enter** opens one, **Backspace** goes back a step. Screen readers announce each keyword and its topic.
+
+## Nest
+
+Keywords as dots, clustered by topic. Lines connect keywords that appear in the same sentences. (This was called *Graph* before v1.12.)
+
+- **Tap a keyword** to zoom in on it and see its connections and the sentences where it appears (the notes panel on the right). **Tap the background** to zoom out.
+- **Drag a keyword** anywhere. It stays where you put it, and its place is saved with the crawl in the Library. **Reset layout** lets all of them go.
+- **Drag the background** to pan, **scroll** or use **+ / −** to zoom, **Fit** to reset. Dragging works on touch screens too.
 - **All labels** shows every word; otherwise the busiest ones are labeled until you zoom in.
-- **Hide notes** gives the graph the full width.
+- **Hide notes** gives the nest the full width.
 - **List view** shows the same keywords as a list grouped by topic, with how often each appears and what it's connected to. Press it again (**Graph view**) to go back.
 
 ### With the keyboard
 
-Click the graph or Tab to it, then:
+Click the nest or Tab to it, then:
 
 | Key | Does |
 | --- | --- |
 | Arrow keys | Move to the nearest keyword in that direction |
 | Enter | Jump to the selected keyword's notes |
 | + / − | Zoom in or out |
-| 0 | Fit the graph |
+| 0 | Fit the nest |
 | L | Switch to the list view |
 
 Screen readers announce each keyword as you move to it. See [[Accessibility]].
+
+## Graph
+
+Bar charts of what the spider found:
+
+- **Topics, by how often they come up:** each topic with its number of mentions and keywords.
+- **Most-mentioned keywords:** the top 20.
+- **Keywords through the text:** how many keyword mentions fall in the beginning, middle and end.
+
+**Tap a keyword's bar** to open it in the Web tab. **Tap a topic's bar** to show only that topic.
+
+## Media
+
+The pictures and videos from web pages you've crawled, grouped by topic. See [Pictures and videos](#pictures-and-videos) below.
+
+Each one shows:
+
+- the picture, or the video's preview (tap it to open the original),
+- its caption or description,
+- **keyword chips** for the keywords it shows (tap one to open it in the Web tab),
+- a **citation** in your citation style (APA, MLA or Chicago, set in Settings → Research),
+- **Copy citation** and **Show in text** (jumps to the spot on the page where it was).
 
 ## Timeline
 
@@ -74,10 +106,26 @@ Every card in order, without scheduling.
 
 Export them for Anki with **Flashcards .csv**.
 
+## Pictures and videos
+
+When you crawl a web page, the app keeps its pictures and videos:
+
+- pictures in figures, with their captions and alt text,
+- videos on the page, and YouTube and Vimeo videos embedded in it,
+- on Wikipedia, each file's author, date and license, from Wikimedia.
+
+It leaves out icons, logos, tracking pixels and small decorations.
+
+Each picture or video is sorted into the keywords its caption, alt text and nearby text mention, and into their topic. Then it's cited like any other source ([[Research and Citations]]).
+
+You'll find them in the **Media** tab, in a keyword's notes, in [[Egg Sacs]], in the [[Study Guide]] (a *Pictures and videos* section), and in saved notes (*Outline .md* includes each picture with its citation).
+
+Pictures load from the site they came from, so they need an internet connection. Offline, a card says the picture can't load, but the caption and citation are still there.
+
 ## Notes panel and export
 
 Without a selection, the notes panel lists your egg sacs, your questions, passages about your focus, and every topic with its keywords.
 
-**Export** (under **Topics & export** at the top of the web view): *Outline .md* (topics, keywords, quotes, sacs with summaries and sources, questions with answers and sources), *Keywords .csv*, *Flashcards .csv*, *Share as web page*, *Zotero (RIS)*, *BibTeX*, or *Copy notes*. See [[Research and Citations]].
+**Export** (under **Topics & export** at the top of the web view): *Outline .md* (topics, keywords, quotes, sacs with summaries and sources, questions with answers and sources, pictures and videos with their citations), *Keywords .csv*, *Flashcards .csv*, *Share as web page*, *Zotero (RIS)*, *BibTeX*, or *Copy notes*. See [[Research and Citations]].
 
 Next: [[Research and Citations]]

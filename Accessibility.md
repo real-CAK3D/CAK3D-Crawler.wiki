@@ -4,9 +4,11 @@ Arachnotes works with a keyboard alone and with screen readers (NVDA, JAWS, Voic
 
 - **Skip to the text:** the first thing you reach with Tab. It jumps past the top bar straight to the page.
 - **Toolbar menus:** **Spider**, **Ask** and **Pages** open a short menu. Every item in them also has a key (below), except the Pages items for opening a text and searching for more pages.
-- **Tab strips** (the web view tabs, the Settings tabs, the Help tabs, the flashcard modes): **arrow keys** move between tabs, **Home** and **End** go to the first and last.
-- **Esc** closes whatever is open.
-- The app-wide shortcuts (`W` web view, `A` ask, `/` search, `G` study guide, `L` library, `S` live stats and more) are listed in [[Crawling Texts]] and in **? → Shortcuts** in the app.
+- **Full pages:** Help, Ask, Library, Open text, Study guide, Egg sac, Settings, the store and the [[Code Reader]] each open as a full page with a **← Back** button at the top left.
+- **Tab strips** (the web view tabs, both rows of Settings tabs, the Help tabs, the code reader views, the flashcard modes): **arrow keys** move between tabs, **Home** and **End** go to the first and last.
+- **Esc** closes whatever is open, including the live stats panel.
+- **Enter** in a text field (in Settings, the Library and elsewhere) saves or sends what that field is for. It doesn't close the page.
+- The app-wide shortcuts (`W` web view, `A` ask, `/` search, `G` study guide, `L` library, `K` code reader, `S` live stats and more) are listed in [[Crawling Texts]] and in **? → Shortcuts** in the app.
 - **Help (?)** → *What's what* describes every part of the screen in plain text, and *Legend* lists the topic colors by name.
 
 ## Announcements
@@ -15,26 +17,46 @@ Screen readers hear what changes without moving focus, for example:
 
 - status messages, like *Crawl complete: 24 keywords collected*,
 - *Answer ready, citing 6 sources* when an answer comes in,
-- each keyword as you move around the graph,
+- each keyword as you move around the web or the nest,
 - when a flashcard is due next after you grade it.
 
-## The keyword graph
+## The web
 
-The graph is a picture, but you can use it fully from the keyboard. Tab to it in the [[Web View]], then:
+The **Web** tab in the [[Web View]] is a picture of a spider web, but you can use it fully from the keyboard. Tab to it, then:
+
+| Key | Does |
+| --- | --- |
+| Arrow keys | Move from keyword to keyword |
+| Enter | Open the keyword: its notes, and a new web with it at the hub |
+| Backspace | Go back a step |
+
+Each keyword is announced with its topic. The trail above the web is a row of buttons, so you can also Tab to any step and go back to it.
+
+## The nest
+
+The **Nest** tab is also a picture, and also works fully from the keyboard. Tab to it, then:
 
 | Key | Does |
 | --- | --- |
 | Arrow keys | Move to the nearest keyword in that direction. The first press picks the most frequent keyword. |
 | Enter | Jump to the selected keyword's notes: its connections and the sentences where it appears |
 | + / − | Zoom in or out |
-| 0 | Fit the whole graph |
+| 0 | Fit the whole nest |
 | L | Switch to the list view |
 
 Each keyword is announced with its topic, how often it appears, whether it's been crawled, and what it's connected to.
 
 ### List view
 
-**List view** (under the graph, or `L` on the graph) shows the same keywords as plain lists grouped by topic, with how many sentences each appears in and what it connects to. Choose a keyword to open its notes. Press **Graph view** to go back.
+**List view** (under the nest, or `L` on the nest) shows the same keywords as plain lists grouped by topic, with how many sentences each appears in and what it connects to. Choose a keyword to open its notes. Press **Graph view** to go back.
+
+## Charts and media
+
+The **Graph** tab's bars show their numbers as text, so screen readers read each topic and keyword with its count. The topic and keyword bars are buttons. In the **Media** tab, each picture has its alt text or caption as its description, and its citation as text.
+
+## The code reader
+
+The code map works like the web: arrow keys move between parts, **Enter** opens one, **Backspace** goes back. The side panel lists the same parts as buttons, and the **Explained** view has every part in plain text. See [[Code Reader]].
 
 ## The timeline
 

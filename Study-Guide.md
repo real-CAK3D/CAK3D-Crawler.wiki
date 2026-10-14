@@ -2,6 +2,8 @@ Turn a book, a chapter, an article or any passage into a study guide.
 
 ## Make one
 
+The guide opens as its own page. **← Back** returns to the text.
+
 - **Ask → Make a study guide** (or the **G** key) makes a guide for everything you've loaded.
 - To make a guide for just part of the text, **select a paragraph or more** and choose **Study guide for this selection** on the button that appears next to it.
 - It's also in the spider's menu (tap the spider), and under **Found for you** in the live stats when you're crawling for **Study** ([[Crawl Stats]]).
@@ -15,6 +17,7 @@ The guide follows the text's own chapters and headings. Text without headings is
   - **Key passages**, the sentences that matter most in that part
   - **Key terms**, each with the sentence that explains it
   - **Facts and figures**: sentences with numbers, dates and measurements
+- **Pictures and videos:** from crawled web pages, each with its caption and citation. This section is only in a guide for the whole text, not for a selection.
 - **Glossary:** every term the text defines ("X is…", "…called X").
 - **Practice questions:** fill-in-the-blank questions made from the text's definitions, plus "What does the text say about…?" questions. Answers are hidden until you tap **Show the answer**.
 
@@ -32,7 +35,7 @@ It only uses the key passages the guide found, and every sentence cites them, so
 
 ## Keep it
 
-- **Save .md:** Markdown, for notes apps like Obsidian or Notion.
+- **Save .md:** Markdown, for notes apps like Obsidian or Notion. Pictures are included as images, each with its citation.
 - **Save as web page:** a single file that opens in any browser and prints cleanly.
 - **Copy:** the whole guide as text.
 - **Study the flashcards:** opens the flashcards for spaced-repetition practice ([[Web View]]).

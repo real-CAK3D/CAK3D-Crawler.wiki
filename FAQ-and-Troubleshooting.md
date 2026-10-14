@@ -1,6 +1,30 @@
 ### How do I turn on sounds or music?
 
-Open **Settings → Effects → Sound**. Choose sound effects, crawling sounds, a background sound and music, and set the volume. Sound starts after you tap the screen once.
+Open **Settings → Web & effects → Effects & sound**. Choose sound effects, crawling sounds, a background sound and music, and set the volume. Sound starts after you tap the screen once.
+
+### Can it read code?
+
+Yes. Open **Pages → Read code** (or press **K**). Paste code, pick files or a `.zip` of a project, or paste a GitHub link. It shows every function, class and variable, what each one calls and what uses it, and explains it all in plain words. It works on your device without the internet. See [[Code Reader]].
+
+### The code reader says GitHub wants me to slow down
+
+GitHub allows 60 project looks an hour without a login. Wait a while and try again, or download the project from GitHub as a `.zip` (Code → Download ZIP) and open that with **Pick files, or a .zip of a project**.
+
+### The code reader didn't read all my files
+
+It reads up to 400 files from a `.zip` and 150 from a GitHub link, and skips folders like `node_modules`, `.git`, `dist` and `build`, minified files, and files that aren't code. Open a smaller folder, or a GitHub link to just the folder you want.
+
+### Does it keep the pictures and videos from web pages?
+
+Yes. When you crawl a web page, its pictures and videos are kept with their captions and credits, sorted into the topics and keywords they show, and cited in your citation style. Find them in the web view's **Media** tab, in a keyword's notes, in egg sacs, in the study guide and in saved notes. See [[Web View]].
+
+### Pictures show "can't load offline"
+
+Pictures and videos load from the site they came from, so they need the internet. Their captions and citations are saved with the crawl and still show offline.
+
+### Where did the graph go?
+
+The old keyword graph is now the **Nest** tab in the web view. The **Graph** tab now has bar charts, and the **Web** tab shows the keywords as a spider web. See [[Web View]].
 
 ### Do bundles include items added later?
 
@@ -8,7 +32,7 @@ Yes. A bundle covers whole sections of the store, so anything added to those sec
 
 ### Why is the spider walking along the edge of my screen?
 
-When it's bored it may go for a walk around the screen. You see it from the side, feet on the edge. Choose what it does when it's bored in **Settings → Spider → When it's bored**. *Just rests* keeps it still.
+When it's bored it may go for a walk around the screen. You see it from the side, feet on the edge. Choose what it does when it's bored in **Settings → Spider → Look → When it's bored**. *Just rests* keeps it still.
 
 ### Do testers need a login?
 
@@ -16,11 +40,11 @@ No. There are no accounts. Install the app or open the website and start reading
 
 ### Where's my support ID?
 
-In **Settings → Help & support**, with a **Copy** button. It's also in **? → About**. It looks like `AN-7K3Q-9XWD-2M4P`. It's random and isn't linked to your name or Google account. Send it along when you contact us about a problem, so we can find your report and send a fix to just your app.
+Open Settings and press the **?** at the top right (Help & support). It's there with a **Copy** button. It's also in **? → About**. It looks like `AN-7K3Q-9XWD-2M4P`. It's random and isn't linked to your name or Google account. Send it along when you contact us about a problem, so we can find your report and send a fix to just your app.
 
 ### How do I report a problem?
 
-Open **Settings → Help & support → Report an issue**. Say what you were doing and what happened. Add your email if you'd like a reply, and leave **Include my app settings** ticked if you're happy to share them (no texts, notes or API keys). Press **Send report**. Your support ID and the app version are sent with it. Reports are deleted after 12 months. You can also [open an issue on GitHub](https://github.com/real-CAK3D/CAK3D-Crawler/issues).
+Open Settings, press the **?** at the top right (Help & support), then **Report an issue**. Say what you were doing and what happened. Add your email if you'd like a reply, and leave **Include my app settings** ticked if you're happy to share them (no texts, notes or API keys). Press **Send report**. Your support ID and the app version are sent with it. Reports are deleted after 12 months. You can also [open an issue on GitHub](https://github.com/real-CAK3D/CAK3D-Crawler/issues).
 
 ### Does it work offline, or without an AI?
 
@@ -88,9 +112,13 @@ Exports open the share sheet. Choose **Files** or **Drive** to save them, or sen
 
 They're anchored to the words and re-measured every second. If something looks off after a big layout change (rotating the phone, zooming), it fixes itself within a second. If it stays wrong, [open an issue](https://github.com/real-CAK3D/CAK3D-Crawler/issues) with a screenshot.
 
+### I tapped the page and the spider walked over
+
+That's on purpose. It comes to see what you tapped, walks a circle around the spot, then goes back to crawling, resting or being bored.
+
 ### The spider left
 
-You chose an exit in Settings → Moves. It comes back when there's more to crawl: change the focus, click the page, add a keyword, or load a new text.
+You chose an exit in Settings → Spider → Moves. It comes back when there's more to crawl: change the focus, click the page, add a keyword, or load a new text.
 
 ### Is my text uploaded anywhere?
 

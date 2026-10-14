@@ -23,6 +23,22 @@ Choose **APA (7th)**, **MLA (9th)** or **Chicago (author-date)** in **Settings �
 - The **Sources** tab in **Ask → Find in the text** shows each source's reference with **Copy reference**, and **Copy bibliography** copies them all.
 - Every export ends with a bibliography in your style.
 
+## Pictures and videos
+
+Pictures and videos from crawled web pages are cited too (see [[Web View]] for how they're collected). Each citation uses what the app knows:
+
+- **who made it:** the credit on the page, or on Wikipedia the file's author from Wikimedia, or else the page's author or site,
+- **when:** the file's date, or the page's year, or *n.d.*,
+- **what it is:** its caption or alt text, marked as an image or a video,
+- **where it's from:** the page's title, and a link to the picture or video,
+- **its license**, when the page or Wikimedia gives one.
+
+For example, in APA:
+
+> Jane Doe. (2019). A garden spider in its orb web [Image]. Orb-weaver spider. https://upload.wikimedia.org/…/garden-spider.jpg License: CC BY-SA 4.0.
+
+The citation follows your style (APA, MLA or Chicago). **Copy citation** under each picture copies it.
+
 ## Zotero and BibTeX
 
 Send your sources to a reference manager with **Zotero (RIS)** or **BibTeX**. Both buttons are in the [[Web View]]'s save options, under **Topics & export**.
@@ -109,7 +125,7 @@ Very long books make long codes, and some messaging apps cut long messages short
 | Export | Contains |
 | --- | --- |
 | **Share as web page** | One self-contained `.html` file anyone can open: the keyword web as a clickable picture, topics and keywords with quotes, egg sacs with summaries and linked sources, your questions and answers, your notes, and the bibliography. Works offline, in light and dark. |
-| Outline .md | Topics with keywords and cited quotes, notes, sacs with summaries and sources, questions with answers and sources, passage notes, bibliography |
+| Outline .md | Topics with keywords and cited quotes, notes, sacs with summaries and sources, questions with answers and sources, passage notes, pictures and videos (each picture shown, with its citation), bibliography |
 | Keywords .csv | keyword, topic, sentences, crawled, related keywords, example sentence |
 | Flashcards .csv | front (keyword and topic), back (sentence); imports into Anki |
 | Zotero (RIS) | every source with its keywords and your notes, for Zotero, Mendeley, EndNote and others |
