@@ -2,9 +2,9 @@ Turn a book, a chapter, an article or any passage into a study guide.
 
 ## Make one
 
-- **Study guide** in the toolbar (or the **G** key) makes a guide for everything you've loaded.
+- **Ask → Make a study guide** (or the **G** key) makes a guide for everything you've loaded.
 - To make a guide for just part of the text, **select a paragraph or more** and choose **Study guide for this selection** on the button that appears next to it.
-- It's also in the web view's **Topics & export** tools, and in the stats panel when you're crawling for **Study**.
+- It's also in the spider's menu (tap the spider), and under **Found for you** in the live stats when you're crawling for **Study** ([[Crawl Stats]]).
 
 ## What's in it
 

@@ -1,6 +1,22 @@
+### Do testers need a login?
+
+No. There are no accounts. Install the app or open the website and start reading. On Android, store purchases are tied to your Google account through Google Play, not to a login in the app.
+
+### Where's my support ID?
+
+In **Settings → Help & support**, with a **Copy** button. It's also in **? → About**. It looks like `AN-7K3Q-9XWD-2M4P`. It's random and isn't linked to your name or Google account. Send it along when you contact us about a problem, so we can find your report and send a fix to just your app.
+
+### How do I report a problem?
+
+Open **Settings → Help & support → Report an issue**. Say what you were doing and what happened. Add your email if you'd like a reply, and leave **Include my app settings** ticked if you're happy to share them (no texts, notes or API keys). Press **Send report**. Your support ID and the app version are sent with it. Reports are deleted after 12 months. You can also [open an issue on GitHub](https://github.com/real-CAK3D/CAK3D-Crawler/issues).
+
+### Does it work offline, or without an AI?
+
+Yes. Reading, keywords, topics, the web, citations and study guides all run on your device. **Ask** returns the passages that best answer your question. An AI only adds written answers and summaries ([[Use Your Own AI]]). You need the internet only to load web pages, search the web, use an online AI, read the first scan in a new language, or buy store items.
+
 ### Can it crawl any web page?
 
-In the **web and Android versions**, yes: Source → *A web page*. Wikipedia loads directly. Other sites are read through the free [r.jina.ai](https://jina.ai/reader) reader service, which works for most public pages but not for pages behind a login or paywall. For those, copy the text and paste it into *My own text*.
+In the **web and Android versions**, yes: Pages → Open text, a file or a link → *A web page*. Wikipedia loads directly. Other sites are read through the free [r.jina.ai](https://jina.ai/reader) reader service, which works for most public pages but not for pages behind a login or paywall. For those, copy the text and paste it into *My own text*.
 
 Inside **claude.ai**, pages can't reach other websites, so paste the text instead.
 
@@ -33,19 +49,19 @@ The key is wrong, expired, or has no credit. Make a new one with your provider, 
 
 ### How much of a site can it crawl?
 
-Source → *A web page* → **Crawl further: follow its links** goes up to **30 extra pages** and **3 levels deep**. That's on purpose: it keeps crawls quick, keeps the web readable, and is polite to the sites (and the free reader service) it reads from. Tick **Stay on the same website** to keep it from wandering off to other sites, and press **Stop and crawl what's loaded** if you have enough. Pages behind a login or paywall can't be read. See [[Crawling Texts]].
+Pages → Open text, a file or a link → *A web page* → **Crawl further: follow its links** goes up to **30 extra pages** and **3 levels deep**. That's on purpose: it keeps crawls quick, keeps the web readable, and is polite to the sites (and the free reader service) it reads from. Tick **Stay on the same website** to keep it from wandering off to other sites, and press **Stop and crawl what's loaded** if you have enough. Pages behind a login or paywall can't be read. See [[Crawling Texts]].
 
 ### Why do some options have ✦ or 🔒?
 
-They're part of a paid pack: extra spider kinds, looks, colors, seasons and weather, page themes and spiderling styles. **✦** means you have it, **🔒** means it's still locked. Open the **✦ Store** tab in Settings to see them. Everything you need for research is free, and so is the High contrast theme. Right now, while the app is in development, every pack is unlocked. See [[Customizing]].
+They're store items: extra spider kinds, looks, colors, hats and seasonal looks, weather, bored behaviors, page themes and presets. **✦** means you have it, **🔒** means it's still locked. Press **✦ Store** at the top of Settings to see them. Everything you need for reading, research and study is free, and so is the High contrast theme. Right now, while the app is in development, everything is unlocked. See [[Customizing]].
 
-### Can I buy packs on the website?
+### Can I buy store items on the website?
 
-No. Packs are sold through Google Play in the Android app. On the website, paid options show 🔒 and the store points you to the Android app.
+No. Store items are sold through Google Play in the Android app. On the website, paid options show 🔒 and the store points you to the Android app.
 
 ### Are my purchases shared across devices?
 
-Yes, on Android: purchases belong to your Google account, so they unlock on every Android device signed in with it, and come back after a reinstall. If they don't show up, open the **✦ Store** and press **Restore purchases**. They don't carry over to the website.
+Yes, on Android: purchases belong to your Google account, so they unlock on every Android device signed in with it, and come back after a reinstall. If they don't show up, open **Settings → ✦ Store** and press **Restore purchases**. They don't carry over to the website.
 
 ### Android says it can't install the app
 
@@ -66,7 +82,7 @@ You chose an exit in Settings → Moves. It comes back when there's more to craw
 
 ### Is my text uploaded anywhere?
 
-No. Crawling, topics and the graph all run on your device. Text only leaves it when you load a page by link, send passages to the AI you chose, or share a crawl with **Work together**. See the [privacy policy](https://real-cak3d.github.io/CAK3D-Crawler/privacy.html).
+No. Crawling, topics and the graph all run on your device. Text only leaves it when you load a page by link, send passages to the AI you chose, share a crawl with **Work together**, or send a report with **Report an issue** (only the message you type, not your texts). See the [privacy policy](https://real-cak3d.github.io/CAK3D-Crawler/privacy.html).
 
 ### Does OCR upload my images?
 
@@ -74,7 +90,7 @@ No. Scanned PDF pages and photos of pages are read on your device. The only down
 
 ### My scan loads but the text is wrong or empty
 
-- Check **Language** in Source matches the scan, then open the file again. OCR reads in that language (English when it's set to detect automatically).
+- Check that **Language** (in Pages → Open text, a file or a link) matches the scan, then open the file again. OCR reads in that language (English when it's set to detect automatically).
 - OCR needs a clear picture: sharp, straight, well lit, with the text big enough to read. Retake blurry or tilted photos.
 - The first scan needs an internet connection to download the language data.
 - Handwriting usually doesn't work.
@@ -85,7 +101,7 @@ Open the [[Web View]] → **Flashcards** → **Study session**. Press **Space** 
 
 ### Keywords look like common words (*de*, *la*, *und*)
 
-The language guess was wrong. In **Source**, set **Language** to the text's language and load it again.
+The language guess was wrong. In **Pages → Open text, a file or a link**, set **Language** to the text's language and load it again.
 
 ### Read aloud doesn't make a sound
 

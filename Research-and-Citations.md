@@ -8,7 +8,7 @@ Anything the app tells you about a text comes with numbered sources:
   - **Web pages:** opens the page scrolled to that exact passage (a text fragment link; works in Chrome, Edge and Safari).
   - **PDFs at a web address:** opens the PDF at that page.
   - **The sample:** links to the Wikipedia articles for the keywords in that passage.
-  - **Text you pasted:** add *Where it's from* in Source, and it appears with every source (as a link if it's a URL).
+  - **Text you pasted:** add *Where it's from* when you open it (Pages → Open text, a file or a link), and it appears with every source (as a link if it's a URL).
 
 The AI is told to answer **only from the numbered passages** and to cite them after every sentence. If the passages don't answer the question, it says so.
 
@@ -20,12 +20,12 @@ Choose **APA (7th)**, **MLA (9th)** or **Chicago (author-date)** in **Settings �
   > “Many crops depend on honey bees for pollination.” (Lovelace, n.d., p. 2)
   >
   > Lovelace, A. (n.d.). Bees and Pollination.
-- **Find → Sources** shows each source's reference with **Copy reference**, and **Copy bibliography** copies them all.
+- The **Sources** tab in **Ask → Find in the text** shows each source's reference with **Copy reference**, and **Copy bibliography** copies them all.
 - Every export ends with a bibliography in your style.
 
 ## Zotero and BibTeX
 
-Send your sources to a reference manager with **Zotero (RIS)** or **BibTeX**. Both buttons are in the [[Web View]] export bar and in **Find → Sources**.
+Send your sources to a reference manager with **Zotero (RIS)** or **BibTeX**. Both buttons are in the [[Web View]]'s save options, under **Topics & export**.
 
 Each source becomes one entry with its title, author, year, link and the date you opened it, plus:
 
@@ -36,7 +36,7 @@ To import: in Zotero choose **File → Import** and pick the `.ris` file. For Bi
 
 Inside claude.ai the app can't save these files, so it copies them instead. In Zotero choose **File → Import from Clipboard**.
 
-References use what the app knows: the title, plus the author and year you enter in Source (filled in automatically from PDF and EPUB files when they include them), the site name and address for web pages, and the date you opened them. If you typed a full citation into *Where it's from*, it's used exactly as written.
+References use what the app knows: the title, plus the author and year you enter when you open it (filled in automatically from PDF and EPUB files when they include them), the site name and address for web pages, and the date you opened them. If you typed a full citation into *Where it's from*, it's used exactly as written.
 
 ## Your notes
 
@@ -53,7 +53,7 @@ Pick a voice and a speed in **Settings → Research**. It uses your device's bui
 
 ## Ask the text
 
-Press **Ask** (or `A`) and type a question.
+Open **Ask → Ask a question** (or press `A`) and type a question.
 
 1. The question's key words become your focus, so the spider hunts the relevant keywords.
 2. The app ranks the sentences that best match and lists them as sources (chapter and source titles are skipped).
@@ -69,18 +69,18 @@ Open an egg sac and choose **Summarize**. The AI reads the sac's keyword tree an
 
 - **Inside claude.ai:** your Claude account (it asks permission the first time).
 - **Web and Android:** whatever you set in Settings → Research → *Your AI*. See [[Use Your Own AI]].
-- **No AI:** everything still works; summaries and answers show the matching passages.
+- **No AI:** everything still works, even offline; summaries and answers show the matching passages.
 
 ## Library
 
-**Library** (or `L`) saves the current crawl: all its sources and where they're from, crawled keywords, sacs with their summaries, highlights, notes, questions, and a comparison text if you loaded one. **Open** brings it all back; the spider carries on from where it was.
+**Pages → Library** (or `L`) saves the current crawl: all its sources and where they're from, crawled keywords, sacs with their summaries, highlights, notes, questions, and a comparison text if you loaded one. **Open** brings it all back; the spider carries on from where it was.
 
 - Inside claude.ai, the library is private to your account and follows you between devices.
 - In the web and Android versions, it's saved on that device. To use it on another device, send a weave code or a backup (below).
 
 ## Work together
 
-Open **Library** and look under **Work together**. First fill in **Your name on notes you send**, so others can see who wrote what.
+Open **Pages → Library** and look under **Work together**. First fill in **Your name on notes you send**, so others can see who wrote what.
 
 **Inside claude.ai** (live):
 
@@ -96,7 +96,7 @@ Open **Library** and look under **Work together**. First fill in **Your name on 
 
 Very long books make long codes, and some messaging apps cut long messages short, so use a crawl file for those.
 
-**Moving to a new device:** **Back up everything** saves your whole library, settings, study progress and learned interests (not your AI keys) to one file. On the new device, **Restore a backup** brings it all back. Purchases come back from Google Play on their own.
+**Moving to a new device:** **Back up everything** saves your whole library, settings, study progress and learned interests (not your AI keys) to one file. On the new device, **Restore a backup** brings it all back. Purchases come back from Google Play on their own. A backup or crawl file never copies your support ID, so each device keeps its own.
 
 **Web and Android** (by file):
 

@@ -1,4 +1,4 @@
-The **Stats** button (or the **S** key) opens a panel along the bottom of the screen that shows, live, how the spider is deciding what it finds.
+**Live stats** at the top of Settings (or the **S** key, or **Crawl stats** in the spider's menu) opens a panel along the bottom of the screen that shows, live, how the spider is deciding what it finds.
 
 ## What are you crawling for?
 
@@ -8,7 +8,7 @@ Pick a purpose in the panel's **Crawling for** menu, or in Settings → Research
 | --- | --- | --- | --- |
 | **Keyword finder** (default) | a real keyword? | (crawls in reading order) | Top keywords |
 | **Research** | backed by passages? cited source? | well-mentioned keywords from cited sources | Best evidence: the passages that tie the most keywords together, with citations |
-| **Study** | explained in the text? | terms the text defines | To study: each term with the sentence that explains it, and a button to study them as flashcards |
+| **Study** | explained in the text? | terms the text defines | To study: each term with the sentence that explains it, and buttons to study them as flashcards or make a [[Study Guide]] |
 | **My interests** | one of your interests? | keywords you've shown interest in, and their neighbors | Matches your interests |
 | **Info grabber** | has a fact? | keywords with numbers, dates and measurements nearby | Grabbed info: each fact with its citation, and **Copy everything grabbed** |
 

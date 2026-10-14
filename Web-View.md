@@ -1,4 +1,4 @@
-Press **Web view** (or `W`) to see everything the spider collected.
+Press **Web** in the toolbar (or `W`) to see everything the spider collected.
 
 The tabs along the top are **Graph**, **Timeline**, **Compare**, **Flashcards**, and **Site map** when you've crawled a site. Arrow keys move between tabs.
 
@@ -44,7 +44,7 @@ Paste or open a second text. The crawler pulls its keywords the same way and sho
 
 ## Site map
 
-Appears after you crawl a web page and let the spider follow its links (Source → *A web page* → *Crawl further*; see [[Crawling Texts]]).
+Appears after you crawl a web page and let the spider follow its links (Pages → Open text, a file or a link → *A web page* → *Crawl further*; see [[Crawling Texts]]).
 
 - **The map:** the first page sits in the middle, and each level of links forms a ring around it, with silk between each page and the page that linked to it.
 - **The list:** the same pages as a nested list, so you can see which page led to which.
@@ -78,6 +78,6 @@ Export them for Anki with **Flashcards .csv**.
 
 Without a selection, the notes panel lists your egg sacs, your questions, passages about your focus, and every topic with its keywords.
 
-**Export:** *Outline .md* (topics, keywords, quotes, sacs with summaries and sources, questions with answers and sources), *Keywords .csv*, *Flashcards .csv*, *Share as web page*, *Zotero (RIS)*, *BibTeX*, or *Copy notes*. See [[Research and Citations]].
+**Export** (under **Topics & export** at the top of the web view): *Outline .md* (topics, keywords, quotes, sacs with summaries and sources, questions with answers and sources), *Keywords .csv*, *Flashcards .csv*, *Share as web page*, *Zotero (RIS)*, *BibTeX*, or *Copy notes*. See [[Research and Citations]].
 
 Next: [[Research and Citations]]

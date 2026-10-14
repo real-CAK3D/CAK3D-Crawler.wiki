@@ -1,6 +1,6 @@
 ## Sources
 
-Open **Source** and choose what to crawl.
+Open **Pages → Open text, a file or a link** and choose what to crawl.
 
 | Source | How | Notes |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Web pages and web search work in the web and Android versions. Inside claude.ai 
 Some PDFs are just pictures of pages, with no text you can select. The crawler notices and reads those pages with **OCR** (text recognition, using Tesseract) right on your device. Photos of pages (`.png`, `.jpg`, `.webp`) are read the same way. Your images are never uploaded.
 
 - Pages read from scans **keep their page numbers**, so citations still say *p. 12*.
-- A PDF can mix both kinds of page: pages with real text are read directly, scanned ones with OCR. When it's done, Source tells you how many pages were read from scans.
+- A PDF can mix both kinds of page: pages with real text are read directly, scanned ones with OCR. When it's done, the dialog tells you how many pages were read from scans.
 - The first time you read a scan in a language, the app downloads that language's recognition data. After that it's saved.
 - Set **Language** before opening the file if the scan isn't in English, so OCR reads it in the right language.
 - OCR takes a few seconds per page and works best on clear, straight, well-lit pages.
@@ -39,7 +39,7 @@ When it's done, the [[Web View]] has a **Site map** tab showing how the pages co
 
 ### More pages on the same subject
 
-**More pages** in the toolbar (or in the spider's menu) searches the web for more on what you're crawling. It uses your focus, or the title and its strongest keywords, and you can change the search words. Tick the results you want. With **Add these pages to what's crawled now** on, they join the current crawl as extra sources, so their keywords, topics and citations mix with what you already have. Turn it off to start a new crawl with just those pages.
+**Pages → Search the web for more pages** (or **More pages** in the spider's menu) searches the web for more on what you're crawling. It uses your focus, or the title and its strongest keywords, and you can change the search words. Tick the results you want. With **Add these pages to what's crawled now** on, they join the current crawl as extra sources, so their keywords, topics and citations mix with what you already have. Turn it off to start a new crawl with just those pages.
 
 ### Several sources in one crawl
 
@@ -47,7 +47,7 @@ Fill in a source and press **Add as another source**, then add more: any mix of 
 
 - Every citation says which source a passage came from.
 - The [[Web View]] shows **Where sources agree**: keywords that come up in more than one source. Keyword chips show how many sources mention them.
-- The sources are listed in **Find → Sources** with ready-made references.
+- The sources are listed in the **Sources** tab of **Ask → Find in the text**, with ready-made references.
 
 ### Languages
 
@@ -59,11 +59,11 @@ Your last crawl is remembered on this device, so it's still there the next time 
 
 ## Find and contents
 
-Press **Find** (or `/`).
+Open **Ask → Find in the text** (or press `/`).
 
 - **Search:** every matching sentence, with where it is (source, chapter, page) and a highlight on the page itself. Accents don't matter: `arana` finds `araña`. Each result can be shown in the text, cited or noted.
 - **Contents:** every chapter and heading, with page numbers for PDFs. **Go to page** jumps straight to a page. (Shortcut: `C`.)
-- **Sources:** each source with its reference in your citation style, **Copy bibliography**, and export to **Zotero (RIS)** or **BibTeX** (see [[Research and Citations]]).
+- **Sources:** each source with its reference in your citation style, and **Copy bibliography**. Zotero (RIS) and BibTeX export are in the web view's save options (see [[Research and Citations]]).
 
 ## Research focus
 
@@ -84,7 +84,7 @@ Keywords you open, pick for a sac, write notes on, search for or ask about count
 - **Double-click a paragraph** to select it, then choose **Study guide for this selection**.
 - **Click a keyword** for its card: crawl it now, open it in the [[Web View]], pick it for a sac, or add a note.
 - **Select a few words** and choose **Add as a keyword** to add your own. They go in the *My highlights* topic and get crawled next.
-- **Follow** keeps the page scrolling with the spider. Scrolling yourself turns it off.
+- **Spider → Follow the spider** keeps the page scrolling with the spider. Scrolling yourself turns it off.
 
 Long texts: when the next keyword is far away, the spider zips down a silk line instead of walking.
 
@@ -92,18 +92,21 @@ Long texts: when the next keyword is far away, the spider zips down a silk line 
 
 | Key | Does |
 | --- | --- |
-| Space | Pause or resume |
+| Space | Pause or resume the crawl |
+| F | Follow the spider, or stop following it |
+| R | Restart the crawl |
 | W | Open or close the web view |
 | A | Ask the text a question |
 | / | Search inside the text |
 | C | Contents: chapters, pages and sources |
-| F | Follow on or off |
+| G | Make a study guide (select a paragraph or more first for a guide to just that part) |
 | L | Open the library |
-| T | Light, dark or automatic theme |
-| R | Restart the crawl |
-| ? | Tips and shortcuts |
+| S | Show or hide the live stats |
+| T | Switch between light, dark and your device's theme |
+| H | Hide or show the toolbar |
+| ? | Open Help |
 | Esc | Close whatever is open, and stop reading aloud |
 
-The graph and flashcards have their own keys; see [[Web View]] and [[Accessibility]].
+The same list is in **? → Shortcuts** in the app. The graph and flashcards have their own keys; see [[Web View]] and [[Accessibility]].
 
 Next: [[Egg Sacs]]

@@ -1,25 +1,34 @@
-Everything is in **Settings**, grouped in tabs. Changes save on the device automatically.
+Everything is in **Settings** (the cobweb cog in the toolbar), grouped in tabs: Spider, Moves, Web, Effects, Sacs & babies, Theme, Research, and Help & support. Changes save on the device automatically.
 
-**Quick style** applies a preset: Classic, Spooky night, Cyber, Cozy reading, Forest, Blueprint, Party, Pixel, or Study mode. **Surprise me** shuffles the look. **✦ Store** opens the store page (see [The store](#the-store) below).
+At the top of Settings:
+
+- **Quick style** applies a preset: Classic, Spooky night, Cyber, Cozy reading, Forest, Blueprint, Party, Pixel, Deep sea, Hacker terminal, Candy land, or Study mode.
+- **Surprise me** shuffles the look.
+- **Live stats** shows or hides the live stats panel ([[Crawl Stats]]).
+- **✦ Store** opens the store page (see [The store](#the-store) below).
 
 ## Spider
 
 | Setting | Options |
 | --- | --- |
-| Kind (how it moves) | Cobweb weaver (steady walker) · Orb weaver (wheel webs) · Jumping spider (hops; feet grab words on landing) · Wolf spider (fast runner) · Huntsman (long legs, very fast) ✦ · Trapdoor spider (waits, then pounces) ✦ · Cellar spider (tiny body, very long legs) ✦ · Widow (glossy, with a red hourglass) ✦ |
-| Look | Classic · Cartoon with googly eyes that follow its target · Neon outline ✦ · Robot with LED eyes ✦ · Hairy tarantula ✦ · Peacock spider (fans out on a catch) ✦ · Ghost ✦ · Pixel art ✦ · Realistic ✦ · Web-slinger hero (red and blue suit) ✦ · Crystal ✦ · Skeleton ✦ |
-| Color | Theme default, or Blue, Rust, Green, Purple, Gold, Teal, Pink · Hero red and blue ✦ · Onyx and red ✦ · Metallic gold ✦ · Rainbow ✦ · Pearl ✦ |
+| Kind (how it moves) | Cobweb weaver (steady walker) · Orb weaver (wheel webs) ✦ · Jumping spider (hops; feet grab words on landing) ✦ · Wolf spider (fast runner) ✦ · Huntsman (long legs, very fast) ✦ · Trapdoor spider (waits, then pounces) ✦ · Cellar spider (tiny body, very long legs) ✦ · Widow (glossy, with a red hourglass) ✦ |
+| Look | Classic silhouette · Cartoon with googly eyes ✦ · Neon outline ✦ · Robot with LED eyes ✦ · Hairy tarantula ✦ · Peacock spider (fans out on a catch) ✦ · Ghost ✦ · Pixel art ✦ · Crystal ✦ · Realistic ✦ · Skeleton ✦ · Web-slinger hero (red and blue, yellow and blue, or red and black) ✦ · Caped flyer (blue and red, with a waving cape) ✦ |
+| Color | Theme default, or Blue, Rust, Green, Purple, Gold, Teal, Pink, Hero red and blue, Onyx and red, Metallic gold, Rainbow, Pearl ✦ |
 | Size | 0.6× to 1.8× |
 | Name | Shown in the status line and log |
-| How many spiders | Just one, or **one more for each topic** (up to 6): each extra spider hunts only its topic and spins it in that topic’s color, while the main spider wraps the sacs |
-| Seasonal look | None, match today’s date ✦, spring flower crown ✦, summer sunglasses ✦, autumn leaf ✦, Halloween witch hat ✦, winter hat ✦, Valentine's heart antennae ✦, St. Patrick's shamrock hat ✦, Easter bunny ears ✦, Thanksgiving pilgrim hat ✦, Christmas reindeer antlers ✦. "Match today's date" wears the holiday look in the weeks before each holiday (Easter is worked out for each year). |
-| Flies to hunt | 0 to 5 |
+| How many spiders | Just one, or **one more for each topic** (up to 6) ✦: each extra spider hunts only its topic and spins it in that topic's color, while the main spider wraps the sacs |
+| Hat or seasonal look | None · Match today's date ✦ · Seasonal: spring flower crown, summer sunglasses, autumn leaf, Halloween witch hat, winter hat ✦ · Holidays: Valentine's heart antennae, St. Patrick's shamrock hat, Easter bunny ears, Thanksgiving pilgrim hat, Christmas reindeer antlers ✦ · Hats: top hat, cowboy hat, gold crown, party hat, graduation cap, chef's hat, pirate hat, propeller cap (it spins as the spider crawls) ✦ |
+| Flies to hunt | 0 to 6 ✦ |
+| When it's bored | See below |
+| When the crawl is done, the web… | See below |
+
+**Match today's date** wears the holiday look in the weeks before each holiday (Easter is worked out for each year), and the season's look the rest of the year.
 
 ### Flies
 
 With **Flies to hunt** above 0, flies buzz around the page.
 
-- The spider eats them while it waits for its helper spiders, and when it's done crawling, if it stays put, wanders its web or falls asleep (see *When it's done* below).
+- The spider eats them while it waits for its helper spiders, and when it's done crawling, if it stays put, wanders its web or falls asleep (see **When the crawl is done, the spider…** under [Moves](#moves)).
 - Spiderlings that run into a fly gang up and wrap it for the spider.
 - The crawl log keeps count (*EAT*).
 
@@ -27,12 +36,17 @@ With **Flies to hunt** above 0, flies buzz around the page.
 
 **When it's bored** (Settings → Spider) sets what the spider does when it has nothing to crawl:
 
-- **Spins a corner web and crawls the screen edges, taking turns** (the default)
-- **Spins a web in a corner of the screen**
-- **Crawls around the edges of the screen**: it walks up the sides and along the top and bottom of the screen
-- **Just rests**
+- **Just rests** (the default)
+- **Spins a corner web and crawls the screen edges, taking turns** ✦
+- **Spins a web in a corner of the screen** ✦
+- **Crawls around the edges of the screen** ✦: it walks up the sides and along the top and bottom of the screen
+- **Dances** ✦: sways and spins to a tune only it can hear
+- **Takes naps** ✦: tucks its legs in and dozes off until there's work to do
+- **Cleans its legs** ✦: stops to tidy up, one leg at a time
+- **Bounces on a thread** ✦: hangs from a strand of silk and bounces like a yo-yo
+- **A bit of everything** ✦: dances, naps, cleans up and bounces, taking turns
 
-**When the crawl is done:** by default the web lets go of the words and floats away, along with the silk line the spider trails back to its last catch, so the finished page is easy to read. The sacs keep everything it caught. Choose **The web stays on the page** to keep it.
+**When the crawl is done, the web…:** by default the web lets go of the words and floats away, along with the silk line the spider trails back to its last catch, so the finished page is easy to read. The sacs keep everything it caught. Choose **The web stays on the page** to keep it.
 
 ### Corner web
 
@@ -42,8 +56,9 @@ These are just for fun. The flies that mark **prey** for your research focus are
 
 ## Moves
 
+- **Speed:** slow, normal, fast ✦ or very fast ✦.
 - **Comes in:** from the left or right, drops on a thread, climbs up from below, floats down on silk, hatches out of an egg, fades in, or a surprise each time.
-- **When it's done:** stays put, wanders its web, falls asleep (z z z), walks off left or right, climbs away on a thread, floats away, or burrows into the page. If it leaves, it comes back when there's more to crawl.
+- **When the crawl is done, the spider…:** stays put, wanders around its web, falls asleep (z z z), walks off left or right, climbs a thread up and away, floats away on silk, or burrows into the page. If it leaves, it comes back when there's more to crawl.
 - **Replay entrance** to try one.
 
 ## Web
@@ -57,7 +72,7 @@ These are just for fun. The flies that mark **prey** for your research focus are
 ## Effects
 
 - When it catches a keyword: ripple, sparkles, the word floats up, all of them, or nothing.
-- A “!” when it spots its next keyword.
+- A "!" when it spots its next keyword.
 - Fading footprints.
 - Soft sound effects (off by default).
 
@@ -65,24 +80,27 @@ These are just for fun. The flies that mark **prey** for your research focus are
 
 In **Sacs & babies**:
 
-- **Spiderlings look like:** tiny spiders, mini copies of the parent ✦, or glowing fireflies ✦.
+- **Spiderlings look like:** tiny spiders, mini copies of the parent, or glowing fireflies.
 - **Spiderlings do:** a bit of everything, go mark related keywords, scatter across the page, float away on silk, or **build bridges to related sacs**. See [[Egg Sacs]].
-- **Spiderling color:** topic of their sac, same as the parent, or rainbow ✦.
+- **Spiderling color:** topic of their sac, same as the parent, or rainbow.
 - Hatching effect, spiderlings per sac and spiderling size.
 
 ## Theme
 
-- **Theme** button in the top bar (or `T`): light, dark, or follow your device.
-- **Page theme** in Settings: Paper, Night, Sepia ✦, Blueprint ✦, Forest ✦, Spooky ✦, Neon ✦, High contrast.
-- **Weather** ✦: match the season, floating dust, fireflies, rain, thunderstorm, snow, falling leaves, cherry blossoms, fog, starry night. *Match the season* picks snow in winter, blossoms in spring, fireflies in summer, leaves in autumn and fog at Halloween.
+In **Settings → Theme**:
+
+- **Page theme:** Match my device (light or dark), Paper, Night, Sepia ✦, Blueprint ✦, Forest ✦, Spooky ✦, Neon ✦, Ocean ✦, Candy ✦, Terminal ✦, Sunset ✦, High contrast.
+- **Weather:** clear, match today's date ✦, floating dust, fireflies ✦, rain, thunderstorm ✦, snow ✦, falling leaves, cherry blossoms ✦, fog ✦, starry night ✦. *Match today's date* picks snow in winter, blossoms in spring, fireflies in summer, leaves in autumn and fog at Halloween.
+
+The **T** key switches between light, dark and your device's theme.
 
 Animations and weather respect your device's *reduce motion* setting.
 
 ## The store
 
-Open the **✦ Store** tab in Settings (or press **✦ Store** at the top of Settings). The store is a full page:
+Press **✦ Store** at the top of Settings. The store is a full page:
 
-- **Tabs** along the top: Featured, Bundles, Presets, and one for each kind of item (spider kinds, looks, premium looks, colors and so on).
+- **Tabs** along the top: Featured, Bundles, Presets, and one for each kind of item (spider kinds, looks, premium looks, colors, hats and so on).
 - **Featured** shows the Everything bundle first, then rows of bundles, presets, premium looks and popular items.
 - **Each card** shows a picture of what the item gives and its price, or **Owned ✓** once you have it.
 - **Tap a card** to open its details: a large moving preview, what it includes, how much a bundle saves, and the **Buy** button.
@@ -90,27 +108,31 @@ Open the **✦ Store** tab in Settings (or press **✦ Store** at the top of Set
 
 Paid options in Settings show **🔒** and their price until you own them, then **✦**. Choosing a 🔒 option keeps your old choice and opens the store at that item.
 
-**Free:** the cobweb weaver, the classic silhouette, the theme's default color, one spider, no seasonal look, no flies, *Just rests* when it's bored, slow and normal speed, clear weather, floating dust, rain and falling leaves. Also free: the Auto, Paper, Night and **High contrast** themes, every entrance and exit, catch and hatching effects, spiderling looks and colors, dew, knots, breeze, footprints and sounds, the Classic and Study mode presets, and every research and study feature.
+**Free:** the cobweb weaver, the classic silhouette, the theme's default color, one spider, no hat, no flies, *Just rests* when it's bored, slow and normal speed, clear weather, floating dust, rain and falling leaves. Also free: the Auto, Paper, Night and **High contrast** themes, every entrance and exit, catch and hatching effects, spiderling looks and colors, dew, knots, breeze, footprints and sounds, the Classic and Study mode presets, and every reading, research and study feature.
+
+There are 93 products in all:
 
 | Item | Price |
 | --- | --- |
-| Each spider kind: orb weaver, jumping, wolf, huntsman, trapdoor, cellar, widow | $0.99 |
-| Each look: cartoon, neon, robot, hairy tarantula, peacock, ghost, pixel art, crystal | $0.99 |
-| Each premium look: realistic, skeleton, web-slinger hero (red and blue), (yellow and blue), (red and black), caped flyer (blue and red, with a waving cape) | $1.99 |
-| Each color (12) | $0.99 |
+| Each spider kind (7): orb weaver, jumping, wolf, huntsman, trapdoor, cellar, widow | $0.99 |
+| Each look (8): cartoon, neon outline, robot, hairy tarantula, peacock spider, ghost, pixel art, crystal | $0.99 |
+| Each premium look (6): realistic, skeleton, web-slinger hero (red and blue), web-slinger hero (yellow and blue), web-slinger hero (red and black), caped flyer (blue and red) | $1.99 |
+| Each color (12): blue, rust, green, purple, gold, teal, pink, hero red and blue, onyx and red, metallic gold, rainbow, pearl | $0.99 |
 | A spider for each topic | $0.99 |
 | Flies: up to 6 | $0.99 |
 | Faster speeds: fast and very fast | $0.99 |
-| Each seasonal or holiday look (10). *Match today's date* comes free with all ten | $0.99 |
-| Each weather: fireflies, thunderstorm, snow, cherry blossoms, fog, starry night, match the season | $0.99 |
-| Each bored mode: corner web, screen-edge walks, both | $0.99 |
-| Each page theme: sepia, blueprint, forest, spooky, neon | $0.99 |
-| Each preset: Spooky night, Cyber, Cozy reading, Forest, Blueprint, Party, Pixel. It also unlocks every item it uses | $1.99 |
+| Each seasonal or holiday look (10): spring flower crown, summer sunglasses, autumn leaf, Halloween witch hat, winter hat, Valentine's heart antennae, St. Patrick's shamrock hat, Easter bunny ears, Thanksgiving pilgrim hat, Christmas reindeer antlers. *Match today's date* comes free with all ten | $0.99 |
+| Each hat (8): top hat, cowboy hat, gold crown, party hat, graduation cap, chef's hat, pirate hat, propeller cap | $0.99 |
+| Each weather (7): fireflies, thunderstorm, snow, cherry blossoms, fog, starry night, weather that matches the season | $0.99 |
+| Each bored behavior (8): spins a corner web, walks the screen edges, web and walks taking turns, dances, takes naps, cleans its legs, bounces on a thread, a bit of everything | $0.99 |
+| Each page theme (9): sepia, blueprint, forest, spooky, neon, ocean, candy, terminal, sunset | $0.99 |
+| Each preset (10): Spooky night, Cyber, Cozy reading, Forest, Blueprint, Party, Pixel, Deep sea, Hacker terminal, Candy land. It also unlocks every item it uses | $1.99 |
 
 | Bundle | Price | What's in it |
 | --- | --- | --- |
 | Starter | $4.99 | Every spider kind, every color, a spider for each topic, flies, faster speeds |
-| Collector | $9.99 | Starter, plus the $0.99 looks, seasonal looks, weather, bored modes and page themes |
+| Hat pack | $4.99 | All eight hats |
+| Collector | $9.99 | Starter, plus the $0.99 looks, seasonal looks, hats, weather, bored behaviors and page themes |
 | Deluxe | $14.99 | Collector, plus the premium looks |
 | Everything | $19.99 | Every item and preset, and everything added later |
 

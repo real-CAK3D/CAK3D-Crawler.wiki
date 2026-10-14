@@ -1,3 +1,13 @@
+## Done in v1.9
+
+- **A new name:** CAK3D Crawler is now **Arachnotes**, by CAK3D_Creations (Android package `com.arachnotes.web`)
+- **A one-row toolbar** that fits a phone: Spider, Web, Ask, Pages, Settings, Help and Hide
+- **Help** with What's what, a Legend, Shortcuts, About, and **Point at anything**
+- **Help & support** in Settings: a support ID, Report an issue, Check for updates, and fixes sent to one install without an app update
+- **Store:** eight hats and a hat pack, new bored behaviors, four page themes and three presets (93 products)
+- **Tests** that check the app works with no internet and no AI, and that the toolbar fits a phone
+- **Play release prep:** minified builds, store graphics, and automatic uploads to internal testing
+
 ## Done in v1.2
 
 - **Scanned PDFs and photos of pages**, read on your device with OCR, keeping page numbers
@@ -16,7 +26,7 @@ PDF and EPUB books with page numbers, several sources in one crawl, web search a
 
 ## Next
 
-- **Google Play release:** the store listing, the in-app products for the packs, and closed testing.
+- **Google Play release:** the store listing, the in-app products, and closed testing.
 - **Making the repository private** at launch.
 
 Have an idea or found a problem? [Open an issue](https://github.com/real-CAK3D/CAK3D-Crawler/issues).

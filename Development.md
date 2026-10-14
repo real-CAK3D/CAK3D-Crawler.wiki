@@ -1,8 +1,8 @@
-This page is for the CAK3D team: how the app is built, tested and released.
+This page is for CAK3D_Creations: how the app is built, tested and released.
 
-> CAK3D Crawler is **proprietary software**. Copyright © 2026 CAK3D, all rights reserved. The source code isn't licensed for copying, modifying, hosting or redistribution. See [LICENSE](https://github.com/real-CAK3D/CAK3D-Crawler/blob/main/LICENSE). (Versions up to v1.1.0 were released under the MIT License.)
+> Arachnotes is **proprietary software**. © 2026 CAK3D_Creations. All rights reserved. Arachnotes™ and the Arachnotes spider are trademarks of CAK3D_Creations. The source code isn't licensed for copying, modifying, hosting or redistribution. See [LICENSE](https://github.com/real-CAK3D/CAK3D-Crawler/blob/main/LICENSE). (Versions up to v1.1.0 were released under the MIT License.)
 
-The whole app is one HTML file, [`src/cak3d-crawler.html`](https://github.com/real-CAK3D/CAK3D-Crawler/blob/main/src/cak3d-crawler.html): markup, styles and script. The rest of the repository builds it into an installable web app and an Android app, and tests it.
+The whole app is one HTML file, [`src/arachnotes.html`](https://github.com/real-CAK3D/CAK3D-Crawler/blob/main/src/arachnotes.html): markup, styles, script and the store catalog. The rest of the repository builds it into an installable web app and an Android app (package `com.arachnotes.web`), and tests it.
 
 ## Build and run
 
@@ -14,9 +14,11 @@ npm run build      # draws the icons and writes the web app to www/
 npm run serve      # http://localhost:8080
 ```
 
-Edit `src/cak3d-crawler.html`, run `npm run build` again, and refresh. (`npm run icons` redraws just the icons.)
+Edit `src/arachnotes.html`, run `npm run build` again, and refresh. (`npm run icons` redraws just the icons.)
 
-The build bundles everything the app loads at run time into `www/vendor/` (the Anthropic SDK, the PDF and EPUB readers, and Tesseract for OCR), and writes `config.js` from the environment variables below.
+`npm run build` minifies and obfuscates the app's code. For a readable build while debugging, run `PLAIN_BUILD=1 npm run build`.
+
+The build bundles everything the app loads at run time into `www/vendor/` (the Anthropic SDK, the PDF and EPUB readers, and Tesseract for OCR), and writes `config.js`. `config.js` holds the default AI and store settings from the environment variables below, `support` (the Supabase URL and publishable key for issue reports and fixes), and `version` (from `package.json`).
 
 ## Tests
 
@@ -28,6 +30,12 @@ npm run build
 npm test
 ```
 
+Some of what they check:
+
+- `offline.spec`: with no internet and no AI, the spider reads a text, finds its keywords and topics, links them, and answers questions with passages.
+- `toolbar.spec`: every toolbar button fits on one row on a phone with no sideways scrolling, the toolbar can be hidden and shown, Help explains whatever you point at, and Settings shows a support ID and a way to report an issue.
+- `guide.spec`, `stats.spec`, `store.spec`, `import.spec` and others cover the study guide, live stats, store, file imports and more.
+
 They run on desktop Chrome, plus a phone-sized smoke test (Pixel 7). On a failure, Playwright keeps a trace you can open with `npx playwright show-trace`.
 
 ## Deploys and releases
@@ -36,7 +44,7 @@ They run on desktop Chrome, plus a phone-sized smoke test (Pixel 7). On a failur
 | --- | --- | --- |
 | **Tests** | Every push to a branch other than `main`, and every pull request. Also run first by the two workflows below. | `.github/workflows/test.yml` |
 | **GitHub Pages** | Every push to `main`, after the tests pass | `.github/workflows/web.yml` |
-| **Android** | Pushing a tag like `v1.2.0`, after the tests pass | `.github/workflows/android.yml` |
+| **Android** | Pushing a tag like `v1.9.0`, after the tests pass | `.github/workflows/android.yml` |
 | **Vercel** | Vercel's own Git integration, on every push | `vercel.json` |
 
 **Tests gate the deploys:** if they fail, GitHub Pages isn't updated and no Android build is made. Vercel builds on its own and isn't gated by the GitHub tests, so keep `main` green.
@@ -48,15 +56,17 @@ They run on desktop Chrome, plus a phone-sized smoke test (Pixel 7). On a failur
 ### Android
 
 ```bash
-git tag v1.2.0
-git push origin v1.2.0
+git tag v1.9.0
+git push origin v1.9.0
 ```
 
 The Android workflow builds the app with [Capacitor](https://capacitorjs.com), signs it, and publishes a GitHub release with:
 
-- `CAK3D-Crawler-v1.2.0.apk` for installing directly (test builds),
-- `CAK3D-Crawler-v1.2.0.aab`, the app bundle to upload to **Google Play**,
+- `Arachnotes-v1.9.0.apk` for installing directly (test builds),
+- `Arachnotes-v1.9.0.aab`, the app bundle to upload to **Google Play**,
 - a zip of the web app.
+
+If the optional secret `PLAY_SERVICE_ACCOUNT_JSON` is set, the workflow also uploads the `.aab` to the Play Console's **internal testing** track as a draft. Without it, upload the bundle by hand.
 
 It can also be run by hand from the Actions tab (the files are attached to the run instead of a release).
 
@@ -70,34 +80,49 @@ npx cap sync android
 npx cap open android        # build and run from Android Studio
 ```
 
+The Play Store graphics (the feature graphic, the 512 px icon and the phone screenshots) are in `store-listing/`.
+
 ## Environment variables
 
-Set these as repository variables (GitHub → Settings → Secrets and variables → Actions → *Variables*) and pass them to `npm run build`, and in Vercel's project settings. Everything here ends up in the public `config.js`, so **never put a key in them**.
+Set these as repository variables (GitHub → Settings → Secrets and variables → Actions → *Variables*) and pass them to `npm run build`, and in Vercel's project settings. Everything here ends up in the public `config.js`, so **never put a secret key in them**.
 
 | Variable | What it does |
 | --- | --- |
 | `CRAWLER_AI_PROVIDER` | Default AI for summaries and answers: `anthropic` or `openai` (any OpenAI-compatible service). Empty means none. |
 | `CRAWLER_AI_BASE_URL` | Address of the key-holding proxy in `proxy/` (see [[Use Your Own AI]]) |
 | `CRAWLER_AI_MODEL` | Model name, for example `claude-opus-5-5` |
-| `CRAWLER_LOCK_PAID` | Set to `1` to switch the paid-pack locks on. Without it, every pack stays unlocked (development). Turn it on for the Play release and the public website. |
+| `CRAWLER_LOCK_PAID` | Set to `1` to switch the store locks on. Without it, every item stays unlocked (development). Turn it on for the Play release and the public website. |
 | `CRAWLER_PLAY_URL` | The Google Play listing. The website's store links to it with **Get the Android app**. |
+| `CRAWLER_SUPPORT_URL`, `CRAWLER_SUPPORT_KEY` | Optional. The Supabase project URL and **publishable** key for issue reports and fixes. Built-in defaults are used when they're empty. |
 
-The workflows pass all five as repository variables (Settings → Secrets and variables → Actions → Variables). For Vercel, add `CRAWLER_LOCK_PAID` and `CRAWLER_PLAY_URL` as environment variables in the Vercel project.
+For Vercel, add `CRAWLER_LOCK_PAID` and `CRAWLER_PLAY_URL` as environment variables in the Vercel project.
 
-## Signing secrets
-
-The Android upload key lives in two repository secrets:
+## Secrets
 
 | Secret | What it is |
 | --- | --- |
-| `ANDROID_KEYSTORE_B64` | The `release.p12` keystore, base64-encoded |
+| `ANDROID_KEYSTORE_B64` | The `release.p12` upload keystore, base64-encoded |
 | `ANDROID_KEYSTORE_PASSWORD` | Its password |
+| `PLAY_SERVICE_ACCOUNT_JSON` | Optional. A Google Play service account key (JSON) that lets each release upload its bundle to internal testing as a draft |
 
-Use the **same key for every release**: Android only installs updates signed with the same key, and Google Play expects the same upload key. Keep `release.p12` and the password backed up somewhere safe and never commit them. Without these secrets, the workflow builds a debug-signed APK and no `.aab`.
+Use the **same upload key for every release**: Android only installs updates signed with the same key, and Google Play expects the same upload key. Keep `release.p12` and the password backed up somewhere safe and never commit them. Without the keystore secrets, the workflow builds a debug-signed APK and no `.aab`.
 
-## Paid packs
+## Support and fixes
 
-The packs are listed in one place, `PACKS` in `src/cak3d-crawler.html`. Their ids (`pack_spiders`, `pack_looks`, `pack_colors`, `pack_seasons`, `pack_themes`, `pack_babies`, `pack_all`) must match the in-app products in the Play Console. Purchases go through Google Play Billing with `cordova-plugin-purchase`. See [[Customizing]] for what each pack contains.
+Each install makes a random support ID like `AN-7K3Q-9XWD-2M4P`. It isn't linked to the person, and a backup or crawl file never copies it. Users see it in **Settings → Help & support** and in **? → About**.
+
+**Report an issue** sends the user's message, an optional email, the support ID, the app version and, if they tick the box, their app settings (no texts, notes or API keys) to the Supabase database. Reports can't be read from the app. Reports older than 12 months are deleted automatically.
+
+To fix a problem for one user without an app update, add a row to the `fixes` table with their support ID as `user_id`. The app checks for it when it starts. A row with `user_id` `*` applies to everyone. The `actions` column can contain:
+
+| Key | Effect |
+| --- | --- |
+| `message` | Shows a short message once |
+| `resetSettings` | Resets all settings to the defaults |
+| `cfg` | Sets specific settings, for example `{"speed": 1}` |
+| `grant` / `revoke` | Gives or removes store items by product id |
+
+**Check for updates** in Help & support uses Google Play's in-app update on Android.
 
 ## The claude.ai version
 
@@ -107,22 +132,24 @@ The same file also runs as a Claude artifact. There it uses the viewer's Claude 
 
 | Path | What it is |
 | --- | --- |
-| `src/cak3d-crawler.html` | The whole app: one HTML file with its styles and script |
-| `scripts/build-web.mjs` | Builds `www/`: icons, OCR and PDF readers, the Anthropic SDK, `config.js` |
+| `src/arachnotes.html` | The whole app: one HTML file with its styles, script and store catalog |
+| `scripts/build-web.mjs` | Builds `www/`: OCR and PDF readers, the Anthropic SDK, `config.js`, code protection |
 | `scripts/make-icons.mjs` | Draws the app icon and splash screen (no image tools needed) |
 | `scripts/android-config.mjs` | Sets the Android version and signing during CI |
+| `scripts/play-products.mjs` | Writes the Play Console product list from the store catalog |
 | `tests/` | Playwright browser tests, including axe accessibility checks |
-| `web/` | Web app manifest, offline service worker and privacy policy (`privacy.html`) |
+| `web/` | Web app manifest, offline service worker, privacy policy (`privacy.html`) and the `/connect` setup page |
 | `proxy/` | Optional Cloudflare Worker that holds an AI key for a deployment |
+| `store-listing/` | Google Play graphics: feature graphic, icon and phone screenshots |
 | `vercel.json` | Vercel build settings |
-| `.github/workflows/` | `test.yml`, `web.yml` (GitHub Pages) and `android.yml` (APK and app bundle) |
+| `.github/workflows/` | `test.yml`, `web.yml` (GitHub Pages) and `android.yml` (APK, app bundle and the optional Play upload) |
 
 ## The store's products
 
-Every paid item, preset and bundle is listed in one place: the `#storeCatalog` JSON block in `src/cak3d-crawler.html`. Change prices or add items there. Then run:
+Every paid item, preset and bundle (93 products) is listed in one place: the `#storeCatalog` JSON block in `src/arachnotes.html`. Change prices or add items there. Then run:
 
 ```bash
 npm run play-products
 ```
 
-That writes `play-products.csv` for the Play Console (**Monetize → Products → In-app products → Import**). Product ids in the app and in Play always match. Prices are in US dollars, and Play fills in other countries' prices. Check the import against the template the Play Console offers, because Google changes that format from time to time.
+That writes `play-products.csv` for the Play Console (**Monetize → Products → In-app products → Import**). Product ids in the app and in Play must match. Prices are in US dollars, and Play fills in other countries' prices. Check the import against the template the Play Console offers, because Google changes that format from time to time. Purchases go through Google Play Billing with `cordova-plugin-purchase`. See [[Customizing]] for the full price list.

@@ -1,4 +1,4 @@
-The crawling, topics, graph, sacs and citations all run on your device with no AI at all. An AI is only used to **write** cited summaries, answers and study guides. Connect one with your own API key, or use a free model on your own computer.
+The crawling, topics, graph, sacs and citations all run on your device with no AI at all, and work offline. Without an AI, **Ask** returns the matching passages. An AI is only used to **write** cited summaries, answers and study guides. Connect one with your own API key, or use a free model on your own computer.
 
 Open **Settings → Research → Your AI**.
 
@@ -53,11 +53,11 @@ Things to know:
 ## Privacy and cost
 
 - Your choice and key are saved **only on that device**.
-- Requests go **straight from your device** to the AI you chose, or to your own computer. Nothing passes through CAK3D.
+- Requests go **straight from your device** to the AI you chose, or to your own computer. Nothing passes through CAK3D_Creations.
 - Usage is billed to **your** account by **your** provider. Local models are free.
 - What gets sent: your question or the sac's keywords, plus the key passages from your text (up to about 24 for answers, and a few per chapter for study guides).
 
-## For the CAK3D team: a default AI for the official deployment
+## For CAK3D_Creations: a default AI for the official deployment
 
 The official website and Android app can give everyone a default AI **without** exposing a key. Users can still pick their own in Settings → Research. (This is for the owner's deployments; see [[Development]].)
 
@@ -82,9 +82,9 @@ The official website and Android app can give everyone a default AI **without** 
 
 > Everything in `config.js` is public. **Never put an API key in a repository variable or in the page.** Keep keys in the proxy's secret, keep `ALLOWED_ORIGIN` tight, and set a spending limit with your provider.
 
-## For the CAK3D team: where the AI code lives
+## For CAK3D_Creations: where the AI code lives
 
-In `src/cak3d-crawler.html`:
+In `src/arachnotes.html`:
 
 - `claudeSampler()` calls Claude through the official Anthropic SDK (bundled as `window.AnthropicSDK` by `scripts/build-web.mjs`).
 - `openAiSampler()` streams from any OpenAI-compatible `/chat/completions` endpoint.

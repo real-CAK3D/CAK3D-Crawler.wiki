@@ -32,7 +32,7 @@ Click (or tap) a sac on the page, or pick it under **Egg sacs** in the web view.
 Settings → Sacs & babies:
 
 - **Spiderlings do:** a bit of everything, go mark related keywords, scatter across the page, float away on silk (ballooning), or build bridges to related sacs.
-- **Mark related keywords:** spiderlings run to keywords connected to their sac and outline them. The spider crawls those next.
+- With **Go mark related keywords**, spiderlings run to keywords connected to their sac and outline them. The spider crawls those next.
 - If you have flies turned on ([[Customizing]]), spiderlings that run into one gang up and wrap it for the spider.
 - Looks, color, size, count, and the hatch effect (burst, confetti, gentle) are all adjustable.
 

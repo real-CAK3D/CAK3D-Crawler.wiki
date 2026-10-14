@@ -2,7 +2,7 @@
 
 PDFs are read page by page. When a page has a text layer, its text is used directly. When it doesn't (a scanned page), the page is drawn as an image and read with **Tesseract**, an open-source OCR engine that runs inside the app, on your device. Photos of pages go straight to Tesseract.
 
-- OCR uses the language chosen in Source → **Language** (English when it's set to detect automatically). Each language's recognition data is downloaded the first time it's needed, then kept.
+- OCR uses the **Language** chosen in Pages → Open text, a file or a link (English when it's set to detect automatically). Each language's recognition data is downloaded the first time it's needed, then kept.
 - OCR output keeps the line breaks of the page, so the crawler joins lines back into paragraphs and mends words hyphenated across lines.
 - Each scanned page is tagged with its page number, the same as a normal PDF page, so citations still point to the right page.
 - Images never leave your device.
@@ -16,7 +16,7 @@ For your own text (and pages loaded by link):
 3. Simple plurals are folded into the singular when both appear (*spiders* → *spider*).
 4. Two-word phrases (*white whale*, *Captain Ahab*) are counted when both words are meaningful and they appear together at least twice.
 5. Words and phrases are scored by how often they appear (phrases weigh more), and a word is dropped when it almost only appears inside a stronger phrase.
-6. The top *N* become keywords (*Keywords to pick out* in Source). Words that are usually capitalized mid-sentence keep their capital, so names stay names.
+6. The top *N* become keywords (*Keywords to pick out* in Pages → Open text, a file or a link). Words that are usually capitalized mid-sentence keep their capital, so names stay names.
 
 On the page, the first mention of each keyword becomes the crawl target; later mentions get a faint underline.
 
@@ -62,11 +62,15 @@ Ease never drops below 1.3. A session shows cards that are due first (most overd
 - Movement steers toward the next target with a limited turning speed. The jumping spider hops instead, the wolf spider and huntsman are faster, the cellar spider is slow on very long legs, and the trapdoor spider waits, then pounces.
 - Threads are curved silk lines (slight sag, optional breeze) between anchor points glued to the words, so they stay on the words when the page reflows.
 
-## Paid packs and locks
+## Store items and locks
 
-Every paid option belongs to one pack, listed in one place in the app. An option is locked when you don't own its pack (or the *Everything* pack). Locked options show 🔒, owned ones ✦. If a saved setting points to a locked option, it falls back to the free choice (for example the classic look or the cobweb weaver).
+Every paid item, preset and bundle is listed in one place in the app, the store catalog. An option is locked when you don't own it, a preset that uses it, or a bundle that includes it (or *Everything*). Locked options show 🔒, owned ones ✦. If a saved setting points to a locked option, it falls back to the free choice (for example the classic look, the cobweb weaver, or *Just rests* when it's bored).
 
-In the Android app, purchases go through Google Play and are checked with your Google account, so they come back after a reinstall or on another device. While the app is in development, every pack is unlocked.
+In the Android app, purchases go through Google Play and are checked with your Google account, so they come back after a reinstall or on another device. While the app is in development, everything is unlocked.
+
+## Support ID and fixes
+
+The first time the app runs, it makes a random support ID like `AN-7K3Q-9XWD-2M4P`. It isn't linked to your name or Google account, and backups and crawl files never copy it. When the app starts, it sends only this ID to the support server to ask whether a fix is waiting for it: a message, a settings reset, a changed setting, or a store item granted or taken back. That way a problem can be fixed for one install without an app update. **Report an issue** in Settings → Help & support sends your message, the ID and the app version, plus your email and settings only if you add them. Reports are deleted after 12 months.
 
 ## Where things are saved
 
@@ -77,6 +81,8 @@ In the Android app, purchases go through Google Play and are checked with your G
 | Library (web and Android) | Browser storage on this device |
 | Library (claude.ai) | Your private storage in claude.ai |
 | Shared crawls (claude.ai) | Shared storage in claude.ai, visible to the people you give the code to |
-| Purchased packs (Android) | Your Google account, through Google Play |
+| Purchases (Android) | Your Google account, through Google Play |
+| Support ID | Browser storage on this device |
+| Issue reports you send | The developer's Supabase database, deleted after 12 months |
 
-Nothing is sent anywhere unless you load a web page by link (Wikipedia or the reader service), use an AI (only the provider you choose), share a crawl, or buy a pack. The first scan in a language downloads that language's OCR data, but your images stay on your device. See the [privacy policy](https://real-cak3d.github.io/CAK3D-Crawler/privacy.html).
+Your texts are never sent anywhere unless you load a web page by link (Wikipedia or the reader service), use an AI (only the provider you choose), or share a crawl. Other than that, the app only goes online to buy store items, check for a fix for your support ID when it starts, check for updates, and send a report when you ask it to. The first scan in a language downloads that language's OCR data, but your images stay on your device. See the [privacy policy](https://real-cak3d.github.io/CAK3D-Crawler/privacy.html).

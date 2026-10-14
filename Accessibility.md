@@ -1,11 +1,13 @@
-CAK3D Crawler works with a keyboard alone and with screen readers (NVDA, JAWS, VoiceOver, TalkBack). Every view is checked automatically with [axe](https://www.deque.com/axe/) whenever the app changes.
+Arachnotes works with a keyboard alone and with screen readers (NVDA, JAWS, VoiceOver, TalkBack). Every view is checked automatically with [axe](https://www.deque.com/axe/) whenever the app changes.
 
 ## Getting around
 
 - **Skip to the text:** the first thing you reach with Tab. It jumps past the top bar straight to the page.
-- **Tab strips** (the web view tabs, the Settings tabs, the flashcard modes): **arrow keys** move between tabs, **Home** and **End** go to the first and last.
+- **Toolbar menus:** **Spider**, **Ask** and **Pages** open a short menu. Every item in them also has a key (below), except the Pages items for opening a text and searching for more pages.
+- **Tab strips** (the web view tabs, the Settings tabs, the Help tabs, the flashcard modes): **arrow keys** move between tabs, **Home** and **End** go to the first and last.
 - **Esc** closes whatever is open.
-- The app-wide shortcuts (`W` web view, `A` ask, `/` search, `L` library and more) are listed in [[Crawling Texts]] and under **?** in the app.
+- The app-wide shortcuts (`W` web view, `A` ask, `/` search, `G` study guide, `L` library, `S` live stats and more) are listed in [[Crawling Texts]] and in **? → Shortcuts** in the app.
+- **Help (?)** → *What's what* describes every part of the screen in plain text, and *Legend* lists the topic colors by name.
 
 ## Announcements
 
@@ -45,7 +47,7 @@ The card itself is a button: **Space** shows the answer, and in a study session 
 ## Seeing and motion
 
 - **High contrast** page theme (Settings → Theme). It's free, and the *Study mode* preset uses it.
-- Light, dark, or follow your device with the **Theme** button (or `T`).
+- Light, dark, or follow your device in **Settings → Theme** (or press `T`).
 - Animations, weather and the spider's movement respect your device's **reduce motion** setting.
 - **Read aloud** reads answers, summaries and passages with your device's voices ([[Research and Citations]]).
 
