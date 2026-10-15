@@ -69,7 +69,7 @@ Screen readers get a text version: each row with how many mentions it has and wh
 
 ## Compare
 
-Paste or open a second text. The crawler pulls its keywords the same way and shows:
+Paste a second text, or open a file: any file **Pages → Open text** takes except photos (see [Files it opens](Crawling-Texts#files-it-opens)). In the browser version, comparing uses one of your uploads. The crawler pulls its keywords the same way and shows:
 
 - what share of keywords the two texts have in common,
 - keywords only in the first text, in both, and only in the second.

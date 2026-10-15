@@ -4,9 +4,18 @@ Welcome to the Arachnotes wiki!
 
 | | |
 | --- | --- |
-| **Use it in a browser** | [real-cak3d.github.io/CAK3D-Crawler](https://real-cak3d.github.io/CAK3D-Crawler/) |
-| **Android app** | Coming to Google Play (package `com.arachnotes.web`). Test builds are on [the latest release](https://github.com/real-CAK3D/CAK3D-Crawler/releases/latest) |
-| **Privacy policy** | [privacy.html](https://real-cak3d.github.io/CAK3D-Crawler/privacy.html) (also linked from **?** → About in the app) |
+| **Website** | [arachnotes-web.vercel.app](https://arachnotes-web.vercel.app/): the download, the public [Issues](https://arachnotes-web.vercel.app/issues) and [Ideas](https://arachnotes-web.vercel.app/ideas) forum, the [privacy policy](https://arachnotes-web.vercel.app/privacy) and the [terms of service](https://arachnotes-web.vercel.app/terms) |
+| **Use it in a browser** | [arachnotes.vercel.app](https://arachnotes.vercel.app/) (2 free uploads per browser; see [[FAQ and Troubleshooting]]) |
+| **Android app** | Coming to Google Play (package `com.arachnotes.web`). Test builds are on [the latest release](https://github.com/real-CAK3D/CAK3D-Crawler/releases/latest), with no upload limit |
+
+**New in 1.14:**
+
+- **The guide:** the app now opens on a guide to Arachnotes itself, and the spider crawls it while you read. It has eight moving examples and **Try it** buttons that crawl a real Wikipedia article, a real web page, a web search, and real code ([[Getting Started]]).
+- **When the app opens** (Settings → Research): where you left off, the guide, or a blank page ([[Customizing]]).
+- **Many more files open:** Word, PowerPoint, Excel, OpenDocument, RTF, saved web pages, subtitles, Jupyter notebooks, CSV, JSON, XML, LaTeX and code files, on top of PDF, EPUB, text and photos ([[Crawling Texts]]).
+- **The [[Code Reader]]** reads Jupyter notebooks and close relatives of the languages it knows, like Elixir, PowerShell, Solidity and Zig.
+- **A website** at [arachnotes-web.vercel.app](https://arachnotes-web.vercel.app/) with the download, a public Issues and Ideas forum, the privacy policy and the terms. **Settings → Help & support** and **? → About** link to all of them.
+- **The browser version** moved to [arachnotes.vercel.app](https://arachnotes.vercel.app/) and allows 2 uploads per browser. The Android app has no limit.
 
 **New in 1.13:**
 

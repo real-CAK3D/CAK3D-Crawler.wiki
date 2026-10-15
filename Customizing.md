@@ -9,7 +9,7 @@ The tabs are in two rows. The top row picks a section, and the row under it pick
 | **Theme** | |
 | **Research** | |
 
-**Help & support** is the **?** in a little web at the top right of Settings. It has your support ID, **Report an issue** and **Check for updates** (see [[FAQ and Troubleshooting]]).
+**Help & support** is the **?** in a little web at the top right of Settings. It has your support ID, **Report an issue** and **Check for updates** (see [[FAQ and Troubleshooting]]), and links to the [website](https://arachnotes-web.vercel.app/), its public **Issues** and **Ideas** forum, the **Privacy** policy and the **Terms**.
 
 Pressing **Enter** in a text field doesn't close Settings. It saves or sends what that field is for, like a name or a key.
 
@@ -123,6 +123,16 @@ In **Settings → Theme**:
 The **T** key switches between light, dark and your device's theme.
 
 Animations and weather respect your device's *reduce motion* setting.
+
+## When the app opens
+
+In **Settings → Research → When the app opens**:
+
+- **Where I left off** (the default): the crawl you were on, with its progress.
+- **The guide: how Arachnotes works:** the guide every time (see [[Getting Started]]).
+- **A blank page:** nothing to crawl yet, with buttons to **Open text, a file or a link**, **Search the web**, **Open the guide** and **My library**.
+
+The very first time, the app opens on the guide. With **Where I left off**, if there's nothing to go back to (for example, the last crawl was too big to keep), it opens on the guide.
 
 ## The store
 

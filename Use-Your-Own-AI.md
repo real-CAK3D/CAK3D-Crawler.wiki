@@ -32,7 +32,7 @@ Open **Settings → Research → Your AI**.
 **Ollama on my computer** lets you use your computer's model from your **phone or tablet** over your home Wi-Fi:
 
 1. On your computer, install [Ollama](https://ollama.com/download) and download a model, for example `ollama pull qwen3`.
-2. On the same computer, open **real-cak3d.github.io/CAK3D-Crawler/connect** and run the setup for your system:
+2. On the same computer, open **[arachnotes.vercel.app/connect](https://arachnotes.vercel.app/connect)** and run the setup for your system:
    - **Windows:** download and open the setup file. Allow it to make changes. If your Wi-Fi is set to Public, it offers to mark it Private.
    - **Mac / Linux:** paste the one-line command it shows into Terminal.
 

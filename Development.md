@@ -2,7 +2,7 @@ This page is for CAK3D_Creations: how the app is built, tested and released.
 
 > Arachnotes is **proprietary software**. © 2026 CAK3D_Creations. All rights reserved. Arachnotes™ and the Arachnotes spider are trademarks of CAK3D_Creations. The source code isn't licensed for copying, modifying, hosting or redistribution. See [LICENSE](https://github.com/real-CAK3D/CAK3D-Crawler/blob/main/LICENSE). (Versions up to v1.1.0 were released under the MIT License.)
 
-The whole app is one HTML file, [`src/arachnotes.html`](https://github.com/real-CAK3D/CAK3D-Crawler/blob/main/src/arachnotes.html): markup, styles, script and the store catalog. The rest of the repository builds it into an installable web app and an Android app (package `com.arachnotes.web`), and tests it.
+The whole app is one HTML file, [`src/arachnotes.html`](https://github.com/real-CAK3D/CAK3D-Crawler/blob/main/src/arachnotes.html): markup, styles, script and the store catalog. The rest of the repository builds it into an installable web app and an Android app (package `com.arachnotes.web`), and tests it. The website, with the download and the Issues and Ideas forum, is a separate static site in [`site/`](https://github.com/real-CAK3D/CAK3D-Crawler/tree/main/site) (see [The website](#the-website)).
 
 ## Build and run
 
@@ -18,7 +18,7 @@ Edit `src/arachnotes.html`, run `npm run build` again, and refresh. (`npm run ic
 
 `npm run build` minifies and obfuscates the app's code. For a readable build while debugging, run `PLAIN_BUILD=1 npm run build`.
 
-The build bundles everything the app loads at run time into `www/vendor/` (the Anthropic SDK, the PDF and EPUB readers, Tesseract for OCR, and JSZip for the code reader), and writes `config.js`. `config.js` holds the default AI and store settings from the environment variables below, `support` (the Supabase URL and publishable key for issue reports and fixes), and `version` (from `package.json`).
+The build bundles everything the app loads at run time into `www/vendor/` (the Anthropic SDK, the PDF and EPUB readers, Tesseract for OCR, and JSZip for the code reader), and writes `config.js`. `config.js` holds the default AI and store settings from the environment variables below, `siteUrl` (the web app, for its `/connect` page), `website` (the website, for the download, Issues, Ideas, Privacy and Terms links), `webUploads` (the browser version's upload limit), `support` (the Supabase URL and publishable key for issue reports and fixes), and `version` (from `package.json`).
 
 ## Tests
 
@@ -37,6 +37,7 @@ Some of what they check:
 - `code.spec`: the code reader opens with the example code and explains it, the map drills in, pasted code in several languages, several files and a `.zip` (skipping `node_modules`), a GitHub project, and a phone-sized screen.
 - `media.spec`: pictures and videos from an ordinary page are kept, sorted into topics and cited; Wikipedia pictures come with their author and license; they show up in the study guide and saved notes; and the Media tab explains itself when there are none.
 - `toolbar.spec`: every toolbar button fits on one row on a phone with no sideways scrolling, the toolbar can be hidden and shown, Help explains whatever you point at, and Settings shows a support ID and a way to report an issue.
+- `start.spec`: the app opens on the guide (eight examples, five **Try it** buttons) and crawls all of it; **When the app opens** restores where you left off, opens a blank page that still works, or opens the guide; Word, PowerPoint, Excel, OpenDocument, RTF, web pages, subtitles, notebooks, CSV and JSON open; the code reader reads a notebook and Elixir; Settings links to the website, Issues, Ideas, privacy policy and terms; and, with the upload limit on, two uploads work, the third is stopped, clearing storage or reloading doesn't reset the count, several sources count one each, and the guide's examples are free.
 - `guide.spec`, `stats.spec`, `store.spec`, `import.spec` and others cover the study guide, live stats, store, file imports and more.
 
 They run on desktop Chrome, plus a phone-sized smoke test (Pixel 7). On a failure, Playwright keeps a trace you can open with `npx playwright show-trace`.
@@ -70,13 +71,41 @@ Languages: JavaScript/TypeScript (including Vue and Svelte files), Python, Ruby,
 | **Tests** | Every push to a branch other than `main`, and every pull request. Also run first by the two workflows below. | `.github/workflows/test.yml` |
 | **GitHub Pages** | Every push to `main`, after the tests pass | `.github/workflows/web.yml` |
 | **Android** | Pushing a tag like `v1.9.0`, after the tests pass | `.github/workflows/android.yml` |
-| **Vercel** | Vercel's own Git integration, on every push | `vercel.json` |
+| **Vercel: the web app** | Vercel's own Git integration, on every push | `vercel.json` |
+| **Vercel: the website** | Vercel, serving `site/` as it is (no build) | `site/vercel.json` |
 
 **Tests gate the deploys:** if they fail, GitHub Pages isn't updated and no Android build is made. Vercel builds on its own and isn't gated by the GitHub tests, so keep `main` green.
 
 ### Vercel
 
-`vercel.json` installs with `npm ci`, builds with `npm run build` and serves `www/`, with no caching on `index.html`, `config.js` and the service worker. Import the repository in Vercel; no other settings are needed. Set the environment variables below in the Vercel project too.
+The web app is at [arachnotes.vercel.app](https://arachnotes.vercel.app/). `vercel.json` installs with `npm ci`, builds with `CRAWLER_WEB_UPLOADS=2 npm run build` and serves `www/`, with no caching on `index.html`, `config.js` and the service worker. Import the repository in Vercel; no other settings are needed. Set the environment variables below in the Vercel project too.
+
+The GitHub Pages build (`web.yml`) also sets `CRAWLER_WEB_UPLOADS: 2`.
+
+### The browser version's upload limit
+
+With `CRAWLER_WEB_UPLOADS` set above 0, the browser version lets each browser crawl that many of its own uploads: texts, files, links, web search results, crawl files, weave codes, restored backups, compared texts and code projects (pasted code, files, a `.zip` or a GitHub link). Several sources crawled at once count one each. The guide, its fixed examples (Honey bee, the Gutenberg page, the Express code), the built-in code example and the library don't count. The count is kept in local storage (`an-wu`), IndexedDB (`arachnotes-meta`) and a cookie (`an_wu`), and the highest of the three wins, so clearing one doesn't reset it.
+
+There's no limit in the Android app or on claude.ai, or when the variable is empty or 0 (the default, used for Android and the tests). The logic is `webCap`, `webGate` and `webSpend` in `src/arachnotes.html`; the comment above `const WEBQ` says what counts.
+
+### The website
+
+`site/` is a plain static site: the home page with the download (`#download`), `issues.html`, `ideas.html`, `privacy.html`, `terms.html` and a 404 page, with `assets/site.js`, `assets/site.css` and `assets/forum.js`. `site/vercel.json` turns on clean URLs (`/issues`, `/privacy` and so on), sets security headers, and redirects `/privacy-policy`, `/tos`, `/suggestions` and `/download`. It's at [arachnotes-web.vercel.app](https://arachnotes-web.vercel.app/).
+
+The Issues and Ideas forum keeps posts in the same Supabase project as issue reports, and reads and writes them only through these database functions:
+
+| Function | What it does |
+| --- | --- |
+| `forum_list` | Lists posts of one kind, sorted, searched and filtered by status |
+| `forum_get` | One post with its replies |
+| `forum_post` | Adds a post |
+| `forum_reply` | Adds a reply |
+| `forum_vote` | Votes for a post |
+| `forum_flag` | Reports a post or reply |
+| `forum_web` | The posts and the links between similar ones, for the orb web view |
+| `forum_related` | The posts most like one post ("Tied to this") |
+
+To moderate, change a post's `status` in the `forum_posts` table (`open`, `planned`, `working`, `fixed`, `done`, `declined`, `duplicate`, or `hidden`). Reply by writing in its `dev_note`, or add a row to `forum_replies` with `is_dev` set to true.
 
 ### Android
 
@@ -118,6 +147,9 @@ Set these as repository variables (GitHub → Settings → Secrets and variables
 | `CRAWLER_AI_MODEL` | Model name, for example `claude-opus-5-5` |
 | `CRAWLER_LOCK_PAID` | Set to `1` to switch the store locks on. Without it, every item stays unlocked (development). Turn it on for the Play release and the public website. |
 | `CRAWLER_PLAY_URL` | The Google Play listing. The website's store links to it with **Get the Android app**. |
+| `CRAWLER_WEB_UPLOADS` | How many of their own uploads each browser can crawl in the browser version (see above). Empty or `0` means no limit. Set to `2` for Vercel and GitHub Pages. |
+| `CRAWLER_SITE_URL` | The web app's address, used for its `/connect` page. Defaults to `https://arachnotes.vercel.app/`. |
+| `CRAWLER_WEBSITE` | The website's address, used for the download, Issues, Ideas, Privacy and Terms links. Defaults to `https://arachnotes-web.vercel.app/`. |
 | `CRAWLER_SUPPORT_URL`, `CRAWLER_SUPPORT_KEY` | Optional. The Supabase project URL and **publishable** key for issue reports and fixes. Built-in defaults are used when they're empty. |
 
 For Vercel, add `CRAWLER_LOCK_PAID` and `CRAWLER_PLAY_URL` as environment variables in the Vercel project.
@@ -151,7 +183,7 @@ To fix a problem for one user without an app update, add a row to the `fixes` ta
 
 ## The claude.ai version
 
-The same file also runs as a Claude artifact. There it uses the viewer's Claude account for summaries and answers, saves the library to their account, supports live **Work together** sharing, and can't load web pages by link (claude.ai pages can't reach other sites). The privacy policy link only shows in the web and Android builds.
+The same file also runs as a Claude artifact. There it uses the viewer's Claude account for summaries and answers, saves the library to their account, supports live **Work together** sharing, and can't load web pages by link (claude.ai pages can't reach other sites). **? → About** links to the website, Issues, Ideas, the privacy policy and the terms.
 
 ## Repository layout
 
@@ -164,9 +196,10 @@ The same file also runs as a Claude artifact. There it uses the viewer's Claude 
 | `scripts/play-products.mjs` | Writes the Play Console product list from the store catalog |
 | `tests/` | Playwright browser tests, including axe accessibility checks |
 | `web/` | Web app manifest, offline service worker, privacy policy (`privacy.html`) and the `/connect` setup page |
+| `site/` | The website: home and download, the Issues and Ideas forum, privacy policy and terms (`site/vercel.json`) |
 | `proxy/` | Optional Cloudflare Worker that holds an AI key for a deployment |
 | `store-listing/` | Google Play graphics: feature graphic, icon and phone screenshots |
-| `vercel.json` | Vercel build settings |
+| `vercel.json` | Vercel build settings for the web app |
 | `.github/workflows/` | `test.yml`, `web.yml` (GitHub Pages) and `android.yml` (APK, app bundle and the optional Play upload) |
 
 ## The store's products

@@ -7,7 +7,7 @@ Anything the app tells you about a text comes with numbered sources:
 - Each source has **Show in text**, **Listen**, **Copy citation**, **Add note**, and a **link to the original**:
   - **Web pages:** opens the page scrolled to that exact passage (a text fragment link; works in Chrome, Edge and Safari).
   - **PDFs at a web address:** opens the PDF at that page.
-  - **The sample:** links to the Wikipedia articles for the keywords in that passage.
+  - **The guide:** links to the Wikipedia articles for the keywords in that passage.
   - **Text you pasted:** add *Where it's from* when you open it (Pages → Open text, a file or a link), and it appears with every source (as a link if it's a URL).
 
 The AI is told to answer **only from the numbered passages** and to cite them after every sentence. If the passages don't answer the question, it says so.

@@ -1,3 +1,27 @@
+### The browser version says I've used my uploads
+
+The browser version at [arachnotes.vercel.app](https://arachnotes.vercel.app/) crawls **2 of your own uploads per browser**. The Android app is free and has no limit; get it from the [website](https://arachnotes-web.vercel.app/#download).
+
+- **What counts:** each text you paste, file you open, link, web search result you crawl, crawl file, weave code, backup you restore, text you compare, and code project (pasted code, files, a `.zip` or a GitHub link). Crawling several sources at once counts one for each.
+- **What doesn't:** the guide, its **Try it** examples (Honey bee, the Gutenberg page and the Express code), the built-in code example, and opening crawls from your library.
+- **How many are left:** the Open text page and the top of the code reader show it, like *1 of 2 free uploads left*.
+- Clearing one kind of browser storage doesn't reset the count. It's kept in three places and the highest one is used.
+
+### Which files can it open?
+
+**Pages → Open text, a file or a link → My own text → Or open a file** opens PDF (scanned ones too), EPUB, Word (`.docx`), PowerPoint (`.pptx`), Excel (`.xlsx`), OpenDocument (`.odt`, `.odp`, `.ods`), RTF, saved web pages (`.html`), subtitles (`.srt`, `.vtt`, `.sbv`), Jupyter notebooks, CSV and TSV, JSON and JSONL, XML and RSS, LaTeX, code files, plain text and Markdown, and photos of pages (read with OCR). The full list is in [[Crawling Texts]].
+
+It can't open older Office files (`.doc`, `.ppt`, `.xls`), Apple Pages, Keynote or Numbers files, or HEIC photos. Save or export them as `.docx`, `.pptx`, `.xlsx`, PDF or JPEG and open that; the app tells you which.
+
+### Where do I report a bug or suggest an idea?
+
+- **Public:** the website's [Issues](https://arachnotes-web.vercel.app/issues) and [Ideas](https://arachnotes-web.vercel.app/ideas) forum. See what others have found, vote for what matters to you, and post your own. Posts that say similar things are tied together on a web. The links are also in **Settings → ? (Help & support)** and **? → About**.
+- **Private:** for anything about your own app or purchases, use **Report an issue** in Settings → ? (Help & support). Only CAK3D_Creations can read those (see below).
+
+### How do I change what the app opens with?
+
+**Settings → Research → When the app opens:** where you left off (the default), the guide, or a blank page. See [[Customizing]].
+
 ### How do I turn on sounds or music?
 
 Open **Settings → Web & effects → Effects & sound**. Choose sound effects, crawling sounds, a background sound and music, and set the volume. Sound starts after you tap the screen once.
@@ -44,7 +68,7 @@ Open Settings and press the **?** at the top right (Help & support). It's there 
 
 ### How do I report a problem?
 
-Open Settings, press the **?** at the top right (Help & support), then **Report an issue**. Say what you were doing and what happened. Add your email if you'd like a reply, and leave **Include my app settings** ticked if you're happy to share them (no texts, notes or API keys). Press **Send report**. Your support ID and the app version are sent with it. Reports are deleted after 12 months. You can also [open an issue on GitHub](https://github.com/real-CAK3D/CAK3D-Crawler/issues).
+Open Settings, press the **?** at the top right (Help & support), then **Report an issue**. Say what you were doing and what happened. Add your email if you'd like a reply, and leave **Include my app settings** ticked if you're happy to share them (no texts, notes or API keys). Press **Send report**. Your support ID and the app version are sent with it. Reports are deleted after 12 months. For something others might run into too, you can post it publicly on the website's [Issues](https://arachnotes-web.vercel.app/issues) forum instead.
 
 ### Does it work offline, or without an AI?
 
@@ -110,7 +134,7 @@ Exports open the share sheet. Choose **Files** or **Drive** to save them, or sen
 
 ### The web points don't line up with the words
 
-They're anchored to the words and re-measured every second. If something looks off after a big layout change (rotating the phone, zooming), it fixes itself within a second. If it stays wrong, [open an issue](https://github.com/real-CAK3D/CAK3D-Crawler/issues) with a screenshot.
+They're anchored to the words and re-measured every second. If something looks off after a big layout change (rotating the phone, zooming), it fixes itself within a second. If it stays wrong, post it on [Issues](https://arachnotes-web.vercel.app/issues) with a screenshot.
 
 ### I tapped the page and the spider walked over
 
@@ -122,7 +146,7 @@ You chose an exit in Settings → Spider → Moves. It comes back when there's m
 
 ### Is my text uploaded anywhere?
 
-No. Crawling, topics and the graph all run on your device. Text only leaves it when you load a page by link, send passages to the AI you chose, share a crawl with **Work together**, or send a report with **Report an issue** (only the message you type, not your texts). See the [privacy policy](https://real-cak3d.github.io/CAK3D-Crawler/privacy.html).
+No. Crawling, topics and the graph all run on your device. Text only leaves it when you load a page by link, send passages to the AI you chose, share a crawl with **Work together**, or send a report with **Report an issue** (only the message you type, not your texts). See the [privacy policy](https://arachnotes-web.vercel.app/privacy).
 
 ### Does OCR upload my images?
 

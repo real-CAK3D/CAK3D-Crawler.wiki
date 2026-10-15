@@ -1,3 +1,13 @@
+## Done in v1.14
+
+- **The guide:** the app opens on an in-depth page about Arachnotes and crawls it. It has eight moving examples and **Try it** buttons that crawl the Wikipedia article "Honey bee", *Alice's Adventures in Wonderland* on Project Gutenberg, a web search for "spider silk", the Express web framework from GitHub in the code reader, and the built-in code example.
+- **When the app opens** (Settings → Research): where you left off (with the crawl's progress), the guide, or a blank page with buttons to open text, search, the guide or the library.
+- **Many more file types:** Word, PowerPoint, Excel, OpenDocument, RTF, saved web pages, subtitles, Jupyter notebooks, CSV/TSV, JSON/JSONL, XML/RSS, LaTeX and code files, on top of PDF, EPUB, text and photos. Older Office files, Apple Pages/Keynote/Numbers and HEIC photos get a message saying what to do. The Compare tab takes the same files.
+- **The code reader** reads Jupyter notebooks and close relatives (Elixir, PowerShell, Solidity, Zig and others) with the nearest language's rules.
+- **A website** at [arachnotes-web.vercel.app](https://arachnotes-web.vercel.app/): the download, a public Issues and Ideas forum where similar posts are tied together on an orb web, the privacy policy and the terms of service. Settings → Help & support and ? → About link to them.
+- **The browser version** moved to [arachnotes.vercel.app](https://arachnotes.vercel.app/) and allows 2 uploads per browser. The Android app has no limit.
+- **Tests** for all of the above (`start.spec`).
+
 ## Done in v1.10 to v1.13
 
 - **A real spider web** in the web view: the main topic at the hub, a sector per topic, a keyword in each cell. Tap a keyword to spin a new web around it.
@@ -48,7 +58,7 @@ PDF and EPUB books with page numbers, several sources in one crawl, web search a
 - **Google Play release:** the store listing, the in-app products, and closed testing.
 - **Making the repository private** at launch.
 
-Have an idea or found a problem? [Open an issue](https://github.com/real-CAK3D/CAK3D-Crawler/issues).
+Have an idea or found a problem? Post it on the website's [Ideas](https://arachnotes-web.vercel.app/ideas) or [Issues](https://arachnotes-web.vercel.app/issues) forum.
 
 ## Parked ideas
 

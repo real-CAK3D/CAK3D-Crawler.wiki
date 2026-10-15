@@ -9,7 +9,7 @@ The first time, it shows some example code so you can try it. After that it open
 Press **Open code** at the top and choose one:
 
 - **Paste code:** paste it into the box. Add a file name like `app.py` or `main.go` if you can; it helps the reader tell the language. Press **Read it**.
-- **Pick files, or a .zip of a project:** pick one or more files, or a `.zip` of a whole project. Folders like `node_modules`, `.git`, `dist`, `build` and `vendor` are skipped, and so are minified files. It reads up to **400 files**.
+- **Pick files, or a .zip of a project:** pick one or more files (notebooks too), or a `.zip` of a whole project. Folders like `node_modules`, `.git`, `dist`, `build` and `vendor` are skipped, and so are minified files. It reads up to **400 files**.
 - **A GitHub link:** paste a link to a whole project (`github.com/owner/project`), a folder in it, or a single file. It reads up to **150 files**. The project must be public. GitHub allows 60 project looks an hour without a login; if it says to slow down, wait a while, or download the project as a `.zip` and open that.
 - **The example code:** brings back the example.
 
@@ -18,6 +18,21 @@ Press **Open code** at the top and choose one:
 Everything is worked out on your device, with no internet and no AI. It reads:
 
 JavaScript and TypeScript, Python, Java, C and C++, C#, Go, Rust, Kotlin, Swift, PHP, Ruby, Dart, Scala, Lua, shell scripts, and scripts inside HTML pages.
+
+**Jupyter notebooks** (`.ipynb`) work too: it reads the code cells, with the text cells kept as comments, using Python's rules.
+
+**Close relatives** are read with the rules of the nearest language it knows:
+
+| Files | Read as |
+| --- | --- |
+| Elixir (`.ex`, `.exs`), Crystal (`.cr`), Rake and gemspec files | Ruby |
+| PowerShell (`.ps1`, `.psm1`), fish and ksh scripts | Shell |
+| Solidity (`.sol`) | JavaScript |
+| Zig (`.zig`) | Rust |
+| D (`.d`), Objective-C (`.m`, `.mm`), Arduino (`.ino`), CUDA (`.cu`, `.cuh`) | C/C++ |
+| Groovy and Gradle files | Java |
+| Python stubs (`.pyi`) | Python |
+| Vue, Svelte, Astro, EJS and Handlebars templates | HTML (the scripts inside) |
 
 ## What it finds
 
@@ -70,6 +85,7 @@ If you've set up an AI ([[Use Your Own AI]]), each part has an **Explain it with
 
 ## Good to know
 
+- In the browser version, each paste, file pick, `.zip` or GitHub link you read uses one of the 2 uploads per browser. The example code and the guide's Express button don't. The Android app has no limit.
 - Your code stays on your device. Only a GitHub link goes to GitHub, and only **Explain it with** sends code to your AI.
 - Inside claude.ai the reader can't reach GitHub. Download the project as a `.zip` and open that instead.
 - The reader finds names by reading the code, not by running it. In very dynamic code (names built at run time), it can miss a call.

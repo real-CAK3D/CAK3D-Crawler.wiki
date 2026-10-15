@@ -1,6 +1,8 @@
 ## On the web
 
-Open **[real-cak3d.github.io/CAK3D-Crawler](https://real-cak3d.github.io/CAK3D-Crawler/)** in any modern browser. The spider starts crawling a sample article about spiders right away.
+Open **[arachnotes.vercel.app](https://arachnotes.vercel.app/)** in any modern browser. The first time, it opens on [the guide](#the-guide) and the spider starts crawling it right away.
+
+The browser version lets you crawl **2 of your own uploads** per browser (texts, files, links, search results, crawl files, weave codes, backups and code projects). The guide, its examples, the built-in code example and your library don't count. The Android app has no limit. See [[FAQ and Troubleshooting]].
 
 To install it like an app:
 
@@ -12,7 +14,7 @@ Once installed, it opens in its own window and works offline for texts you've al
 
 ## On Android
 
-The app is coming to Google Play. Until then, you can install a test build (APK):
+The app is coming to Google Play. Until then, you can install a test build (APK) from the website, [arachnotes-web.vercel.app](https://arachnotes-web.vercel.app/), or from GitHub:
 
 1. On your phone, open [the latest release](https://github.com/real-CAK3D/CAK3D-Crawler/releases/latest) and download **Arachnotes-vX.Y.Z.apk**.
 2. Open the downloaded file. If Android asks, allow your browser to **install unknown apps**.
@@ -20,11 +22,27 @@ The app is coming to Google Play. Until then, you can install a test build (APK)
 
 New versions install over the old one and keep your library and settings. There's no account and no sign-in.
 
+## The guide
+
+The first time you open Arachnotes, it opens on **the guide**: a page about Arachnotes itself. The spider crawls it while you read, so you can watch it work on a real text. Its keywords link to Wikipedia, and its topics are **Reading & sources**, **Keywords & topics**, **Webs & views**, **Study tools**, **Citing & asking** and **Code & privacy**.
+
+The guide has eight small moving examples (the spider crawling, files dropping into the web, keywords sorting into topics, the web view, a flashcard, a citation, an answer with sources, and code) and **Try it** buttons:
+
+- **Crawl the Wikipedia article "Honey bee"**
+- **Crawl a real web page:** *Alice's Adventures in Wonderland* on Project Gutenberg
+- **Search the web for "spider silk"**
+- **Read the Express web framework from GitHub** in the [[Code Reader]]
+- **Open the built-in code example**
+
+In the browser version, the Honey bee, Gutenberg and Express buttons and the code example don't use up your uploads. Crawling results from the web search does.
+
+Next time, the app opens where you left off, with the crawl's progress. To open on the guide or a blank page instead, see **When the app opens** in [[Customizing]]. You can always get back to the guide from **Pages → Open text, a file or a link → The guide: how Arachnotes works**.
+
 ## Your first crawl
 
 1. Tap **Pages → Open text, a file or a link**.
 2. Choose one:
-   - **My own text:** paste a chapter, an article or a whole book, or open a file: PDF (scanned ones too), EPUB, `.txt`, `.md`, or a photo of a page.
+   - **My own text:** paste a chapter, an article or a whole book, or open a file: PDF (scanned ones too), EPUB, Word, PowerPoint, Excel, OpenDocument, a saved web page, subtitles, a notebook, CSV, JSON, code, plain text, or a photo of a page. The full list is in [[Crawling Texts]].
    - **A web page:** paste a link. Wikipedia articles load directly; other sites go through a free reader service. You can also let the spider follow the page's links and crawl part of the site. (Not available inside claude.ai; see [[FAQ and Troubleshooting]].)
 3. Optionally add **Where it's from**: a link or a citation like `Melville, Moby-Dick (1851)`. It's shown with every source the app cites.
 4. Tap **Load and crawl**.
@@ -66,7 +84,7 @@ Tap **?** (or press `?`). The Help page has five tabs:
 - **Legend:** the topic colors in the text you're crawling, and what the marks on the page mean.
 - **Shortcuts:** every key and tap (also listed in [[Crawling Texts]]).
 - **FAQ:** short answers to common questions (more in [[FAQ and Troubleshooting]]).
-- **About:** the version, your support ID and the privacy policy.
+- **About:** the version, your support ID, and links to the [website](https://arachnotes-web.vercel.app/), its **Issues** and **Ideas** forum, the **Privacy policy** and the **Terms**.
 
 **Point at anything** at the top of the page lets you tap any part of the screen, like the spider, a keyword, a sac, a fly, the corner web or a button, and it tells you what it is.
 

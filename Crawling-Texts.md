@@ -4,14 +4,47 @@ Open **Pages → Open text, a file or a link** and choose what to crawl.
 
 | Source | How | Notes |
 | --- | --- | --- |
-| Sample | Sample: Spider article | A short article about spiders. Its keywords link to Wikipedia. |
+| The guide | The guide: how Arachnotes works | A page about Arachnotes itself, with moving examples and **Try it** buttons. Its keywords link to Wikipedia. See [[Getting Started]]. |
 | Your text | My own text | Paste text, or open a file (below). Up to about 600,000 characters per source (a long novel). |
-| Books and documents | My own text → *Or open a file* | **PDF** (scanned ones too), **EPUB**, `.txt` and `.md`. PDFs keep their **page numbers** for citations; EPUBs keep their chapters. Title, author and year are filled in from the file when it has them. |
+| Files | My own text → *Or open a file* | PDF, EPUB, Word, PowerPoint, Excel, OpenDocument, RTF, saved web pages, subtitles, notebooks, CSV, JSON, XML, LaTeX, code and plain text. See [Files it opens](#files-it-opens). |
 | Photos of pages | My own text → *Or open a file* | `.png`, `.jpg` or `.webp`. The text is read on your device with OCR (below). |
 | A web page | A web page | Wikipedia loads directly. Other sites are read through the free [r.jina.ai](https://jina.ai/reader) reader service. The spider can also follow its links (below). |
 | Search the web | Search the web | Type a search, tick the results you want, and each one is crawled as a source. Results come from Wikipedia and DuckDuckGo. |
 
 Web pages and web search work in the web and Android versions. Inside claude.ai the page can't reach other websites; paste the text instead.
+
+The browser version at [arachnotes.vercel.app](https://arachnotes.vercel.app/) crawls 2 of your own uploads per browser. When you crawl several sources at once, each one counts. The Android app has no limit. See [[FAQ and Troubleshooting]].
+
+### Files it opens
+
+| File | What you get |
+| --- | --- |
+| **PDF** (`.pdf`) | The text, with **page numbers** kept for citations. Scanned pages are read with OCR (below). |
+| **EPUB** (`.epub`) | The book chapter by chapter. |
+| **Word** (`.docx`), **OpenDocument text** (`.odt`) | The document's text. |
+| **PowerPoint** (`.pptx`), **OpenDocument slides** (`.odp`) | The slides' text, in order. |
+| **Excel** (`.xlsx`), **OpenDocument spreadsheet** (`.ods`) | Each row as a sentence. |
+| **CSV** and **TSV** (`.csv`, `.tsv`) | Each row as a sentence. |
+| **RTF** (`.rtf`) | The text, without the formatting. |
+| **A saved web page** (`.html`, `.htm`, `.xhtml`) | The page's main text, without menus, scripts and footers. |
+| **Subtitles** (`.srt`, `.vtt`, `.sbv`, `.sub`) | What's said, without the times. |
+| **Jupyter notebook** (`.ipynb`) | The notebook's text cells. (For its code, use the [[Code Reader]].) |
+| **JSON** (`.json`, `.jsonl`, `.geojson`) | The text values in it. |
+| **XML**, **RSS**, **Atom**, **OPML** | The text in it. |
+| **LaTeX** (`.tex`, `.latex`) | The text, with the title and author filled in. Commands, math and comments are left out. |
+| **Code files** (`.js`, `.py`, `.java` and so on) | The code read as text. For a map of the code, use **Pages → Read code** ([[Code Reader]]). |
+| **Plain text** and **Markdown** (`.txt`, `.md` and others) | The text as it is. |
+| **Photos of pages** (`.png`, `.jpg`, `.webp`) | The text, read on your device with OCR (below). Open more photos to add more pages. |
+
+Title, author and year are filled in from the file when it has them. Up to about 600,000 characters of a file are crawled.
+
+Some files can't be read, and the app tells you what to do instead:
+
+- **Older Office files** (`.doc`, `.ppt`, `.xls`): save them as `.docx`, `.pptx`, `.xlsx` or PDF and open that.
+- **Apple Pages, Keynote and Numbers:** export as PDF or Word and open that.
+- **HEIC photos:** take or share the photo as a JPEG and open that.
+
+The **Compare** tab in the [[Web View]] opens the same files, except photos.
 
 ### Scanned PDFs and photos of pages
 
