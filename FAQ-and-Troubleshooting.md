@@ -3,7 +3,7 @@
 The browser version at [arachnotes.vercel.app](https://arachnotes.vercel.app/) crawls **2 of your own uploads per browser**. The Android app is free and has no limit; get it from the [website](https://arachnotes-web.vercel.app/#download).
 
 - **What counts:** each text you paste, file you open, link, web search result you crawl, crawl file, weave code, backup you restore, text you compare, and code project (pasted code, files, a `.zip` or a GitHub link). Crawling several sources at once counts one for each.
-- **What doesn't:** the guide, its **Try it** examples (Honey bee, the Gutenberg page and the Express code), the built-in code example, and opening crawls from your library.
+- **What doesn't:** the guide, its **Try it** examples (the Orb-weaver spider article, the Gutenberg book and the Express code), the built-in code example, and opening crawls from your library.
 - **How many are left:** the Open text page and the top of the code reader show it, like *1 of 2 free uploads left*.
 - Clearing one kind of browser storage doesn't reset the count. It's kept in three places and the highest one is used.
 

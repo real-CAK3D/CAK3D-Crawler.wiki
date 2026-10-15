@@ -28,13 +28,13 @@ The first time you open Arachnotes, it opens on **the guide**: a page about Arac
 
 The guide has eight small moving examples (the spider crawling, files dropping into the web, keywords sorting into topics, the web view, a flashcard, a citation, an answer with sources, and code) and **Try it** buttons:
 
-- **Crawl the Wikipedia article "Honey bee"**
-- **Crawl a real web page:** *Alice's Adventures in Wonderland* on Project Gutenberg
+- **Crawl the Wikipedia article "Orb-weaver spider"**
+- **Crawl a real web page:** Jean-Henri Fabre's *The Life of the Spider* on Project Gutenberg
 - **Search the web for "spider silk"**
 - **Read the Express web framework from GitHub** in the [[Code Reader]]
 - **Open the built-in code example**
 
-In the browser version, the Honey bee, Gutenberg and Express buttons and the code example don't use up your uploads. Crawling results from the web search does.
+In the browser version, the Orb-weaver spider, Gutenberg and Express buttons and the code example don't use up your uploads. Crawling results from the web search does.
 
 Next time, the app opens where you left off, with the crawl's progress. To open on the guide or a blank page instead, see **When the app opens** in [[Customizing]]. You can always get back to the guide from **Pages → Open text, a file or a link → The guide: how Arachnotes works**.
 

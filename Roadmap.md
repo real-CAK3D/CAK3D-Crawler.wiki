@@ -1,6 +1,6 @@
 ## Done in v1.14
 
-- **The guide:** the app opens on an in-depth page about Arachnotes and crawls it. It has eight moving examples and **Try it** buttons that crawl the Wikipedia article "Honey bee", *Alice's Adventures in Wonderland* on Project Gutenberg, a web search for "spider silk", the Express web framework from GitHub in the code reader, and the built-in code example.
+- **The guide:** the app opens on an in-depth page about Arachnotes and crawls it. It has eight moving examples and **Try it** buttons that crawl the Wikipedia article "Orb-weaver spider", Jean-Henri Fabre's *The Life of the Spider* on Project Gutenberg, a web search for "spider silk", the Express web framework from GitHub in the code reader, and the built-in code example.
 - **When the app opens** (Settings → Research): where you left off (with the crawl's progress), the guide, or a blank page with buttons to open text, search, the guide or the library.
 - **Many more file types:** Word, PowerPoint, Excel, OpenDocument, RTF, saved web pages, subtitles, Jupyter notebooks, CSV/TSV, JSON/JSONL, XML/RSS, LaTeX and code files, on top of PDF, EPUB, text and photos. Older Office files, Apple Pages/Keynote/Numbers and HEIC photos get a message saying what to do. The Compare tab takes the same files.
 - **The code reader** reads Jupyter notebooks and close relatives (Elixir, PowerShell, Solidity, Zig and others) with the nearest language's rules.
