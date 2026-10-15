@@ -84,7 +84,7 @@ The GitHub Pages build (`web.yml`) also sets `CRAWLER_WEB_UPLOADS: 2`.
 
 ### The browser version's upload limit
 
-With `CRAWLER_WEB_UPLOADS` set above 0, the browser version lets each browser crawl that many of its own uploads: texts, files, links, web search results, crawl files, weave codes, restored backups, compared texts and code projects (pasted code, files, a `.zip` or a GitHub link). Several sources crawled at once count one each. The guide, its fixed examples (Honey bee, the Gutenberg page, the Express code), the built-in code example and the library don't count. The count is kept in local storage (`an-wu`), IndexedDB (`arachnotes-meta`) and a cookie (`an_wu`), and the highest of the three wins, so clearing one doesn't reset it.
+With `CRAWLER_WEB_UPLOADS` set above 0, the browser version lets each browser crawl that many of its own uploads: texts, files, links, web search results, crawl files, weave codes, restored backups, compared texts and code projects (pasted code, files, a `.zip` or a GitHub link). Several sources crawled at once count one each. The guide, its fixed examples (the Orb-weaver spider article, the Gutenberg book, the Express code), the built-in code example and the library don't count. The count is kept in local storage (`an-wu`), IndexedDB (`arachnotes-meta`) and a cookie (`an_wu`), and the highest of the three wins, so clearing one doesn't reset it.
 
 There's no limit in the Android app or on claude.ai, or when the variable is empty or 0 (the default, used for Android and the tests). The logic is `webCap`, `webGate` and `webSpend` in `src/arachnotes.html`; the comment above `const WEBQ` says what counts.
 
