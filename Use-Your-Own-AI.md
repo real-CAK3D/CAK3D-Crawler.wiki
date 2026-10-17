@@ -1,8 +1,17 @@
-The crawling, topics, graph, sacs and citations all run on your device with no AI at all, and work offline. Without an AI, **Ask** returns the matching passages. An AI is only used to **write** cited summaries, answers and study guides. Connect one with your own API key, or use a free model on your own computer.
+The crawling, topics, graph, sacs and citations all run on your device with no AI at all, and work offline. Without an AI, **Ask** returns the matching passages. An AI is only used to **write** cited summaries, answers and study guides. Use the free one that runs on this device, connect one with your own API key, or use a free model on your own computer.
 
 Open **Settings → Research → Your AI**.
 
 > Subscriptions like ChatGPT Plus, Claude Pro or Gemini Advanced can't be connected to other apps; their makers don't allow it. Every service below gives you an **API key** from your account on their website instead. Most charge per use, and several have a free tier.
+
+## Free, on this device (no key)
+
+1. Under **Your AI**, choose **On this device**.
+2. Pick a model: **Small and quick** (SmolLM2, about 370 MB) or **Smarter** (Qwen 2.5, about 520 MB).
+3. Tap **Download**. Wi-Fi is best. You can keep using the app while it downloads.
+4. **Save**, then **Test it**.
+
+After that it works with no internet, and nothing you read or ask leaves the device. It's much smaller than the AIs you connect with a key, so its answers are shorter and simpler, and it's slower on older phones. **Delete the download** frees the space again. If your browser has its own built-in AI (Chrome's Gemini Nano on a computer), it's used instead and nothing downloads.
 
 ## With an API key
 

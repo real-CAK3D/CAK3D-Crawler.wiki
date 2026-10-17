@@ -91,3 +91,11 @@ Tap **?** (or press `?`). The Help page has five tabs:
 Using a keyboard or a screen reader? See [[Accessibility]].
 
 Next: [[Crawling Texts]]
+
+## Share to Arachnotes
+
+On Android, Arachnotes is in the **Share** menu of other apps. Share a web page from your browser, some selected text, or a PDF, book, Word file, photo or code file, and the spider starts crawling it. You can also choose **Open with → Arachnotes** for files. The installed web app accepts shared links and text.
+
+## The walkthrough
+
+The first time you open the app, a short walkthrough points out the page, Pages, the Web, Ask, the spider menu, Settings and Help, one at a time. Use **Next** and **Back**, or **Skip**. Take it again any time from **Help → Take the tour**.

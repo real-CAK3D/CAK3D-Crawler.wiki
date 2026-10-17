@@ -1,3 +1,9 @@
+## Coming in v1.15
+
+- **Share to Arachnotes:** Arachnotes appears in Android's Share and *Open with* menus for links, text, PDFs, books, Office files, photos and code, and the spider starts crawling it straight away. The installed web app accepts shared links and text.
+- **A free AI with no key:** Settings → Research → Your AI → *On this device*. A small open model downloads once and then runs on the device, offline, with nothing sent anywhere. Browsers with a built-in AI use that instead.
+- **A first-run walkthrough** that highlights each part of the screen, with Next, Back and Skip, and can be replayed from Help.
+
 ## Done in v1.14
 
 - **The guide:** the app opens on an in-depth page about Arachnotes and crawls it. It has eight moving examples and **Try it** buttons that crawl the Wikipedia article "Orb-weaver spider", Jean-Henri Fabre's *The Life of the Spider* on Project Gutenberg, a web search for "spider silk", the Express web framework from GitHub in the code reader, and the built-in code example.
@@ -52,6 +58,16 @@
 ## Done in v1.1
 
 PDF and EPUB books with page numbers, several sources in one crawl, web search and link following, seven languages, APA/MLA/Chicago citations, notes, search and contents, read aloud, shareable web pages, extra spiders, seasons and weather, and a spider that learns your interests.
+
+## To do
+
+Decided on, not started yet.
+
+- **Research projects:** group crawls into a project (like "History essay") with one combined web showing where sources agree, disagree or connect, plus proper citations looked up from DOIs and ISBNs.
+- **Exam practice:** practice tests made from the text (multiple choice, fill in the blank, short answer), tracking of weak topics, a daily "5 cards" reminder, a home-screen widget and streaks.
+- **Listen mode:** a crawl turned into a short audio walkthrough of its topics, with the text highlighted as it's read.
+- **A spider that grows with you (later):** small cosmetic rewards from crawling and studying (a fancier web, new tricks), never putting study features behind a paywall.
+- **Gemini Nano on Android:** use the phone's built-in Google model through ML Kit on phones that have it, so the on-device AI needs no download there either.
 
 ## Next
 
