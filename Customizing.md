@@ -183,3 +183,13 @@ Every bundle also includes anything added to its sections later. Buy the Hat pac
 - **Buying:** through Google Play in the Android app. Purchases belong to your Google account and unlock on every Android device signed in with it. **Restore purchases** checks Google Play again.
 - **On the website:** paid options show their price, and the store points to the Android app.
 - **Right now:** while the app is in development, everything is unlocked and paid options show ✦.
+
+## Looking keywords up online
+
+**Settings → Research → Look up keywords online**:
+
+- **When I open a keyword** (the default): it looks a keyword up the first time you open it.
+- **As the spider catches each keyword**: it looks up each keyword as it's caught, a little apart, for up to 80 keywords per text.
+- **Off**: nothing is looked up.
+
+What it finds is saved with the crawl, so it still shows offline. It also appears on the back of flashcards and in the study guide's key terms.

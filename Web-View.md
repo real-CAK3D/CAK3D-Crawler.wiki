@@ -129,3 +129,14 @@ Without a selection, the notes panel lists your egg sacs, your questions, passag
 **Export** (under **Topics & export** at the top of the web view): *Outline .md* (topics, keywords, quotes, sacs with summaries and sources, questions with answers and sources, pictures and videos with their citations), *Keywords .csv*, *Flashcards .csv*, *Share as web page*, *Zotero (RIS)*, *BibTeX*, or *Copy notes*. See [[Research and Citations]].
 
 Next: [[Research and Citations]]
+
+## A keyword's page
+
+Tap a keyword (in the Web, the Nest or any list) to see:
+
+- **Its topic**, and the keywords it's most connected to.
+- **Where it appears**: up to six sentences, each with **Show the paragraph** (the whole paragraph, with the sentence highlighted), **Show in text**, **Listen**, **Copy citation** and a note.
+- **From the web** (when you're online): a short summary from Wikipedia, or a definition from Wiktionary for single words, with a link to the source. **Add to my notes** saves it to your notes on the keyword, and **Not the right one?** lets you pick another article. If a keyword is a phrase with no article of its own, it looks up the phrase's main word and says so.
+- **Pictures and videos** about it, including the Wikipedia article's picture, with its author and license.
+
+With no keyword selected, each topic in the side panel lists **Read next**: three related Wikipedia articles, each with **crawl it**.

@@ -174,3 +174,11 @@ Check your device's volume and that it has a text-to-speech voice installed for 
 ### Web search found nothing
 
 Web search needs the web or Android version and an internet connection. If DuckDuckGo results are missing, the reader service may be busy; the Wikipedia results still work, and you can try again shortly.
+
+### Where does the "From the web" information come from?
+
+From Wikipedia, or from Wiktionary for single words. Only the keyword, and the title of what you're reading (to help pick the right article), are sent. If it picks the wrong article, use **Not the right one?**. Turn it off in Settings → Research → Look up keywords online.
+
+### Why are some phrases no longer keywords?
+
+Since v1.16, the spider doesn't make two-word keywords that start or end with a common verb, like "venom helps" or "spiders use". The single words still count.

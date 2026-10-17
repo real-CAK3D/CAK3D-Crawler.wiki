@@ -1,3 +1,10 @@
+## Coming in v1.16
+
+- **Keywords with context:** each keyword shows its topic, its sentences and the paragraph around each one.
+- **From the web:** a Wikipedia summary or Wiktionary definition for each keyword, its picture in the Media tab, summaries on flashcards and in the study guide, and related reading for each topic. There's a setting to choose when lookups happen, or turn them off.
+- **Cleaner keywords:** no phrases that start or end with a common verb.
+- **Android Back button, opt-in error reports and battery saving** (from v1.15.1).
+
 ## Coming in v1.15
 
 - **Share to Arachnotes:** Arachnotes appears in Android's Share and *Open with* menus for links, text, PDFs, books, Office files, photos and code, and the spider starts crawling it straight away. The installed web app accepts shared links and text.
