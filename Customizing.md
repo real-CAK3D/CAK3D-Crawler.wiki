@@ -193,3 +193,12 @@ Every bundle also includes anything added to its sections later. Buy the Hat pac
 - **Off**: nothing is looked up.
 
 What it finds is saved with the crawl, so it still shows offline. It also appears on the back of flashcards and in the study guide's key terms.
+
+## When it finishes in the background
+
+If you leave the app mid-crawl (switch apps or minimize the window), the spider keeps crawling at its usual pace. Nothing is drawn while you're away, which saves battery.
+
+Turn on **Settings → Research → Notify me when a crawl finishes while the app is in the background** to get a "finished crawling" notification with how many keywords and topics it found. Tap the notification to go back. The first time, your phone or browser asks to allow notifications. The notification is made on your device, and nothing is sent anywhere.
+
+- If you swipe the app away completely, the crawl stops there and picks up again when you open the app.
+- Android may slow down apps that stay in the background for a long time to save battery, so a long crawl can take longer there.

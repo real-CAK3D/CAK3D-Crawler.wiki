@@ -75,6 +75,7 @@ Decided on, not started yet.
 - **Listen mode:** a crawl turned into a short audio walkthrough of its topics, with the text highlighted as it's read.
 - **A spider that grows with you (later):** small cosmetic rewards from crawling and studying (a fancier web, new tricks), never putting study features behind a paywall.
 - **Gemini Nano on Android:** use the phone's built-in Google model through ML Kit on phones that have it, so the on-device AI needs no download there either.
+- **Arachnotes on a PC:** an "Install on PC" button for the web app (it installs from Chrome or Edge and works offline), and a link code in the phone app's Settings that unlocks what you bought on Google Play, checked with Google by the server. Maybe a Microsoft Store listing later. Google Play can't take payments on a PC, so purchases stay on the phone.
 
 ## Next
 
