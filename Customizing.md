@@ -202,3 +202,10 @@ Turn on **Settings → Research → Notify me when a crawl finishes while the ap
 
 - If you swipe the app away completely, the crawl stops there and picks up again when you open the app.
 - Android may slow down apps that stay in the background for a long time to save battery, so a long crawl can take longer there.
+
+## Phone & web
+
+**Settings → Phone & web** connects the Android app and the web version at arachnotes.vercel.app.
+
+- **Link codes.** Without the app, the web version can crawl 2 of your own uploads. It counts them in the browser and, scrambled, on the server for your network, so a private window doesn't start over. In the Android app, press **Make a link code**. Google Play confirms it's the real app and checks what you've bought. Enter the code (it works once, within 30 minutes) in the web version's Settings → Phone & web. That browser then has no limit, and your purchases are unlocked there. **Unlink this browser** undoes it.
+- **Moving data.** Choose **Everything**, or **Only the crawls I choose**, and tick what to include: notes, flashcard progress, highlights and egg sacs, questions, settings. **Make a code** gives a 16-character code. Enter it on the other device under *Got a code from your other device?* Your data is locked on your device before it's uploaded, and the code is the only key. The code works once, and the data is deleted when it's picked up or after 24 hours. If the other device already has a crawl, only the ticked parts are added to it.
