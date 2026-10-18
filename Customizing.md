@@ -97,7 +97,7 @@ In **Settings → Web & effects → Effects & sound**:
 
 **When it catches a keyword:** a ripple, sparkles, the word floating up, the letters flying into the spider, the word wrapped in silk, or the word reeled in on a thread.
 
-**Sound:** sound effects, tiny footsteps as it crawls, a background sound (rain, night crickets, wind, a quiet library, a crackling fire) and music (Music box, Lo-fi study, Spooky crawl, Sea shanty), with a volume slider. All of it is made by the app itself, so there are no sound files to download. Sound starts after your first tap and pauses when the app is in the background. Background sounds don't pile up while the app is hidden.
+**Sound:** sound effects, tiny footsteps as it crawls, a background sound (rain on the window, night crickets or a crackling fire) and music (a calm mix, Contemplation, Calm piano, Another August, or a little piano loop), with a volume slider. The background sounds and music are real recordings, all free to use (CC0) from OpenGameArt and credited in Help & support. Each one downloads the first time you pick it (the Android app has them built in) and then works offline. Sound starts after your first tap and pauses when the app is in the background.
 
 - When it catches a keyword: ripple, sparkles, the word floats up, all of them, or nothing.
 - A "!" when it spots its next keyword.
