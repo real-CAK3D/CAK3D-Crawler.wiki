@@ -87,18 +87,46 @@ Anything that changes something asks for a second tap first. The tab badges coun
 
 ## The support inbox (v1.21)
 
-The **Inbox** tab shows the newest 40 emails sent to arachnotes-app@yahoo.com, copied every 15 minutes.
+arachnotes-app@yahoo.com is a Yahoo **disposable address**: its mail arrives in your main Yahoo mailbox. The **Inbox** tab shows the newest emails sent to that address, copied every 15 minutes.
+- Only email sent **to arachnotes-app@yahoo.com** is ever read. The rest of your mailbox is never fetched.
 - It's read-only: nothing is marked read, moved or deleted in Yahoo.
+- Each email gets a tag: **Issue**, **Idea**, **Question**, **Purchase**, **My data** or **Other**. Tap a tag at the top to show only those.
 - **Reply** opens your own email app with the address and subject filled in.
 - **Mark done** keeps track of what you've answered.
 - Claude can read the copies too, so you can ask it what came in or to draft replies.
 
-To set it up:
-1. Sign in to **Yahoo Mail** as arachnotes-app@yahoo.com. Click your name, then **Account info** → **Account security**.
+### How emails get tagged
+
+The app (Settings → Help & support → **Email us**) and the website's email links fill in the subject with a tag, like `[Arachnotes Issue] `. The app also adds the person's support ID. Emails without a tag get a best guess from their words.
+
+| Button | Subject starts with |
+|---|---|
+| A problem | `[Arachnotes Issue]` |
+| An idea | `[Arachnotes Idea]` |
+| A question | `[Arachnotes Question]` |
+| A purchase | `[Arachnotes Purchase]` |
+| My data | `[Arachnotes Data]` |
+
+### Sorting them in Yahoo
+
+Yahoo Mail on a computer: the gear → **More settings** → **Filters** → **Add new filters**. Make these, in this order (Yahoo runs the first one that matches):
+
+| Filter name | Rule | Move to folder (make it with "New folder") |
+|---|---|---|
+| Arachnotes issues | Subject **contains** `[Arachnotes Issue]` | `Arachnotes Issues` |
+| Arachnotes ideas | Subject **contains** `[Arachnotes Idea]` | `Arachnotes Ideas` |
+| Arachnotes data | Subject **contains** `[Arachnotes Data]` | `Arachnotes Data` |
+| Arachnotes everything else | To/Cc **contains** `arachnotes-app@yahoo.com` | `Arachnotes` |
+
+Start each folder name with **Arachnotes** so the dashboard keeps finding the mail after Yahoo moves it. You'll see the folders in the Yahoo sidebar with an unread count each.
+
+### Setting it up
+
+1. Sign in to **Yahoo Mail** with your **main** Yahoo account (the one the disposable address belongs to). Click your name, then **Account info** → **Account security**.
 2. Turn on **2-step verification** if Yahoo asks for it (app passwords need it).
 3. Click **Generate app password** (or "Manage app passwords"), name it `arachnotes`, then click **Generate**. Copy the password it shows. You won't see it again.
 4. In Supabase secrets, add:
-   - `YAHOO_EMAIL`: `arachnotes-app@yahoo.com`
+   - `YAHOO_EMAIL`: your **main** Yahoo address (not the disposable one)
    - `YAHOO_APP_PASSWORD`: the app password
 5. Within 15 minutes the Inbox tab fills in.
 
