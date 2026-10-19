@@ -22,10 +22,12 @@ All of these go in Supabase → Project → **Edge Functions → Secrets** (supa
 | `OWNER_PASSPHRASE` | A passphrase only you know. A few random words is best. | Signing in (required) |
 | `OWNER_DEVICES` | Your phone's support ID, from Settings → Help & support (looks like `AN-7K3Q-9XWD-2M4P`). Several IDs can be separated by commas. | Signing in (required) |
 | `PLAY_SA_JSON` | Already set: the Google service account key | Reviews; installs and sales with the bucket below |
-| `PLAY_REPORTS_BUCKET` | See below | Installs, active devices, purchases, ratings, crashes |
+| `PLAY_DEVELOPER_ID` | The long number in your Play Console address (`play.google.com/console/u/0/developers/`**this number**`/…`) | Installs, active devices, purchases, ratings, crashes |
+| `PLAY_REPORTS_BUCKET` | Instead of the developer ID, if you find it: the Cloud Storage URI from Download reports | The same |
 | `GITHUB_TOKEN` | See below | Actions minutes (and builds once the repository is private) |
 | `VERCEL_TOKEN` | See below | Deploy status for the app and the website |
-| `SUPABASE_ACCESS_TOKEN` | See below | Request counts and project status |
+| `ARACHNOTES_SUPABASE_ACCESS_TOKEN` | See below (Supabase won't save names starting with SUPABASE_) | Request counts and project status |
+| `GITHUB_ACTIONS_TOKEN` | See below | The release buttons |
 
 ### PLAY_REPORTS_BUCKET
 1. Play Console → **Download reports → Statistics**.
@@ -49,7 +51,10 @@ The service account already has "View app information and download bulk reports"
 
 Vercel tokens can't be read-only. The dashboard only reads deploys, but keep the token private.
 
-### SUPABASE_ACCESS_TOKEN
+### GITHUB_ACTIONS_TOKEN (for the release buttons)
+Like GITHUB_TOKEN, but under **Repository permissions** set **Actions: Read and write** (plus Metadata: Read-only). Save it as `GITHUB_ACTIONS_TOKEN`. It lets the dashboard start the Play listing workflow and re-run failed builds.
+
+### ARACHNOTES_SUPABASE_ACCESS_TOKEN
 1. supabase.com → your picture → **Account preferences → Access Tokens → Generate new token**.
 2. Name it `arachnotes-dashboard`.
 3. Copy it and paste it as the secret.
@@ -66,3 +71,16 @@ Type in **Messages with Claude** and press Send.
 ## What it can't show
 - **Vercel usage:** Vercel's API doesn't share free-plan usage. Use the **Usage** link on the Vercel card.
 - **Supabase egress and storage limits:** the dashboard shows database size against the free 500 MB. For the rest, use the **Usage** link on the Supabase card.
+
+## The tabs (v1.20)
+
+- **Overview:** a health check (web app, website, database, Wikipedia, the reader service), Google Play, problems, Supabase, GitHub builds and Vercel.
+- **Charts:** people using it each day (Android and web), new people, Play installs, errors and reports, forum posts, link codes and web visitors over 30, 90 or 365 days, the versions in use, and lifetime totals.
+- **Support:** issue reports (with the settings they sent, an email reply link, your notes and a status), error reports (with where in the code, how often and which versions; mark them fixed), Play Store reviews (reply right there), and data-deletion requests.
+- **Forum:** every post including hidden and reported ones; change the status, write a developer note, pin it, clear reports, hide replies, and reply as CAK3D_Creations.
+- **Users:** look up a support ID (versions, days used, reports, errors, linked browsers, link codes, waiting fixes); unlink their browsers; reset the free web uses on the network you're on.
+- **Fixes & switches:** send a fix to one user or everyone (reset settings, change a setting, unlock or remove purchases, show a message) and see who picked it up; switch features off for everyone if something breaks (lookups, link codes, transfers, the on-device AI download, error reports); show an announcement to everyone.
+- **Releases:** check the Play connection, roll out the internal testing draft, copy it to closed testing, send the store listing and pictures, and re-run a failed build.
+- **Messages:** talk to Claude.
+
+Anything that changes something asks for a second tap first. The tab badges count what needs you: open reports, errors and deletion requests, and reported forum posts.
