@@ -84,3 +84,22 @@ Type in **Messages with Claude** and press Send.
 - **Messages:** talk to Claude.
 
 Anything that changes something asks for a second tap first. The tab badges count what needs you: open reports, errors and deletion requests, and reported forum posts.
+
+## The support inbox (v1.21)
+
+The **Inbox** tab shows the newest 40 emails sent to arachnotes-app@yahoo.com, copied every 15 minutes.
+- It's read-only: nothing is marked read, moved or deleted in Yahoo.
+- **Reply** opens your own email app with the address and subject filled in.
+- **Mark done** keeps track of what you've answered.
+- Claude can read the copies too, so you can ask it what came in or to draft replies.
+
+To set it up:
+1. Sign in to **Yahoo Mail** as arachnotes-app@yahoo.com. Click your name, then **Account info** → **Account security**.
+2. Turn on **2-step verification** if Yahoo asks for it (app passwords need it).
+3. Click **Generate app password** (or "Manage app passwords"), name it `arachnotes`, then click **Generate**. Copy the password it shows. You won't see it again.
+4. In Supabase secrets, add:
+   - `YAHOO_EMAIL`: `arachnotes-app@yahoo.com`
+   - `YAHOO_APP_PASSWORD`: the app password
+5. Within 15 minutes the Inbox tab fills in.
+
+An app password only lets a program read mail. It can't sign in to your Yahoo account or change it. To cut access off, delete the app password in Yahoo.
